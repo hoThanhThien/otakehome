@@ -179,9 +179,17 @@ def render_dashboard_html(
     .chat-row button {{ background: #2563eb; color: #fff; border: none; border-radius: 8px; padding: 10px 18px; font-size: 0.95rem; font-weight: 600; cursor: pointer; }}
     .chat-row button:disabled {{ opacity: 0.6; cursor: not-allowed; }}
     .chat-hint {{ color: #94a3b8; font-size: 0.8rem; margin-top: 8px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }}
-    .answer {{ margin-top: 14px; background: #020617; border: 1px solid #334155; border-radius: 10px; padding: 14px; white-space: pre-wrap; line-height: 1.55; font-size: 0.92rem; display: none; }}
+    .answer {{ margin-top: 14px; background: #020617; border: 1px solid #334155; border-radius: 10px; padding: 14px; line-height: 1.6; font-size: 0.92rem; display: none; }}
+    .answer p {{ margin: 0 0 10px; }}
+    .answer p:last-child {{ margin-bottom: 0; }}
+    .answer ol, .answer ul {{ margin: 6px 0 10px; padding-left: 22px; }}
+    .answer li {{ margin: 5px 0; }}
+    .answer strong {{ color: #f8fafc; font-weight: 600; }}
+    .answer code {{ background: #1e293b; padding: 1px 5px; border-radius: 4px; font-size: 0.86em; }}
     .answer a {{ color: #38bdf8; }}
-    .answer.error {{ border-color: #dc2626; color: #fecaca; background: #450a0a; }}
+    .answer .citations {{ margin-top: 12px; padding-top: 10px; border-top: 1px solid #1e293b; font-size: 0.84rem; color: #94a3b8; }}
+    .answer .citations div {{ margin: 3px 0; word-break: break-all; }}
+    .answer.error {{ border-color: #dc2626; color: #fecaca; background: #450a0a; white-space: pre-wrap; }}
     pre {{ background: #020617; border: 1px solid #334155; border-radius: 10px; padding: 16px; overflow-x: auto; font-size: 0.82rem; line-height: 1.5; max-height: 460px; }}
     code {{ color: #cbd5e1; }}
   </style>
@@ -244,10 +252,111 @@ def render_dashboard_html(
           .replace(/'/g, "&#39;");
       }}
 
-      function linkifySafe(text) {{
-        return escapeHtml(text).replace(/(https?:\\/\\/[^\\s<)"']+)/g, function (url) {{
-          return '<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + url + '</a>';
+      function formatInline(rawText) {{
+        const tokens = [];
+        function stash(htmlChunk) {{
+          const key = "\\u0000" + tokens.length + "\\u0000";
+          tokens.push(htmlChunk);
+          return key;
+        }}
+        let s = escapeHtml(rawText);
+        s = s.replace(/`([^`]+)`/g, function (_, code) {{
+          return stash("<code>" + code + "</code>");
         }});
+        s = s.replace(/\\[([^\\]]+)\\]\\((https?:\\/\\/[^\\s)]+)\\)/g, function (_, label, url) {{
+          return stash('<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + label + '</a>');
+        }});
+        s = s.replace(/(https?:\\/\\/[^\\s<)"']+)/g, function (match) {{
+          let url = match;
+          let trail = "";
+          while (url.length > 0 && ".,;:)]".indexOf(url[url.length - 1]) !== -1) {{
+            trail = url[url.length - 1] + trail;
+            url = url.slice(0, -1);
+          }}
+          if (!url) return match;
+          return stash('<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + url + '</a>') + trail;
+        }});
+        s = s.replace(/\\*\\*([^*]+)\\*\\*/g, "<strong>$1</strong>");
+        s = s.replace(/\\u0000(\\d+)\\u0000/g, function (_, idx) {{
+          return tokens[Number(idx)] || "";
+        }});
+        return s;
+      }}
+
+      function renderMarkdownSafe(text) {{
+        const lines = String(text || "").replace(/\\r\\n/g, "\\n").split("\\n");
+        const blocks = [];
+        const citations = [];
+        let listType = null;
+        let listItems = [];
+        let paraLines = [];
+
+        function flushList() {{
+          if (listType && listItems.length) {{
+            blocks.push("<" + listType + ">" + listItems.map(function (item) {{
+              return "<li>" + item + "</li>";
+            }}).join("") + "</" + listType + ">");
+          }}
+          listType = null;
+          listItems = [];
+        }}
+
+        function flushPara() {{
+          if (paraLines.length) {{
+            blocks.push("<p>" + paraLines.join("<br>") + "</p>");
+          }}
+          paraLines = [];
+        }}
+
+        for (let i = 0; i < lines.length; i++) {{
+          const line = lines[i];
+          const trimmed = line.trim();
+          if (!trimmed) {{
+            flushList();
+            flushPara();
+            continue;
+          }}
+          const citeMatch = line.match(/^\\s*(?:[-*•]\\s+)?Article URL:\\s*(.+)$/i);
+          if (citeMatch) {{
+            flushList();
+            flushPara();
+            citations.push("Article URL: " + formatInline(citeMatch[1].trim()));
+            continue;
+          }}
+          const olMatch = line.match(/^\\s*\\d+[.)]\\s+(.+)$/);
+          if (olMatch) {{
+            flushPara();
+            if (listType !== "ol") {{
+              flushList();
+              listType = "ol";
+            }}
+            listItems.push(formatInline(olMatch[1]));
+            continue;
+          }}
+          const ulMatch = line.match(/^\\s*[-*•]\\s+(.+)$/);
+          if (ulMatch) {{
+            flushPara();
+            if (listType !== "ul") {{
+              flushList();
+              listType = "ul";
+            }}
+            listItems.push(formatInline(ulMatch[1]));
+            continue;
+          }}
+          flushList();
+          paraLines.push(formatInline(trimmed));
+        }}
+
+        flushList();
+        flushPara();
+
+        let out = blocks.join("");
+        if (citations.length) {{
+          out += '<div class="citations">' + citations.map(function (c) {{
+            return "<div>" + c + "</div>";
+          }}).join("") + "</div>";
+        }}
+        return out || "<p>(Empty response)</p>";
       }}
 
       input.addEventListener("input", function () {{
@@ -285,7 +394,7 @@ def render_dashboard_html(
             ansEl.textContent = data.error || ("Request failed (" + res.status + ")");
           }} else {{
             ansEl.className = "answer";
-            ansEl.innerHTML = linkifySafe(data.answer || "(Empty response)");
+            ansEl.innerHTML = renderMarkdownSafe(data.answer || "(Empty response)");
             if (typeof data.remaining === "number") {{
               const note = document.createElement("div");
               note.style.cssText = "color:#64748b;font-size:0.78rem;margin-top:10px;";

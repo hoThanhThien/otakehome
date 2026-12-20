@@ -80,6 +80,9 @@ def test_status_server_http_endpoints(tmp_path):
             assert "Job completed successfully." in body
             assert 'id="chat-form"' in body
             assert "/ask" in body
+            assert "renderMarkdownSafe" in body
+            assert ".answer ol, .answer ul" in body
+            assert "\x00" not in body
 
         with pytest.raises(urllib.error.HTTPError) as exc_info:
             urllib.request.urlopen(f"{base}/missing")

@@ -365,8 +365,10 @@ def _condense_with_model(
     rewrite_prompt = (
         f"Rewrite the draft answer below for the user question using only facts from the draft.\n"
         f"Requirements:\n"
-        f"- Output at most {max_bullets} concise flat bullet points starting with '- '.\n"
-        f"- Do NOT use sub-bullets, nested lists, or extra numbered steps.\n"
+        f"- Start with a brief bold lead-in (e.g., **To ...:**) when appropriate.\n"
+        f"- Output at most {max_bullets} concise, flat items (merge trivial micro-steps like logging in + navigating into one step; keep each item to 1 short sentence).\n"
+        f"- Bold UI paths/labels using **...** when present in the draft.\n"
+        f"- Do NOT use sub-bullets or nested lists.\n"
         f"- Do NOT invent facts or URLs.\n"
         f"- End with 1 to {max_citations} lines formatted exactly as "
         f'"{citation_label} <url>" using only the provided URLs.\n'
