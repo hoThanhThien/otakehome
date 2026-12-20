@@ -188,3 +188,124 @@ def test_sync_articles_supports_api_key_fallback(tmp_path, monkeypatch):
     stats = syncer.sync_articles([_sample_articles()[0]], data_dir=tmp_path)
     assert created_keys == ["sk-test-fallback"]
     assert stats["added"] == 1
+
+
+class FakeGeminiDocuments:
+    def __init__(self):
+        self.deleted = []
+
+    def delete(self, name, config=None):
+        self.deleted.append((name, config))
+
+
+class FakeGeminiFileSearchStores:
+    def __init__(self):
+        self.created = []
+        self.uploaded = []
+        self.documents = FakeGeminiDocuments()
+
+    def create(self, config):
+        store_name = f"fileSearchStores/fake-store-{len(self.created) + 1}"
+        self.created.append((store_name, config))
+        return SimpleNamespace(name=store_name)
+
+    def upload_to_file_search_store(self, file, file_search_store_name, config):
+        idx = len(self.uploaded) + 1
+        self.uploaded.append((file, file_search_store_name, config))
+        doc_name = f"{file_search_store_name}/documents/doc-{idx}"
+        return SimpleNamespace(
+            done=False,
+            name=f"operations/op-{idx}",
+            error=None,
+            response=SimpleNamespace(document_name=doc_name),
+        )
+
+
+class FakeGeminiOperations:
+    def get(self, operation):
+        return SimpleNamespace(
+            done=True,
+            name=operation.name,
+            error=None,
+            response=operation.response,
+        )
+
+
+class FakeGeminiClient:
+    def __init__(self):
+        self.file_search_stores = FakeGeminiFileSearchStores()
+        self.operations = FakeGeminiOperations()
+
+
+def test_resolve_provider_auto_detection(monkeypatch):
+    for key in ("AI_PROVIDER", "GEMINI_API_KEY", "GOOGLE_API_KEY", "OPENAI_API_KEY", "API_KEY"):
+        monkeypatch.delenv(key, raising=False)
+
+    assert syncer.resolve_provider() == "openai"
+
+    monkeypatch.setenv("GEMINI_API_KEY", "AIzaSyTest123")
+    assert syncer.resolve_provider() == "gemini"
+
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-test-123")
+    assert syncer.resolve_provider() == "openai"
+    assert syncer.resolve_provider("gemini") == "gemini"
+
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    monkeypatch.setenv("API_KEY", "AIzaSyGeneric")
+    assert syncer.resolve_provider() == "gemini"
+
+    monkeypatch.setenv("API_KEY", "sk-generic")
+    assert syncer.resolve_provider() == "openai"
+
+
+def test_sync_articles_gemini_lifecycle_add_skip_update_delete(tmp_path, monkeypatch):
+    monkeypatch.delenv("GEMINI_FILE_SEARCH_STORE_NAME", raising=False)
+    monkeypatch.setenv("MAX_ARTICLES", "100")
+    monkeypatch.setattr(syncer.time, "sleep", lambda _: None)
+    client = FakeGeminiClient()
+    articles = _sample_articles()
+
+    # 1. Initial add
+    stats1 = syncer.sync_articles(articles, client=client, data_dir=tmp_path, provider="gemini")
+    assert stats1["provider"] == "gemini"
+    assert stats1["added"] == 2
+    assert stats1["updated"] == 0
+    assert stats1["skipped"] == 0
+    assert stats1["deleted"] == 0
+    assert stats1["files_embedded"] == 2
+    assert stats1["chunks_embedded"] == 2
+    assert stats1["vector_store_id"] == "fileSearchStores/fake-store-1"
+    assert client.file_search_stores.created[0][1]["embedding_model"] == "models/gemini-embedding-2"
+
+    manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
+    assert manifest["provider"] == "gemini"
+    assert manifest["providers"]["gemini"]["vector_store_id"] == "fileSearchStores/fake-store-1"
+
+    # 2. Unchanged -> all skipped
+    stats2 = syncer.sync_articles(articles, client=client, data_dir=tmp_path, provider="gemini")
+    assert stats2["added"] == 0
+    assert stats2["updated"] == 0
+    assert stats2["skipped"] == 2
+    assert stats2["deleted"] == 0
+    assert len(client.file_search_stores.uploaded) == 2
+
+    # 3. Modify 1 article -> 1 updated, old Gemini document force-deleted
+    updated_articles = [dict(articles[0]), dict(articles[1])]
+    updated_articles[0]["markdown"] += "\n\nStep 3: Save and publish."
+    stats3 = syncer.sync_articles(updated_articles, client=client, data_dir=tmp_path, provider="gemini")
+    assert stats3["updated"] == 1
+    assert stats3["skipped"] == 1
+    assert (
+        "fileSearchStores/fake-store-1/documents/doc-1",
+        {"force": True},
+    ) in client.file_search_stores.documents.deleted
+
+    # 4. Remove 1 article -> 1 deleted
+    stats4 = syncer.sync_articles([updated_articles[0]], client=client, data_dir=tmp_path, provider="gemini")
+    assert stats4["deleted"] == 1
+    assert stats4["skipped"] == 1
+    assert (
+        "fileSearchStores/fake-store-1/documents/doc-2",
+        {"force": True},
+    ) in client.file_search_stores.documents.deleted

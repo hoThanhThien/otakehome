@@ -3,9 +3,13 @@ import json
 import logging
 import os
 import re
+import time
 from pathlib import Path
 
 from openai import OpenAI
+
+SUPPORTED_PROVIDERS = ("openai", "gemini")
+GEMINI_EMBEDDING_MODEL = "models/gemini-embedding-2"
 
 
 def _paths(data_dir=None):
@@ -20,6 +24,63 @@ def _paths(data_dir=None):
 
 def sha256(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def resolve_provider(provider=None):
+    explicit = (provider if provider is not None else os.getenv("AI_PROVIDER", "")).strip().lower()
+    if explicit and explicit != "auto":
+        if explicit not in SUPPORTED_PROVIDERS:
+            raise ValueError(
+                f"Unsupported AI provider '{explicit}'. Use one of: auto, {', '.join(SUPPORTED_PROVIDERS)}."
+            )
+        return explicit
+
+    has_gemini = bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip())
+    has_openai = bool((os.getenv("OPENAI_API_KEY") or "").strip())
+    if has_gemini and not has_openai:
+        return "gemini"
+    if has_openai:
+        return "openai"
+
+    generic_key = (os.getenv("API_KEY") or "").strip()
+    if generic_key:
+        return "gemini" if generic_key.startswith("AIza") else "openai"
+    return "openai"
+
+
+def _store_env_var_name(provider):
+    return "GEMINI_FILE_SEARCH_STORE_NAME" if provider == "gemini" else "OPENAI_VECTOR_STORE_ID"
+
+
+def _get_api_key(provider):
+    if provider == "gemini":
+        return (
+            os.getenv("GEMINI_API_KEY")
+            or os.getenv("GOOGLE_API_KEY")
+            or os.getenv("API_KEY")
+            or ""
+        ).strip()
+    return (os.getenv("OPENAI_API_KEY") or os.getenv("API_KEY") or "").strip()
+
+
+def _get_env_store_id(provider):
+    return os.getenv(_store_env_var_name(provider), "").strip()
+
+
+def _create_gemini_client(api_key):
+    from google import genai
+
+    return genai.Client(api_key=api_key)
+
+
+def _create_client(provider):
+    api_key = _get_api_key(provider)
+    if not api_key:
+        expected = "GEMINI_API_KEY" if provider == "gemini" else "OPENAI_API_KEY"
+        raise RuntimeError(f"{expected} (or API_KEY) is missing. Set it in .env or environment.")
+    if provider == "gemini":
+        return _create_gemini_client(api_key)
+    return OpenAI(api_key=api_key)
 
 
 def _tail_overlap(text, overlap):
@@ -93,11 +154,48 @@ def split_into_chunks(text, max_chars=1400, overlap=180):
     return chunks
 
 
+def _empty_provider_state():
+    return {"vector_store_id": "", "articles": {}}
+
+
 def load_manifest(data_dir=None):
     manifest_path = _paths(data_dir)["manifest_path"]
-    if manifest_path.exists():
-        return json.loads(manifest_path.read_text(encoding="utf-8"))
-    return {"vector_store_id": "", "articles": {}}
+    if not manifest_path.exists():
+        return {
+            "provider": "",
+            "vector_store_id": "",
+            "articles": {},
+            "providers": {name: _empty_provider_state() for name in SUPPORTED_PROVIDERS},
+        }
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    providers = manifest.setdefault("providers", {})
+    for name in SUPPORTED_PROVIDERS:
+        state = providers.setdefault(name, _empty_provider_state())
+        state.setdefault("vector_store_id", "")
+        state.setdefault("articles", {})
+
+    # Migrate legacy single-provider manifests into providers["openai"].
+    legacy_owner = (manifest.get("provider") or "openai").strip().lower()
+    if legacy_owner not in SUPPORTED_PROVIDERS:
+        legacy_owner = "openai"
+    owner_state = providers[legacy_owner]
+    if not owner_state["vector_store_id"] and manifest.get("vector_store_id"):
+        owner_state["vector_store_id"] = manifest["vector_store_id"]
+    if not owner_state["articles"] and manifest.get("articles"):
+        owner_state["articles"] = dict(manifest["articles"])
+
+    return manifest
+
+
+def get_stored_vector_store_id(provider, data_dir=None):
+    manifest = load_manifest(data_dir)
+    stored = (manifest.get("providers", {}).get(provider, {}).get("vector_store_id") or "").strip()
+    if stored:
+        return stored
+    if (manifest.get("provider") or "") in ("", provider):
+        return (manifest.get("vector_store_id") or "").strip()
+    return ""
 
 
 def save_manifest(manifest, data_dir=None):
@@ -109,18 +207,131 @@ def save_manifest(manifest, data_dir=None):
     temp.replace(manifest_path)
 
 
-def remove_old_chunks(client, vector_store_id, old_record):
-    for file_id in old_record.get("file_ids", []):
+class _OpenAIStoreAdapter:
+    def __init__(self, client):
+        self.client = client
+
+    def create_store(self, name):
+        store = self.client.vector_stores.create(name=name)
+        return store.id
+
+    def upload_chunk(self, store_id, chunk_path, chunk_name, article):
+        with open(chunk_path, "rb") as fh:
+            uploaded = self.client.files.create(file=fh, purpose="assistants")
+        attached = self.client.vector_stores.files.create_and_poll(
+            vector_store_id=store_id, file_id=uploaded.id
+        )
+        if attached.status != "completed":
+            raise RuntimeError(f"Indexing failed for {chunk_name}: {attached.status}")
+        return uploaded.id
+
+    def delete_file(self, store_id, file_id):
         try:
-            client.vector_stores.files.delete(
-                vector_store_id=vector_store_id, file_id=file_id
+            self.client.vector_stores.files.delete(
+                vector_store_id=store_id, file_id=file_id
             )
         except Exception as exc:
             logging.warning("Could not detach old vector file %s: %s", file_id, exc)
         try:
-            client.files.delete(file_id)
+            self.client.files.delete(file_id)
         except Exception as exc:
             logging.warning("Could not delete old file %s: %s", file_id, exc)
+
+
+def _is_retryable_gemini_error(exc):
+    message = str(exc).lower()
+    return "429" in message or "resource_exhausted" in message or "quota" in message
+
+
+def _extract_gemini_document_name(store_id, response):
+    doc_name = ""
+    if isinstance(response, dict):
+        doc_name = response.get("documentName") or response.get("document_name") or ""
+    elif response is not None:
+        doc_name = (
+            getattr(response, "document_name", None)
+            or getattr(response, "documentName", None)
+            or ""
+        )
+    doc_name = str(doc_name).strip()
+    if doc_name and not doc_name.startswith("fileSearchStores/"):
+        return f"{store_id}/documents/{doc_name}"
+    return doc_name
+
+
+class _GeminiStoreAdapter:
+    def __init__(self, client, poll_interval=2.0, max_retries=3):
+        self.client = client
+        self.poll_interval = poll_interval
+        self.max_retries = max_retries
+
+    def create_store(self, name):
+        store = self.client.file_search_stores.create(
+            config={
+                "display_name": name,
+                "embedding_model": GEMINI_EMBEDDING_MODEL,
+            }
+        )
+        return store.name
+
+    def upload_chunk(self, store_id, chunk_path, chunk_name, article):
+        config = {
+            "display_name": chunk_name,
+            "mime_type": "text/markdown",
+            "custom_metadata": [
+                {"key": "article_url", "string_value": article["url"]},
+                {"key": "title", "string_value": (article.get("title") or "")[:200]},
+            ],
+        }
+        operation = None
+        for attempt in range(self.max_retries + 1):
+            try:
+                operation = self.client.file_search_stores.upload_to_file_search_store(
+                    file=str(chunk_path),
+                    file_search_store_name=store_id,
+                    config=config,
+                )
+                break
+            except Exception as exc:
+                if _is_retryable_gemini_error(exc) and attempt < self.max_retries:
+                    delay = float(2 ** attempt)
+                    logging.warning("Gemini upload rate-limited for %s; retrying in %.1fs", chunk_name, delay)
+                    time.sleep(delay)
+                    continue
+                raise
+
+        while not operation.done:
+            time.sleep(self.poll_interval)
+            operation = self.client.operations.get(operation)
+
+        error = getattr(operation, "error", None)
+        if error:
+            raise RuntimeError(f"Gemini indexing failed for {chunk_name}: {error}")
+
+        doc_name = _extract_gemini_document_name(store_id, getattr(operation, "response", None))
+        if not doc_name:
+            raise RuntimeError(f"Gemini upload completed without document_name for {chunk_name}")
+        return doc_name
+
+    def delete_file(self, store_id, doc_name):
+        try:
+            self.client.file_search_stores.documents.delete(
+                name=doc_name, config={"force": True}
+            )
+        except Exception as exc:
+            logging.warning("Could not delete old Gemini document %s: %s", doc_name, exc)
+
+
+def _make_adapter(provider, client):
+    if provider == "gemini":
+        return _GeminiStoreAdapter(client)
+    return _OpenAIStoreAdapter(client)
+
+
+def remove_old_chunks(client, vector_store_id, old_record, provider="openai"):
+    adapter = _make_adapter(provider, client)
+    for file_id in old_record.get("file_ids", []):
+        adapter.delete_file(vector_store_id, file_id)
 
 
 def _remove_local_files(slug, paths):
@@ -155,66 +366,71 @@ def save_scraped_articles(articles, data_dir=None):
     return len(articles)
 
 
-def _persist_env_vector_store_id(vector_store_id):
+def _persist_env_store_id(provider, store_id):
+    env_var = _store_env_var_name(provider)
     env_file = Path(".env")
     if not env_file.exists():
         logging.info(
-            "Vector store ID saved to manifest.json; set OPENAI_VECTOR_STORE_ID=%s in environment if desired",
-            vector_store_id,
+            "Store ID saved to manifest.json; set %s=%s in environment if desired",
+            env_var,
+            store_id,
         )
         return
     current = env_file.read_text(encoding="utf-8")
-    pattern = re.compile(r"^OPENAI_VECTOR_STORE_ID=.*$", re.MULTILINE)
+    pattern = re.compile(rf"^{env_var}=.*$", re.MULTILINE)
     if pattern.search(current):
-        match = re.search(r"^OPENAI_VECTOR_STORE_ID=(.*)$", current, re.MULTILINE)
+        match = re.search(rf"^{env_var}=(.*)$", current, re.MULTILINE)
         if match and match.group(1).strip():
             return
-        updated = pattern.sub(f"OPENAI_VECTOR_STORE_ID={vector_store_id}", current, count=1)
+        updated = pattern.sub(f"{env_var}={store_id}", current, count=1)
         env_file.write_text(updated, encoding="utf-8")
     else:
         env_file.write_text(
-            current.rstrip() + f"\nOPENAI_VECTOR_STORE_ID={vector_store_id}\n",
+            current.rstrip() + f"\n{env_var}={store_id}\n",
             encoding="utf-8",
         )
 
 
-def _get_api_key():
-    return (os.getenv("OPENAI_API_KEY") or os.getenv("API_KEY") or "").strip()
+def _mirror_active_state(manifest, provider, state):
+    manifest["provider"] = provider
+    manifest["vector_store_id"] = state["vector_store_id"]
+    manifest["articles"] = state["articles"]
 
 
-def sync_articles(articles, client=None, data_dir=None):
+def sync_articles(articles, client=None, data_dir=None, provider=None):
+    active_provider = resolve_provider(provider)
     if client is None:
-        api_key = _get_api_key()
-        if not api_key:
-            raise RuntimeError("OPENAI_API_KEY (or API_KEY) is missing. Set it in .env or environment.")
-        client = OpenAI(api_key=api_key)
+        client = _create_client(active_provider)
+    adapter = _make_adapter(active_provider, client)
 
     paths = _paths(data_dir)
     manifest = load_manifest(data_dir)
-    old_articles = manifest.setdefault("articles", {})
+    provider_state = manifest["providers"].setdefault(active_provider, _empty_provider_state())
+    old_articles = provider_state.setdefault("articles", {})
 
-    vector_store_id = (
-        os.getenv("OPENAI_VECTOR_STORE_ID", "").strip()
-        or (manifest.get("vector_store_id") or "").strip()
+    store_id = (
+        _get_env_store_id(active_provider)
+        or (provider_state.get("vector_store_id") or "").strip()
     )
-    if not vector_store_id:
-        store = client.vector_stores.create(name="OptiBot Support Knowledge Base")
-        vector_store_id = store.id
-        logging.info("Created vector store: %s", vector_store_id)
-        os.environ["OPENAI_VECTOR_STORE_ID"] = vector_store_id
-        _persist_env_vector_store_id(vector_store_id)
+    if not store_id:
+        store_id = adapter.create_store("OptiBot Support Knowledge Base")
+        logging.info("Created %s store: %s", active_provider, store_id)
+        os.environ[_store_env_var_name(active_provider)] = store_id
+        _persist_env_store_id(active_provider, store_id)
 
-    manifest["vector_store_id"] = vector_store_id
+    provider_state["vector_store_id"] = store_id
+    _mirror_active_state(manifest, active_provider, provider_state)
     save_manifest(manifest, data_dir)
 
     stats = {
+        "provider": active_provider,
         "added": 0,
         "updated": 0,
         "skipped": 0,
         "deleted": 0,
         "files_embedded": 0,
         "chunks_embedded": 0,
-        "vector_store_id": vector_store_id,
+        "vector_store_id": store_id,
     }
 
     current_urls = {article["url"] for article in articles}
@@ -230,7 +446,8 @@ def sync_articles(articles, client=None, data_dir=None):
 
         status = "updated" if old else "added"
         if old:
-            remove_old_chunks(client, vector_store_id, old)
+            for old_file_id in old.get("file_ids", []):
+                adapter.delete_file(store_id, old_file_id)
             if paths["chunks_dir"].exists():
                 for stale_chunk in paths["chunks_dir"].glob(f"{old.get('slug', '')}__chunk_*.md"):
                     stale_chunk.unlink()
@@ -253,14 +470,8 @@ def sync_articles(articles, client=None, data_dir=None):
                 f"{chunk}\n",
                 encoding="utf-8",
             )
-            with open(chunk_path, "rb") as fh:
-                uploaded = client.files.create(file=fh, purpose="assistants")
-            attached = client.vector_stores.files.create_and_poll(
-                vector_store_id=vector_store_id, file_id=uploaded.id
-            )
-            if attached.status != "completed":
-                raise RuntimeError(f"Indexing failed for {chunk_name}: {attached.status}")
-            new_file_ids.append(uploaded.id)
+            file_id = adapter.upload_chunk(store_id, chunk_path, chunk_name, article)
+            new_file_ids.append(file_id)
             stats["chunks_embedded"] += 1
 
         old_articles[url] = {
@@ -272,6 +483,7 @@ def sync_articles(articles, client=None, data_dir=None):
         }
         stats[status] += 1
         stats["files_embedded"] += 1
+        _mirror_active_state(manifest, active_provider, provider_state)
         save_manifest(manifest, data_dir)
         logging.info("%s | %s | chunks=%d", status.upper(), article["title"], len(chunks))
 
@@ -280,11 +492,13 @@ def sync_articles(articles, client=None, data_dir=None):
         stale_urls = [u for u in list(old_articles.keys()) if u not in current_urls]
         for stale_url in stale_urls:
             stale_record = old_articles.pop(stale_url)
-            remove_old_chunks(client, vector_store_id, stale_record)
+            for old_file_id in stale_record.get("file_ids", []):
+                adapter.delete_file(store_id, old_file_id)
             _remove_local_files(stale_record.get("slug", ""), paths)
             stats["deleted"] += 1
+            _mirror_active_state(manifest, active_provider, provider_state)
             save_manifest(manifest, data_dir)
             logging.info("DELETED | %s", stale_record.get("title", stale_url))
 
-    logging.info("Vector store ID: %s", vector_store_id)
+    logging.info("Provider=%s | Store ID: %s", active_provider, store_id)
     return stats

@@ -93,3 +93,45 @@ def test_main_ask_command(monkeypatch, capsys):
     monkeypatch.setattr(main, "ask_assistant", lambda q: f"Echo: {q}")
     main.main(["ask", "--question", "How do I add a YouTube video?"])
     assert "Echo: How do I add a YouTube video?" in capsys.readouterr().out
+
+
+def test_ask_assistant_gemini_uses_interactions_api_and_file_search(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.delenv("GEMINI_FILE_SEARCH_STORE_NAME", raising=False)
+    monkeypatch.setenv("GEMINI_API_KEY", "AIzaSyTestKey")
+    (tmp_path / "manifest.json").write_text(
+        json.dumps({
+            "provider": "gemini",
+            "vector_store_id": "fileSearchStores/demo-store",
+            "articles": {},
+            "providers": {
+                "gemini": {"vector_store_id": "fileSearchStores/demo-store", "articles": {}},
+                "openai": {"vector_store_id": "", "articles": {}},
+            },
+        }),
+        encoding="utf-8",
+    )
+
+    captured = {}
+
+    class DummyGeminiClient:
+        def __init__(self, api_key):
+            captured["api_key"] = api_key
+            self.interactions = self
+
+        def create(self, **kwargs):
+            captured["kwargs"] = kwargs
+            return SimpleNamespace(output_text="Gemini answer with Article URL: https://support.optisigns.com/1")
+
+    monkeypatch.setattr(assistant, "_create_gemini_client", lambda key: DummyGeminiClient(key))
+    output = assistant.ask_assistant("How do I add a YouTube video?", data_dir=tmp_path)
+
+    assert "Article URL:" in output
+    assert captured["api_key"] == "AIzaSyTestKey"
+    assert captured["kwargs"]["model"] == "gemini-4-hydrogen"
+    assert captured["kwargs"]["system_instruction"] == assistant.SYSTEM_PROMPT
+    assert captured["kwargs"]["tools"] == [{
+        "type": "file_search",
+        "file_search_store_names": ["fileSearchStores/demo-store"],
+    }]

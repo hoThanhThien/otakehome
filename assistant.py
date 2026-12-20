@@ -2,7 +2,13 @@ import os
 
 from openai import OpenAI
 
-from syncer import load_manifest
+from syncer import (
+    _get_api_key,
+    _get_env_store_id,
+    _store_env_var_name,
+    get_stored_vector_store_id,
+    resolve_provider,
+)
 
 SYSTEM_PROMPT = (
     "You are OptiBot, the customer-support bot for OptiSigns.com.\n"
@@ -13,21 +19,46 @@ SYSTEM_PROMPT = (
 )
 
 
-def ask_assistant(question, client=None, data_dir=None):
-    vector_store_id = (
-        os.getenv("OPENAI_VECTOR_STORE_ID", "").strip()
-        or (load_manifest(data_dir).get("vector_store_id") or "").strip()
+def _create_gemini_client(api_key):
+    from google import genai
+
+    return genai.Client(api_key=api_key)
+
+
+def ask_assistant(question, client=None, data_dir=None, provider=None):
+    active_provider = resolve_provider(provider)
+    store_id = (
+        _get_env_store_id(active_provider)
+        or get_stored_vector_store_id(active_provider, data_dir=data_dir)
     )
-    if not vector_store_id:
+    if not store_id:
+        env_var = _store_env_var_name(active_provider)
         raise RuntimeError(
-            "Set OPENAI_VECTOR_STORE_ID (or run sync first so manifest.json stores it)."
+            f"Set {env_var} (or run sync first so manifest.json stores it)."
         )
 
     if client is None:
-        api_key = (os.getenv("OPENAI_API_KEY") or os.getenv("API_KEY") or "").strip()
+        api_key = _get_api_key(active_provider)
         if not api_key:
-            raise RuntimeError("Set OPENAI_API_KEY (or API_KEY) first.")
-        client = OpenAI(api_key=api_key)
+            expected = "GEMINI_API_KEY" if active_provider == "gemini" else "OPENAI_API_KEY"
+            raise RuntimeError(f"Set {expected} (or API_KEY) first.")
+        if active_provider == "gemini":
+            client = _create_gemini_client(api_key)
+        else:
+            client = OpenAI(api_key=api_key)
+
+    if active_provider == "gemini":
+        model = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen")
+        interaction = client.interactions.create(
+            model=model,
+            system_instruction=SYSTEM_PROMPT,
+            input=question,
+            tools=[{
+                "type": "file_search",
+                "file_search_store_names": [store_id],
+            }],
+        )
+        return interaction.output_text or ""
 
     model = os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
     response = client.responses.create(
@@ -36,7 +67,7 @@ def ask_assistant(question, client=None, data_dir=None):
         input=question,
         tools=[{
             "type": "file_search",
-            "vector_store_ids": [vector_store_id],
+            "vector_store_ids": [store_id],
             "max_num_results": 5,
         }],
         include=["file_search_call.results"],

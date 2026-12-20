@@ -56,7 +56,8 @@ def main(argv=None):
 
     stats = sync_articles(articles)
     logging.info(
-        "SYNC SUMMARY | added=%s updated=%s skipped=%s deleted=%s files_embedded=%s chunks_embedded=%s vector_store_id=%s",
+        "SYNC SUMMARY | provider=%s added=%s updated=%s skipped=%s deleted=%s files_embedded=%s chunks_embedded=%s vector_store_id=%s",
+        stats.get("provider", "openai"),
         stats["added"],
         stats["updated"],
         stats["skipped"],
