@@ -46,7 +46,8 @@ jobs:
           echo "Waiting for Machine $MACHINE_ID to stop..."
           flyctl machine wait "$MACHINE_ID" --state stopped --timeout 1800 -a "$FLY_APP_NAME"
           echo "Checking exit code from Machine events..."
-          LAST_EVENT=$(flyctl machines list -a "$FLY_APP_NAME" --json | jq -r '.[0].events // [] | map(select(.type == "exit")) | last | .request.exit_event.exit_code // "unknown"')
+          # Fly.io omits exit_code (Go omitempty) when the process exits normally with code 0.
+          LAST_EVENT=$(flyctl machines list -a "$FLY_APP_NAME" --json | jq -r '.[0].events // [] | map(select(.type == "exit")) | last | if . == null then "unknown" else (.request.exit_event.exit_code // 0) end')
           echo "Last exit code: $LAST_EVENT"
           flyctl logs -a "$FLY_APP_NAME" --no-tail || true
           if [ "$LAST_EVENT" != "0" ]; then
