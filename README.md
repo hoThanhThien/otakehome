@@ -44,8 +44,40 @@ pytest tests/test_scraper.py -v                                # Run scraper, cl
 
 ## Scraping, Chunking & Delta Sync
 - **Scraper (`scraper.py`)**: Calls the Zendesk Help Center API (`/api/v2/help_center/en-us/articles.json?per_page=100`, with retry/backoff on `429`/`5xx`) and falls back to recursive XML sitemaps. Strips nav, header, footer, ads, scripts, styles, widgets, base64 images, and `javascript:` links while preserving ATX headings, relative links, and fenced code blocks.
-- **Chunking (`syncer.py`)**: Splits each cleaned Markdown body on paragraph boundaries with a **1,400-character** max size and **180-character** overlap (snapped to word boundaries). Each chunk prepends the title, `Article URL:`, and chunk index once so retrieval retains citation context without duplicating headers.
 - **Delta Sync**: Computes a SHA-256 hash per normalized article. Unchanged articles are skipped; new/updated articles replace their remote files via API (Gemini `file_search_stores` or OpenAI `vector_stores`, checkpointed per article in `data/manifest.json`); removed articles are deleted when uncapped. Logs `provider`, `added`, `updated`, `skipped`, `deleted`, `files_embedded`, and `chunks_embedded`.
+
+### Chunking Strategy
+
+The system uses paragraph-based chunking to split cleaned Markdown articles into smaller, context-preserving segments.
+
+**Configuration:**
+- Maximum chunk size: 1,400 characters.
+- Chunk overlap: 180 characters.
+- Split boundary: Paragraph boundaries.
+- Word boundary preservation: Yes.
+
+**Implementation:**
+
+1. Split the Markdown content at paragraph boundaries.
+2. Combine paragraphs until the maximum chunk size is reached.
+3. Apply a 180-character overlap between consecutive chunks to preserve context across chunk boundaries.
+4. Snap chunk boundaries to word boundaries to avoid splitting words.
+5. Prepend the article title, Article URL, and chunk index to each chunk to preserve source attribution.
+
+**Design Rationale:**
+
+- Paragraph-based splitting preserves the semantic structure of the original documentation.
+- A 1,400-character limit keeps chunks focused and reduces irrelevant context during retrieval.
+- The 180-character overlap helps retain information that spans adjacent chunks.
+- Preserving article metadata ensures retrieved content can be traced back to its original source for citations.
+
+**Trade-offs:**
+
+Smaller chunks improve retrieval granularity but may lose broader context. Larger chunks retain more context but can introduce irrelevant information. The selected configuration balances retrieval precision, contextual continuity, and indexing efficiency.
+
+**Long Paragraph Handling:**
+
+Paragraphs exceeding the maximum chunk size are split into smaller segments while preserving word boundaries and applying the configured overlap.
 
 ## Docker
 ```bash
