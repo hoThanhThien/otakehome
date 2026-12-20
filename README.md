@@ -95,4 +95,4 @@ docker run --rm -e API_KEY=YOUR_KEY -v kb-data:/app/data kb-sync-worker main.py
 Question: **"How do I add a YouTube video?"** (AI Studio / OpenAI Playground / `python main.py ask`, using the verbatim system prompt in `assistant.py`).
 
 ![OptiBot YouTube Answer Screenshot](docs/screenshot-youtube.png)
-_(Save your screenshot to `docs/screenshot-youtube.png` after adding your API key.)_
+_OpenAI Playground (`gpt-4o-mini`) returning a verified answer with file-search citation (`the-new-designer-complete-feature-guide-57645638683411__chunk_020.md`) and a link to the New Designer Complete Feature Guide._
