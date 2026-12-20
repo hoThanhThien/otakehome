@@ -318,7 +318,13 @@ def enforce_response_format(
 
         folded_items = [_fold_sub_items(parent, subs) for parent, subs in top_items]
         was_truncated = len(folded_items) > max_bullets
-        kept_items = [f"- {item}" for item in folded_items[:max_bullets]]
+        if top_is_numbered:
+            kept_items = [
+                f"{idx}. {item}"
+                for idx, item in enumerate(folded_items[:max_bullets], start=1)
+            ]
+        else:
+            kept_items = [f"- {item}" for item in folded_items[:max_bullets]]
 
         sections = []
         intro_trimmed = _trim_blank_edges(intro_lines)
@@ -367,6 +373,7 @@ def _condense_with_model(
         f"Requirements:\n"
         f"- Start with a brief bold lead-in (e.g., **To ...:**) when appropriate.\n"
         f"- Output at most {max_bullets} concise, flat items (merge trivial micro-steps like logging in + navigating into one step; keep each item to 1 short sentence).\n"
+        f"- Use flat numbered steps (1., 2., ...) for step-by-step / how-to instructions (or when the draft uses numbered steps); use flat '- ' bullets for non-sequential facts.\n"
         f"- Bold UI paths/labels using **...** when present in the draft.\n"
         f"- Do NOT use sub-bullets or nested lists.\n"
         f"- Do NOT invent facts or URLs.\n"

@@ -302,12 +302,37 @@ def test_enforce_response_format_condenses_youtube_playlist_and_picks_doc_url():
 
     list_lines = [line for line in formatted.splitlines() if line.startswith(("- ", "* ", "• ")) or (len(line) > 2 and line[0].isdigit() and line[1] in ".)")]
     assert len(list_lines) == 5
-    assert all(line.startswith("- ") for line in list_lines)
+    assert [line[:3] for line in list_lines] == ["1. ", "2. ", "3. ", "4. ", "5. "]
     assert "Enter the required details: **Name**: A name for your playlist asset.; **URL**: Paste the YouTube Playlist link here.; Optionally, toggle Caption and Shuffle if desired." in formatted
     assert ": ;" not in formatted
     assert "For additional details, see" not in formatted
     assert "Article URL: https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns" in formatted
     assert "Article URL: https://app.optisigns.com/" not in formatted
+
+
+def test_enforce_response_format_preserves_bullet_style_for_unordered_list():
+    raw = (
+        "Key highlights:\n\n"
+        "- Point one\n"
+        "- Point two\n"
+        "- Point three\n"
+        "- Point four\n"
+        "- Point five\n"
+        "- Point six\n\n"
+        "Article URL: https://docs.example.com/highlights"
+    )
+
+    formatted = assistant.enforce_response_format(raw)
+    list_lines = [line for line in formatted.splitlines() if line.startswith("- ")]
+    assert list_lines == [
+        "- Point one",
+        "- Point two",
+        "- Point three",
+        "- Point four",
+        "- Point five",
+    ]
+    assert "See the documentation link below for full details." in formatted
+    assert formatted.endswith("Article URL: https://docs.example.com/highlights")
 
 
 def test_enforce_response_format_trims_excess_citations_and_never_fabricates_url():
