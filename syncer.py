@@ -479,8 +479,9 @@ def sync_articles(articles, client=None, data_dir=None, provider=None):
     if not store_id:
         store_id = adapter.create_store("OptiBot Support Knowledge Base")
         logging.info("Created %s store: %s", active_provider, store_id)
-        os.environ[_store_env_var_name(active_provider)] = store_id
-        _persist_env_store_id(active_provider, store_id)
+        if data_dir is None:
+            os.environ[_store_env_var_name(active_provider)] = store_id
+            _persist_env_store_id(active_provider, store_id)
 
     provider_state["vector_store_id"] = store_id
     _mirror_active_state(manifest, active_provider, provider_state)

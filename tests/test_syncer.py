@@ -1,4 +1,5 @@
 import json
+import os
 from types import SimpleNamespace
 
 import pytest
@@ -174,6 +175,9 @@ def test_sync_articles_checkpoints_manifest_on_mid_run_failure(tmp_path, monkeyp
 
 
 def test_sync_articles_supports_api_key_fallback(tmp_path, monkeypatch):
+    monkeypatch.delenv("AI_PROVIDER", raising=False)
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("GOOGLE_API_KEY", raising=False)
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
     monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
     monkeypatch.setenv("API_KEY", "sk-test-fallback")
@@ -309,3 +313,20 @@ def test_sync_articles_gemini_lifecycle_add_skip_update_delete(tmp_path, monkeyp
         "fileSearchStores/fake-store-1/documents/doc-2",
         {"force": True},
     ) in client.file_search_stores.documents.deleted
+
+
+def test_sync_articles_custom_data_dir_does_not_modify_dotenv(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.delenv("GEMINI_FILE_SEARCH_STORE_NAME", raising=False)
+    monkeypatch.setattr(
+        syncer,
+        "_persist_env_store_id",
+        lambda provider, store_id: pytest.fail("_persist_env_store_id must not be called when data_dir is set"),
+    )
+    monkeypatch.setattr(syncer.time, "sleep", lambda _: None)
+
+    syncer.sync_articles([_sample_articles()[0]], client=FakeOpenAI(), data_dir=tmp_path, provider="openai")
+    syncer.sync_articles([_sample_articles()[0]], client=FakeGeminiClient(), data_dir=tmp_path, provider="gemini")
+
+    assert os.getenv("OPENAI_VECTOR_STORE_ID") is None
+    assert os.getenv("GEMINI_FILE_SEARCH_STORE_NAME") is None

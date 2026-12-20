@@ -20,6 +20,9 @@ def test_system_prompt_matches_verbatim():
 
 
 def test_ask_assistant_reads_vector_store_id_from_manifest_and_api_key_fallback(tmp_path, monkeypatch):
+    monkeypatch.delenv("AI_PROVIDER", raising=False)
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("GOOGLE_API_KEY", raising=False)
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
     monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
     monkeypatch.setenv("API_KEY", "sk-from-api-key")
