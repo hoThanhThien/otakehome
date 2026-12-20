@@ -37,7 +37,7 @@ Uses `python:3.12-slim` with `ENTRYPOINT ["python"]` + `CMD ["main.py"]`; runs o
 ## Daily Job Deployment & Public Logs (Fly.io)
 - **App & Storage:** [fly.toml](fly.toml) runs a scale-to-zero Machine (`shared-cpu-1x`, `512MB`, `min_machines_running = 0`, region `sin`) with a 1 GB encrypted Fly Volume (`optibot_data`) mounted at `/data`, `fly secrets` for API credentials, and [status_server.py](status_server.py) serving live status & logs.
 - **Schedule:** [.github/workflows/daily-sync.yml](.github/workflows/daily-sync.yml) triggers `python main.py` daily at **09:00 `Asia/Ho_Chi_Minh`** (`0 2 * * *` UTC) and stops the Machine when done.
-- **Public Logs & Status Dashboard:** https://sondoc.io.vn *(DNS pending)* &nbsp;|&nbsp; https://optibot-daily-sync-thien.fly.dev (`/last-run`, `/logs`, `/health`)
+- **Public Logs & Status Dashboard:** https://sondoc.io.vn (`/last-run`, `/logs`, `/health`) &nbsp;|&nbsp; https://optibot-daily-sync-thien.fly.dev
 - **Fly.io Monitoring:** https://fly.io/apps/optibot-daily-sync-thien/monitoring (`flyctl logs -a optibot-daily-sync-thien`)
 - **Latest verified run (`2026-12-20T07:38:25Z`, `MAX_ARTICLES=40` smoke check, `54` tracked in manifest):** `Scraped: 40 | Added: 0 | Updated: 0 | Skipped: 40 | Failed: 0 | exit code: 0`.
 
