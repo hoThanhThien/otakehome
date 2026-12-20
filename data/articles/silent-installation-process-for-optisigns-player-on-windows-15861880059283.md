@@ -1,3 +1,11 @@
+---
+title: "Silent Installation process for OptiSigns Player on Windows"
+slug: "silent-installation-process-for-optisigns-player-on-windows-15861880059283"
+article_id: "15861880059283"
+source_url: "https://support.optisigns.com/hc/en-us/articles/15861880059283-Silent-Installation-process-for-OptiSigns-Player-on-Windows"
+updated_at: "2026-11-25T16:53:32Z"
+---
+
 # Silent Installation process for OptiSigns Player on Windows
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/15861880059283-Silent-Installation-process-for-OptiSigns-Player-on-Windows
@@ -44,7 +52,7 @@ or
 
 Then it will install in that folder.
 
-If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

@@ -1,3 +1,11 @@
+---
+title: "How to Use the Google Ads Dashboard App"
+slug: "how-to-use-the-google-ads-dashboard-app-48751096814995"
+article_id: "48751096814995"
+source_url: "https://support.optisigns.com/hc/en-us/articles/48751096814995-How-to-Use-the-Google-Ads-Dashboard-App"
+updated_at: "2026-11-25T17:03:41Z"
+---
+
 # How to Use the Google Ads Dashboard App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/48751096814995-How-to-Use-the-Google-Ads-Dashboard-App
@@ -150,4 +158,4 @@ You can also deploy it as part of a split screen, allowing you to show other ass
 
 ### That's all!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

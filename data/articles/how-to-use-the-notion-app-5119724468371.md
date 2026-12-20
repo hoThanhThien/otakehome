@@ -1,3 +1,11 @@
+---
+title: "How to Use the Notion App"
+slug: "how-to-use-the-notion-app-5119724468371"
+article_id: "5119724468371"
+source_url: "https://support.optisigns.com/hc/en-us/articles/5119724468371-How-to-Use-the-Notion-App"
+updated_at: "2026-11-25T18:04:59Z"
+---
+
 # How to Use the Notion App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/5119724468371-How-to-Use-the-Notion-App

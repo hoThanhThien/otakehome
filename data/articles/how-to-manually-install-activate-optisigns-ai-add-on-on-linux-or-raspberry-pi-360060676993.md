@@ -1,3 +1,11 @@
+---
+title: "How to manually install & activate OptiSigns AI Add-on on Linux or Raspberry Pi"
+slug: "how-to-manually-install-activate-optisigns-ai-add-on-on-linux-or-raspberry-pi-360060676993"
+article_id: "360060676993"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360060676993-How-to-manually-install-activate-OptiSigns-AI-Add-on-on-Linux-or-Raspberry-Pi"
+updated_at: "2026-11-25T17:55:49Z"
+---
+
 # How to manually install & activate OptiSigns AI Add-on on Linux or Raspberry Pi
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360060676993-How-to-manually-install-activate-OptiSigns-AI-Add-on-on-Linux-or-Raspberry-Pi

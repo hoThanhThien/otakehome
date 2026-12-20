@@ -1,3 +1,11 @@
+---
+title: "How to Configure Multi-Factor Authentication with your OptiSigns account."
+slug: "how-to-configure-multi-factor-authentication-with-your-optisigns-account-18381542133779"
+article_id: "18381542133779"
+source_url: "https://support.optisigns.com/hc/en-us/articles/18381542133779-How-to-Configure-Multi-Factor-Authentication-with-your-OptiSigns-account"
+updated_at: "2026-12-17T20:43:42Z"
+---
+
 # How to Configure Multi-Factor Authentication with your OptiSigns account.
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/18381542133779-How-to-Configure-Multi-Factor-Authentication-with-your-OptiSigns-account
@@ -55,9 +63,9 @@ You can download the Backup Codes.
 
 ![](https://support.optisigns.com/hc/article_attachments/18381755259155)
 
-You can turn off the **Text Message (SMS)** at any time, you can just click the "**Turn Off**" button.
+You can turn off the **Text Message (SMS)** at any time, you can just click the "**Turn Off**" button.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

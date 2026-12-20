@@ -1,3 +1,11 @@
+---
+title: "OptiSigns - Getting Started Guide"
+slug: "optisigns-getting-started-guide-18823504383891"
+article_id: "18823504383891"
+source_url: "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide"
+updated_at: "2026-12-08T23:06:48Z"
+---
+
 # OptiSigns - Getting Started Guide
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide

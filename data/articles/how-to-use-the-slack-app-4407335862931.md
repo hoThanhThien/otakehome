@@ -1,3 +1,11 @@
+---
+title: "How to Use the Slack App"
+slug: "how-to-use-the-slack-app-4407335862931"
+article_id: "4407335862931"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4407335862931-How-to-Use-the-Slack-App"
+updated_at: "2026-11-25T18:05:45Z"
+---
+
 # How to Use the Slack App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4407335862931-How-to-Use-the-Slack-App

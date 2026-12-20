@@ -1,3 +1,11 @@
+---
+title: "How to Use the Live TV with Ads App"
+slug: "how-to-use-the-live-tv-with-ads-app-1500006130902"
+article_id: "1500006130902"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500006130902-How-to-Use-the-Live-TV-with-Ads-App"
+updated_at: "2026-12-04T20:39:28Z"
+---
+
 # How to Use the Live TV with Ads App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500006130902-How-to-Use-the-Live-TV-with-Ads-App
@@ -46,7 +54,7 @@ Set up configuration for your Live TV with Ads app:
 
 ![Live TV with Ads setup form: Name, Ads Playlist, Ads Interval, Position, Ad Size, Animation](https://support.optisigns.com/hc/article_attachments/55119098933523)
 
-- Name: Name of your Asset, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+- Name: Name of your Asset, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
 - Ads Playlist: If you have more than 1 ads, you can make a playlist as your ads collection.
 - Ads Interval: How often the ads should be played. It's a good idea to have the Ads not to show up constantly, but pop in every few minutes.
 - Position: Where the ads will be played (Bottom Right, Top Left, etc.) or you can customize your own

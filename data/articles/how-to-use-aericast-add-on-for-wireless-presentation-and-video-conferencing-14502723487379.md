@@ -1,3 +1,11 @@
+---
+title: "How to use AeriCast Add-on for Wireless Presentation and Video Conferencing"
+slug: "how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing-14502723487379"
+article_id: "14502723487379"
+source_url: "https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing"
+updated_at: "2026-12-04T20:39:26Z"
+---
+
 # How to use AeriCast Add-on for Wireless Presentation and Video Conferencing
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing
@@ -37,7 +45,7 @@ The app can also be placed at the bottom strip of a [Split Screen](https://suppo
 
 First, you will need to have your [screens set up and paired](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
-Then log on to our portal: <http://app.optisigns.com/>
+Then log on to our portal: <http://app.optisigns.com/>
 
 Go to **Files/Assets →** **"App"** and search for the **"AeriCast Wireless Presentation"** app.
 
@@ -47,7 +55,7 @@ Enter your AeriCast Wireless Presentation app information:
 
 ![](https://support.optisigns.com/hc/article_attachments/14502481770131)
 
-- **Name:** Name of your AeriCast Wireless Presentation app, this is the name of the app in your asset list. It will not be displayed on your screens.
+- **Name:** Name of your AeriCast Wireless Presentation app, this is the name of the app in your asset list. It will not be displayed on your screens.
 - **Title:** Enter a title to be displayed on your screen. For example: "Welcome to Conf. Room N123"
 - **Message:** Enter a message to be displayed on your screen. This could be anything: a fun workplace meme, a reminder message, or instructions on how to use the room.
 - **Expires in:** The 4 digit presenter codes are set to expire every 10 minutes by default. This is to prevent someone saving the code and using it days or weeks later.
@@ -90,4 +98,4 @@ You can assign the AeriCast Wireless Presentation app directly to a screen by go
 You have configured the Aericast Wireless Presentation add-on.
 You can change these settings by clicking on it in the **Files/Assets** tab.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

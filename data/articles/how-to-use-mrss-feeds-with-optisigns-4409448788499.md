@@ -1,3 +1,11 @@
+---
+title: "How to use MRSS feeds with OptiSigns"
+slug: "how-to-use-mrss-feeds-with-optisigns-4409448788499"
+article_id: "4409448788499"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4409448788499-How-to-use-MRSS-feeds-with-OptiSigns"
+updated_at: "2026-11-25T18:05:36Z"
+---
+
 # How to use MRSS feeds with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4409448788499-How-to-use-MRSS-feeds-with-OptiSigns
@@ -16,9 +24,9 @@ With the OptiSigns MRSS app you can:
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
-Then log on to our portal: [https://app.optisigns.com/](http://app.optisigns.com/)
+Then log on to our portal: [https://app.optisigns.com/](http://app.optisigns.com/)
 
 Go to Files/Assets, Click on "App" and add MRSS feeds on your Account.
 
@@ -32,10 +40,10 @@ Enter your MRSS feed information:
 
 ![mceclip2.png](https://support.optisigns.com/hc/article_attachments/4409448790035)
 
-- Name: Name of your MRSS Feed app, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+- Name: Name of your MRSS Feed app, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
 - MRSS Feed URL: an MRSS feed format URL such as: <https://rss.nytimes.com/services/xml/rss/nyt/World.xml>
 - Transition Effect: Transition effect between your items.
-- Transition Speed: How fast you want your transitions to animate.
+- Transition Speed: How fast you want your transitions to animate.
 - Duration for Image: How long each images should show on your screen, default is 10 seconds.
 - Max Video Duration: Default is 0, which means the app will play each video till the end. You can set it to some other values to prevent too long videos. For example if you set this value to 60 seconds. If a video is longer than 60s, it will get cut off at 60s to play next item. If a video is less than 60s, it will play the duration of the video. This option would be applied to YouTube and Vimeo URLs as well.
 
@@ -60,4 +68,4 @@ You can assign the newly created wall to your screen by going to Screens, click 
 
 You can put the created social walls in a Playlist, Schedule too.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

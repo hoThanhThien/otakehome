@@ -1,3 +1,11 @@
+---
+title: "Brand Kit and Enforcing Brand Guidelines"
+slug: "brand-kit-and-enforcing-brand-guidelines-42313875427859"
+article_id: "42313875427859"
+source_url: "https://support.optisigns.com/hc/en-us/articles/42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines"
+updated_at: "2026-12-15T17:20:34Z"
+---
+
 # Brand Kit and Enforcing Brand Guidelines
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines

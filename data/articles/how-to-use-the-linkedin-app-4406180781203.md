@@ -1,3 +1,11 @@
+---
+title: "How to Use the LinkedIn App"
+slug: "how-to-use-the-linkedin-app-4406180781203"
+article_id: "4406180781203"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4406180781203-How-to-Use-the-LinkedIn-App"
+updated_at: "2026-11-25T18:05:53Z"
+---
+
 # How to Use the LinkedIn App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4406180781203-How-to-Use-the-LinkedIn-App

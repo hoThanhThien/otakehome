@@ -1,3 +1,11 @@
+---
+title: "How to Display Birthday Lists with OptiSync Data Mapping and Google Sheets"
+slug: "how-to-display-birthday-lists-with-optisync-data-mapping-and-google-sheets-29979283289235"
+article_id: "29979283289235"
+source_url: "https://support.optisigns.com/hc/en-us/articles/29979283289235-How-to-Display-Birthday-Lists-with-OptiSync-Data-Mapping-and-Google-Sheets"
+updated_at: "2026-11-25T18:01:21Z"
+---
+
 # How to Display Birthday Lists with OptiSync Data Mapping and Google Sheets
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/29979283289235-How-to-Display-Birthday-Lists-with-OptiSync-Data-Mapping-and-Google-Sheets
@@ -42,8 +50,8 @@ For an in-depth instructional video on how to dynamically map a birthday list to
 
 If none of the Repeater designs resonate with the design you are trying to accomplish, you can create your own design within the repeater itself from scratch. Here's how:
 
-1. Open the **Designer app**
-2. Go to **DataSource** →
+1. Open the **Designer app**
+2. Go to **DataSource** →
    Select your custom DataSource → Expand "**Row 1**".
 3. **Drag** **and** **drop** the
    information you want displayed on the Repeater.
@@ -51,7 +59,7 @@ If none of the Repeater designs resonate with the design you are trying to accom
 5. Customize your Repeater's design.
 6. Once the customization is complete press "**Update to Save**".
 
-After creating it, feel free to add the repeater to any template design,  create your own design or upload one of your choosing.
+After creating it, feel free to add the repeater to any template design,  create your own design or upload one of your choosing.
 
 ### Option 2: Full Repeater Template
 

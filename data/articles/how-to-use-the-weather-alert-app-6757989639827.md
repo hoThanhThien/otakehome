@@ -1,3 +1,11 @@
+---
+title: "How to Use the Weather Alert App"
+slug: "how-to-use-the-weather-alert-app-6757989639827"
+article_id: "6757989639827"
+source_url: "https://support.optisigns.com/hc/en-us/articles/6757989639827-How-to-Use-the-Weather-Alert-App"
+updated_at: "2026-11-25T18:04:42Z"
+---
+
 # How to Use the Weather Alert App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/6757989639827-How-to-Use-the-Weather-Alert-App
@@ -16,9 +24,9 @@ The Weather Alert App is available to **Standard**plan subscribers and above.
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
-Then log on to our portal: <http://app.optisigns.com/>
+Then log on to our portal: <http://app.optisigns.com/>
 
 Go to **Files/Assets →****App:**
 

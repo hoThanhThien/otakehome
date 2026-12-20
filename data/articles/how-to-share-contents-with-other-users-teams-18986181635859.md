@@ -1,3 +1,11 @@
+---
+title: "How to Share Contents with Other Users/Teams"
+slug: "how-to-share-contents-with-other-users-teams-18986181635859"
+article_id: "18986181635859"
+source_url: "https://support.optisigns.com/hc/en-us/articles/18986181635859-How-to-Share-Contents-with-Other-Users-Teams"
+updated_at: "2026-11-25T17:58:22Z"
+---
+
 # How to Share Contents with Other Users/Teams
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/18986181635859-How-to-Share-Contents-with-Other-Users-Teams
@@ -13,7 +21,7 @@ Last updated: 2026-11-25T17:58:22Z
 **Use Case:** You want to share global or specific regional folders with users/teams. Set up the permission in the folder. A Shared Folder gives OptiSigns Account Admins/Owners the ability to share content with different users/teams. Shared Folder works on any feature in OptiSigns, including Screens, Files/Assets, Playlists, or Schedule Tabs.
 
 - [**Here**](https://support.optisigns.com/hc/en-us/articles/360044600474)are more details about the Folder Level Security feature.
-- [**Here**](https://support.optisigns.com/hc/en-us/articles/360034883113) are more details about the Teams feature.
+- [**Here**](https://support.optisigns.com/hc/en-us/articles/360034883113) are more details about the Teams feature.
 
 ---
 
@@ -52,7 +60,7 @@ Last updated: 2026-11-25T17:58:22Z
 
 ![](https://support.optisigns.com/hc/article_attachments/19209716398739)
 
-If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
+If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

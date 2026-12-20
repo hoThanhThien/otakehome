@@ -1,3 +1,11 @@
+---
+title: "Advanced: How to Manually Install & Activate OptiSigns Remote Agent on Linux or Raspberry Pi"
+slug: "advanced-how-to-manually-install-activate-optisigns-remote-agent-on-linux-or-ras-360057146573"
+article_id: "360057146573"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360057146573-Advanced-How-to-Manually-Install-Activate-OptiSigns-Remote-Agent-on-Linux-or-Raspberry-Pi"
+updated_at: "2026-11-25T17:56:16Z"
+---
+
 # Advanced: How to Manually Install & Activate OptiSigns Remote Agent on Linux or Raspberry Pi
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360057146573-Advanced-How-to-Manually-Install-Activate-OptiSigns-Remote-Agent-on-Linux-or-Raspberry-Pi

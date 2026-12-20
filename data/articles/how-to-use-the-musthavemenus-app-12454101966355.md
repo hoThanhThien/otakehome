@@ -1,3 +1,11 @@
+---
+title: "How to Use the MustHaveMenus App"
+slug: "how-to-use-the-musthavemenus-app-12454101966355"
+article_id: "12454101966355"
+source_url: "https://support.optisigns.com/hc/en-us/articles/12454101966355-How-to-Use-the-MustHaveMenus-App"
+updated_at: "2026-11-25T18:03:04Z"
+---
+
 # How to Use the MustHaveMenus App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/12454101966355-How-to-Use-the-MustHaveMenus-App

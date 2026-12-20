@@ -1,3 +1,11 @@
+---
+title: "Remotely Control and Command OptiSigns Devices"
+slug: "remotely-control-and-command-optisigns-devices-360055486554"
+article_id: "360055486554"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices"
+updated_at: "2026-12-07T21:34:27Z"
+---
+
 # Remotely Control and Command OptiSigns Devices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices

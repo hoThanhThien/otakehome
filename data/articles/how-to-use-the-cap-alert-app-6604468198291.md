@@ -1,3 +1,11 @@
+---
+title: "How to Use the CAP Alert App"
+slug: "how-to-use-the-cap-alert-app-6604468198291"
+article_id: "6604468198291"
+source_url: "https://support.optisigns.com/hc/en-us/articles/6604468198291-How-to-Use-the-CAP-Alert-App"
+updated_at: "2026-12-15T17:41:34Z"
+---
+
 # How to Use the CAP Alert App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/6604468198291-How-to-Use-the-CAP-Alert-App

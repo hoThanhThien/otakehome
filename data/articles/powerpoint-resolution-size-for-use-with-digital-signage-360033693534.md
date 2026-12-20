@@ -1,3 +1,11 @@
+---
+title: "PowerPoint Resolution, Size for use with Digital Signage"
+slug: "powerpoint-resolution-size-for-use-with-digital-signage-360033693534"
+article_id: "360033693534"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360033693534-PowerPoint-Resolution-Size-for-use-with-Digital-Signage"
+updated_at: "2026-11-25T17:24:03Z"
+---
+
 # PowerPoint Resolution, Size for use with Digital Signage
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360033693534-PowerPoint-Resolution-Size-for-use-with-Digital-Signage
@@ -52,7 +60,7 @@ You may ask: "But wait, my 4K TV is 65', why set resolution to 40in x 22.5in?"
 
 Yes in theory, you can calculate 65' diagonal = 56.65' × 31.87', but your resolution is still 4K, it will not display higher resolution better, and making bigger media files will make it slower to load and have to scale back to 4K resolution.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

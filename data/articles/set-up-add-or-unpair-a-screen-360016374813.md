@@ -1,3 +1,11 @@
+---
+title: "Set Up, Add, or Unpair a Screen"
+slug: "set-up-add-or-unpair-a-screen-360016374813"
+article_id: "360016374813"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016374813-Set-Up-Add-or-Unpair-a-Screen"
+updated_at: "2026-11-25T18:01:47Z"
+---
+
 # Set Up, Add, or Unpair a Screen
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016374813-Set-Up-Add-or-Unpair-a-Screen
@@ -168,7 +176,7 @@ The Free Plan is **ONLY** supported on these devices:
 - Raspberry Pi
 - MacOS
 
-The OptiSigns Free Plan **IS NOT SUPPORTED ON:**
+The OptiSigns Free Plan **IS NOT SUPPORTED ON:**
 
 - Amazon Devices (FireStick, Amazon Signage Stick, FireTV)
 - Android Devices (including Android Smart TVs, Google TV, Chromecast with Google TV, and other Android-based players)

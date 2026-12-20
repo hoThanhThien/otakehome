@@ -1,3 +1,11 @@
+---
+title: "Preventing the OptiSigns App from Turning On your Screen"
+slug: "preventing-the-optisigns-app-from-turning-on-your-screen-15808407287315"
+article_id: "15808407287315"
+source_url: "https://support.optisigns.com/hc/en-us/articles/15808407287315-Preventing-the-OptiSigns-App-from-Turning-On-your-Screen"
+updated_at: "2026-11-25T17:34:57Z"
+---
+
 # Preventing the OptiSigns App from Turning On your Screen
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/15808407287315-Preventing-the-OptiSigns-App-from-Turning-On-your-Screen

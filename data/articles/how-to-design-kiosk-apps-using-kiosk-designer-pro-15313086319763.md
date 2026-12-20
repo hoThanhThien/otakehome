@@ -1,3 +1,11 @@
+---
+title: "How to Design Kiosk Apps Using Kiosk Designer Pro"
+slug: "how-to-design-kiosk-apps-using-kiosk-designer-pro-15313086319763"
+article_id: "15313086319763"
+source_url: "https://support.optisigns.com/hc/en-us/articles/15313086319763-How-to-Design-Kiosk-Apps-Using-Kiosk-Designer-Pro"
+updated_at: "2026-11-25T17:53:11Z"
+---
+
 # How to Design Kiosk Apps Using Kiosk Designer Pro
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/15313086319763-How-to-Design-Kiosk-Apps-Using-Kiosk-Designer-Pro
@@ -29,11 +37,11 @@ Harness the power of OptiSigns Designer's Drag & Drop UI to create interactive k
 
 Log on to the OptiSigns portal: <http://app.optisigns.com/>
 
-Go to **Engage** tab → Click on **'New App'**
+Go to **Engage** tab → Click on **'New App'**
 
 ![](https://support.optisigns.com/hc/article_attachments/31373400777747)
 
-Select **'Touch Screen Kiosks'** **→**  **Select App**
+Select **'Touch Screen Kiosks'** **→**  **Select App**
 
 ![](https://support.optisigns.com/hc/article_attachments/27030302640403)
 
@@ -47,7 +55,7 @@ You will be re-directed to the Designer app.
 | --- |
 | For a refresher on how to use Designer, please click **[here.](https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer)** |
 
-In Designer, you will see a new function in the top menu called **Link.** This will appear when clicking on any element.
+In Designer, you will see a new function in the top menu called **Link.** This will appear when clicking on any element.
 
 ![](https://support.optisigns.com/hc/article_attachments/42857781024531)
 
@@ -78,7 +86,7 @@ A new window will populate, allowing you to either:
 
 ### Option 1: Selecting a Direct URL
 
-If you are using a **direct URL**,  you will need to input a URL and then click **Add**.
+If you are using a **direct URL**,  you will need to input a URL and then click **Add**.
 
 ![](https://support.optisigns.com/hc/article_attachments/27030302796179)
 
@@ -118,7 +126,7 @@ If you want to set these options as your default for future use, see our "[How t
 
 ### Option 2: Selecting an Asset
 
-If you are using an **asset**,  you can either choose an asset from within your library, upload a file, create a new app, or choose a Feeds.
+If you are using an **asset**,  you can either choose an asset from within your library, upload a file, create a new app, or choose a Feeds.
 
 ![](https://support.optisigns.com/hc/article_attachments/31373400781331)
 
@@ -150,4 +158,4 @@ Click **Save**.
 
 You have successfully created your kiosk app using Kiosk Designer Pro, and it is now ready to be used.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

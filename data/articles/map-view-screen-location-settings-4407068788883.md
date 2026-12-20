@@ -1,3 +1,11 @@
+---
+title: "Map View & Screen Location settings"
+slug: "map-view-screen-location-settings-4407068788883"
+article_id: "4407068788883"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4407068788883-Map-View-Screen-Location-settings"
+updated_at: "2026-11-25T16:55:35Z"
+---
+
 # Map View & Screen Location settings
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4407068788883-Map-View-Screen-Location-settings

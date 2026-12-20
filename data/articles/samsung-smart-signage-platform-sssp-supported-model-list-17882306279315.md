@@ -1,3 +1,11 @@
+---
+title: "Samsung Smart Signage Platform (SSSP) Supported Model List"
+slug: "samsung-smart-signage-platform-sssp-supported-model-list-17882306279315"
+article_id: "17882306279315"
+source_url: "https://support.optisigns.com/hc/en-us/articles/17882306279315-Samsung-Smart-Signage-Platform-SSSP-Supported-Model-List"
+updated_at: "2026-12-17T15:35:08Z"
+---
+
 # Samsung Smart Signage Platform (SSSP) Supported Model List
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/17882306279315-Samsung-Smart-Signage-Platform-SSSP-Supported-Model-List
@@ -22,34 +30,34 @@ The article will show you the list of Samsung Smart Signage Platform (SSSP) mode
 ### SSSP10 Tizen -2022-
 
 - **Basic (QBB)**
-  **QBB:** QB43B, QB50B, QB55B, QB65B, QB75B.
+  **QBB:** QB43B, QB50B, QB55B, QB65B, QB75B.
 - **Mid-range (QMB)**
-  **QMB:** QM43B, QM50B, QM55B, QM65B, QM75B.
+  **QMB:** QM43B, QM50B, QM55B, QM65B, QM75B.
 - **High-end (QHB)**
-  **QHB:** QH43B, QH50B, QH55B, QH65B, QH75B.
+  **QHB:** QH43B, QH50B, QH55B, QH65B, QH75B.
 
 ### SSSP6 Tizen -2018-
 
 - **QMR-AN**QM32R-AN
 - **Basic (QB)
-  QBR:** QB13R, QB24R, QB43R, QB49R, QB50R, QB55R, QB65R, QB75R, QB85R, QB98R.
-  **QBR-B:** QB24R-B, QB85R-B.
-  **QBN:** QB49N, QB55N, QB65N, QB75N, QE82N.
+  QBR:** QB13R, QB24R, QB43R, QB49R, QB50R, QB55R, QB65R, QB75R, QB85R, QB98R.
+  **QBR-B:** QB24R-B, QB85R-B.
+  **QBN:** QB49N, QB55N, QB65N, QB75N, QE82N.
   **QBT**: QB98T-B.
 - **Mid-Range (QM)
-  QMR:** QM32R, QM43R, QM49R, QM50R, QM55R, QM65R, QM75R, QM85R.
-  **QMR-A:** QM32R-A, QM43R-A, QM49R-A, QM50R-A, QM55R-A, QM65R-A, QM75R-A.
-  **QMR-B:** QM32R-B, QM85R-B.
-  **QMN:** QM43N, QM49N, QM55N, QM65N, QM75N, QM85N, QM98N.
-  **QMT:** QM98T.
-  **QMT-B:** QM98T-B.
+  QMR:** QM32R, QM43R, QM49R, QM50R, QM55R, QM65R, QM75R, QM85R.
+  **QMR-A:** QM32R-A, QM43R-A, QM49R-A, QM50R-A, QM55R-A, QM65R-A, QM75R-A.
+  **QMR-B:** QM32R-B, QM85R-B.
+  **QMN:** QM43N, QM49N, QM55N, QM65N, QM75N, QM85N, QM98N.
+  **QMT:** QM98T.
+  **QMT-B:** QM98T-B.
 - **High-end (QH)**
-  **QHR:** QH43R, QH50R, QH55R, QH65R, QH75R.
+  **QHR:** QH43R, QH50R, QH55R, QH65R, QH75R.
 - **Window Display (OM):
   OMN:**OM46N, OM55N.
-  **OMN-D:** OM46N-D, OM55N-D.
+  **OMN-D:** OM46N-D, OM55N-D.
 - **Outdoor Signage (OH):
-  OHF:** OH55F.
+  OHF:** OH55F.
   **OHN**: OH85N, OH85N-SK, OH85N-DK, OH85N-S.
 
 OptiSigns is a leader in [digital signage software](https://www.optisigns.com/). If you have questions or need additional help, please contact us at [support@optisigns.com.](mailto:support@optisigns.com)

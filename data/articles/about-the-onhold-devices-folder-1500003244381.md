@@ -1,3 +1,11 @@
+---
+title: "About the OnHold Devices Folder"
+slug: "about-the-onhold-devices-folder-1500003244381"
+article_id: "1500003244381"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500003244381-About-the-OnHold-Devices-Folder"
+updated_at: "2026-11-16T19:20:06Z"
+---
+
 # About the OnHold Devices Folder
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500003244381-About-the-OnHold-Devices-Folder

@@ -1,3 +1,11 @@
+---
+title: "Show/Hide downloading status on your Player"
+slug: "show-hide-downloading-status-on-your-player-12947300131731"
+article_id: "12947300131731"
+source_url: "https://support.optisigns.com/hc/en-us/articles/12947300131731-Show-Hide-downloading-status-on-your-Player"
+updated_at: "2026-12-17T20:43:38Z"
+---
+
 # Show/Hide downloading status on your Player
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/12947300131731-Show-Hide-downloading-status-on-your-Player

@@ -1,3 +1,11 @@
+---
+title: "How to Use the Wall Street Journal App"
+slug: "how-to-use-the-wall-street-journal-app-360045120133"
+article_id: "360045120133"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360045120133-How-to-Use-the-Wall-Street-Journal-App"
+updated_at: "2026-11-25T18:08:40Z"
+---
+
 # How to Use the Wall Street Journal App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360045120133-How-to-Use-the-Wall-Street-Journal-App
@@ -33,7 +41,7 @@ First, you will need to have your screens set up and paired. For more informatio
 
 Then log on to our portal: <http://app.optisigns.com/>
 
-Go to **Files/Assets**, Click on "Apps" and add **The Wall Street Journal** on your Account.
+Go to **Files/Assets**, Click on "Apps" and add **The Wall Street Journal** on your Account.
 
 ![The Files/Assets page in the OptiSigns portal, with the Apps button highlighted in the left sidebar.](https://support.optisigns.com/hc/article_attachments/55275357504915)
 
@@ -54,7 +62,7 @@ Enter your Wall Street Journal App information:
 
 - Font Size: Set the font size for the Wall Street Journal app.
 
-Clicking **Advanced**opens up additional options:
+Clicking **Advanced**opens up additional options:
 
 ![The Advanced toggle highlighted, revealing the Date & Time and Scrolling Strip Font Size options.](https://support.optisigns.com/hc/article_attachments/55275335950867)
 

@@ -1,3 +1,11 @@
+---
+title: "Synchronized playback (Sync Play) feature"
+slug: "synchronized-playback-sync-play-feature-4412065189267"
+article_id: "4412065189267"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4412065189267-Synchronized-playback-Sync-Play-feature"
+updated_at: "2026-11-25T16:54:43Z"
+---
+
 # Synchronized playback (Sync Play) feature
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4412065189267-Synchronized-playback-Sync-Play-feature

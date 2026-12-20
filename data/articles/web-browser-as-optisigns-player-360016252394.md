@@ -1,3 +1,11 @@
+---
+title: "Web browser as OptiSigns player"
+slug: "web-browser-as-optisigns-player-360016252394"
+article_id: "360016252394"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016252394-Web-browser-as-OptiSigns-player"
+updated_at: "2026-12-17T15:38:43Z"
+---
+
 # Web browser as OptiSigns player
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016252394-Web-browser-as-OptiSigns-player

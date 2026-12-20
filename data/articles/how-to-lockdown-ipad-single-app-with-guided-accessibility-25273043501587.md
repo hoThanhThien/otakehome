@@ -1,3 +1,11 @@
+---
+title: "How to Lockdown iPad/Single App with Guided Accessibility"
+slug: "how-to-lockdown-ipad-single-app-with-guided-accessibility-25273043501587"
+article_id: "25273043501587"
+source_url: "https://support.optisigns.com/hc/en-us/articles/25273043501587-How-to-Lockdown-iPad-Single-App-with-Guided-Accessibility"
+updated_at: "2026-11-25T16:54:31Z"
+---
+
 # How to Lockdown iPad/Single App with Guided Accessibility
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/25273043501587-How-to-Lockdown-iPad-Single-App-with-Guided-Accessibility

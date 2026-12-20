@@ -1,3 +1,11 @@
+---
+title: "List of Supported Cities for Weather Wall City Themes"
+slug: "list-of-supported-cities-for-weather-wall-city-themes-29465595849235"
+article_id: "29465595849235"
+source_url: "https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes"
+updated_at: "2026-12-11T17:03:14Z"
+---
+
 # List of Supported Cities for Weather Wall City Themes
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes

@@ -1,3 +1,11 @@
+---
+title: "Using the Flight Schedule App"
+slug: "using-the-flight-schedule-app-55669121864979"
+article_id: "55669121864979"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55669121864979-Using-the-Flight-Schedule-App"
+updated_at: "2026-11-25T17:12:27Z"
+---
+
 # Using the Flight Schedule App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55669121864979-Using-the-Flight-Schedule-App
@@ -117,7 +125,7 @@ Once the asset is saved, hover it in **Files/Assets** and click **Preview** to s
   - **On Time** - Running on schedule, confirmed by live information.
   - **Scheduled** - The published time, with no live update yet.
   - **Boarding** - Displays when flight is currently boarding (departures only).
-  - **Gate Closed** - Displays when boarding is concluded, but flight  has yet to depart.
+  - **Gate Closed** - Displays when boarding is concluded, but flight  has yet to depart.
   - **Delayed** - More than 10 minutes behind, with the delay shown.
   - **Departed** - Flight has left.
   - **In Air** - Flight is en route.

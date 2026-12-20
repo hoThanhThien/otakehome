@@ -1,3 +1,11 @@
+---
+title: "Folder Level Permissions"
+slug: "folder-level-permissions-360044600474"
+article_id: "360044600474"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360044600474-Folder-Level-Permissions"
+updated_at: "2026-11-25T17:56:47Z"
+---
+
 # Folder Level Permissions
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360044600474-Folder-Level-Permissions

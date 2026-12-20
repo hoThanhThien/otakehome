@@ -1,3 +1,11 @@
+---
+title: "Cannot find the OptiSigns app on Your Samsung Smart TV"
+slug: "cannot-find-the-optisigns-app-on-your-samsung-smart-tv-15268811715347"
+article_id: "15268811715347"
+source_url: "https://support.optisigns.com/hc/en-us/articles/15268811715347-Cannot-find-the-OptiSigns-app-on-Your-Samsung-Smart-TV"
+updated_at: "2026-12-17T20:43:41Z"
+---
+
 # Cannot find the OptiSigns app on Your Samsung Smart TV
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/15268811715347-Cannot-find-the-OptiSigns-app-on-Your-Samsung-Smart-TV

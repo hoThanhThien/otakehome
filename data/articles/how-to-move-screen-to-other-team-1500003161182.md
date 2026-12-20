@@ -1,3 +1,11 @@
+---
+title: "How to move screen to other team"
+slug: "how-to-move-screen-to-other-team-1500003161182"
+article_id: "1500003161182"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500003161182-How-to-move-screen-to-other-team"
+updated_at: "2026-11-25T17:55:20Z"
+---
+
 # How to move screen to other team
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500003161182-How-to-move-screen-to-other-team
@@ -40,7 +48,7 @@ It means you need to update the **Number of screens limit** for your team.
 
 Then you are good to move the screen to the team.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

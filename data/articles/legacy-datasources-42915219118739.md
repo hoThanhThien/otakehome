@@ -1,3 +1,11 @@
+---
+title: "Legacy DataSources"
+slug: "legacy-datasources-42915219118739"
+article_id: "42915219118739"
+source_url: "https://support.optisigns.com/hc/en-us/articles/42915219118739-Legacy-DataSources"
+updated_at: "2026-11-25T18:02:24Z"
+---
+
 # Legacy DataSources
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/42915219118739-Legacy-DataSources

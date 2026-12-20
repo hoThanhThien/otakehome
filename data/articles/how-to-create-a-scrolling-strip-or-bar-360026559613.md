@@ -1,3 +1,11 @@
+---
+title: "How to Create a Scrolling Strip or Bar"
+slug: "how-to-create-a-scrolling-strip-or-bar-360026559613"
+article_id: "360026559613"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360026559613-How-to-Create-a-Scrolling-Strip-or-Bar"
+updated_at: "2026-11-25T17:57:35Z"
+---
+
 # How to Create a Scrolling Strip or Bar
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360026559613-How-to-Create-a-Scrolling-Strip-or-Bar
@@ -48,7 +56,7 @@ For your convenient, if you use one of our Split Screen Templates, we already la
 
 ![The Split Screen zone editor, with the Bottom Scrolling Strip zone set to the scrolling strip asset](https://support.optisigns.com/hc/article_attachments/55223933829651)
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

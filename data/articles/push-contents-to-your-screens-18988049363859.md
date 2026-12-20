@@ -1,3 +1,11 @@
+---
+title: "Push Contents to your Screens"
+slug: "push-contents-to-your-screens-18988049363859"
+article_id: "18988049363859"
+source_url: "https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens"
+updated_at: "2026-11-25T17:34:23Z"
+---
+
 # Push Contents to your Screens
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens

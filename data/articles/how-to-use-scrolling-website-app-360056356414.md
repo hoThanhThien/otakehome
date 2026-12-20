@@ -1,3 +1,11 @@
+---
+title: "How to use Scrolling Website App"
+slug: "how-to-use-scrolling-website-app-360056356414"
+article_id: "360056356414"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App"
+updated_at: "2026-12-16T16:50:06Z"
+---
+
 # How to use Scrolling Website App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App
@@ -14,7 +22,7 @@ Scrolling Website App is the solution for that, it will allow you to:
 
 ## Let's jump in and get started:
 
- Go to **Files/Asset** -> **Apps** and select **Scrolling Web:**
+ Go to **Files/Asset** -> **Apps** and select **Scrolling Web:**
 
 ![Add App dialog with Scrolling Web searched, arrow pointing at the Scrolling Web app tile](https://support.optisigns.com/hc/article_attachments/55327242663443)
 
@@ -57,4 +65,4 @@ You can assign the newly created app to your screen by going to Screens, click E
 
 You can put the walls in a Playlist, Schedule too.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

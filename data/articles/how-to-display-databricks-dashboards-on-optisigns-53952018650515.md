@@ -1,3 +1,11 @@
+---
+title: "How to Display Databricks Dashboards on OptiSigns"
+slug: "how-to-display-databricks-dashboards-on-optisigns-53952018650515"
+article_id: "53952018650515"
+source_url: "https://support.optisigns.com/hc/en-us/articles/53952018650515-How-to-Display-Databricks-Dashboards-on-OptiSigns"
+updated_at: "2026-11-25T17:12:45Z"
+---
+
 # How to Display Databricks Dashboards on OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/53952018650515-How-to-Display-Databricks-Dashboards-on-OptiSigns

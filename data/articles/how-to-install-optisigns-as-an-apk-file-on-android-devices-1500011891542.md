@@ -1,3 +1,11 @@
+---
+title: "How to Install OptiSigns as an APK File on Android Devices"
+slug: "how-to-install-optisigns-as-an-apk-file-on-android-devices-1500011891542"
+article_id: "1500011891542"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500011891542-How-to-Install-OptiSigns-as-an-APK-File-on-Android-Devices"
+updated_at: "2026-11-25T18:02:18Z"
+---
+
 # How to Install OptiSigns as an APK File on Android Devices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500011891542-How-to-Install-OptiSigns-as-an-APK-File-on-Android-Devices
@@ -137,7 +145,7 @@ Either route you've taken, you'll need to [pair your screen to your account](htt
 
 ---
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

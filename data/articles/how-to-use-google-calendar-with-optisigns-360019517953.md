@@ -1,3 +1,11 @@
+---
+title: "How to use Google Calendar with OptiSigns"
+slug: "how-to-use-google-calendar-with-optisigns-360019517953"
+article_id: "360019517953"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360019517953-How-to-use-Google-Calendar-with-OptiSigns"
+updated_at: "2026-11-25T18:09:57Z"
+---
+
 # How to use Google Calendar with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360019517953-How-to-use-Google-Calendar-with-OptiSigns
@@ -52,14 +60,14 @@ Sign-in and authenticate the account you wish to use for Calendar sharing.
 
 ![](https://support.optisigns.com/hc/article_attachments/46695218708115)
 
- Once authenticated, hit **Next.**
+ Once authenticated, hit **Next.**
 
 Now, input the Calendar details:
 
 ![](https://support.optisigns.com/hc/article_attachments/46695246726803)
 
 - **Name:** Name of your calendar that you wish to see it labeled as within the OptiSigns platform. This name is internal to you only.
-- **Calendars:**  The dropdown will show all the calendars that are within the account. These can be calendars you created or are subscribed to.
+- **Calendars:**  The dropdown will show all the calendars that are within the account. These can be calendars you created or are subscribed to.
 - **Title:** Title of the calendar. This will be displayed on your screen.
 - **Display Mode:** Select the calendar view
   - **Schedule** - Linear listing of every event in succession by time and date.
@@ -116,7 +124,7 @@ The app will also auto-adjust the format to a screen in portrait orientation (ro
 
 You then can assign this newly created asset to your screens to display, or you can also use it in playlists, schedules, etc. like any other assets. If you need more information on how to set up & assign content to your screens, check out our article on [**Assigning Content to Your Screens**](https://support.optisigns.com/hc/en-us/articles/360016375153-Assign-content-to-your-screens).
 
-If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
+If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

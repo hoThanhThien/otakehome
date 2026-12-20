@@ -1,3 +1,11 @@
+---
+title: "Tutorial: Creating or Updating Website Assets Using GraphQL"
+slug: "tutorial-creating-or-updating-website-assets-using-graphql-36562094987795"
+article_id: "36562094987795"
+source_url: "https://support.optisigns.com/hc/en-us/articles/36562094987795-Tutorial-Creating-or-Updating-Website-Assets-Using-GraphQL"
+updated_at: "2026-11-25T18:01:58Z"
+---
+
 # Tutorial: Creating or Updating Website Assets Using GraphQL
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/36562094987795-Tutorial-Creating-or-Updating-Website-Assets-Using-GraphQL
@@ -57,7 +65,7 @@ Updating assets is as simple as running the same Mutation while providing an \_i
 ```
 {
   "payload": {
-    "_id": "",
+    "_id": "",
     "originalFileName": "",
     "webLink": "",
     "webType": "",

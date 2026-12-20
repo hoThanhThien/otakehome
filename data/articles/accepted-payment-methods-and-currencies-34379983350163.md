@@ -1,3 +1,11 @@
+---
+title: "Accepted Payment Methods and Currencies"
+slug: "accepted-payment-methods-and-currencies-34379983350163"
+article_id: "34379983350163"
+source_url: "https://support.optisigns.com/hc/en-us/articles/34379983350163-Accepted-Payment-Methods-and-Currencies"
+updated_at: "2026-11-25T17:31:25Z"
+---
+
 # Accepted Payment Methods and Currencies
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/34379983350163-Accepted-Payment-Methods-and-Currencies

@@ -1,3 +1,11 @@
+---
+title: "Does OptiSigns offer Non-profit/Education discount?"
+slug: "does-optisigns-offer-non-profit-education-discount-360016252654"
+article_id: "360016252654"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016252654-Does-OptiSigns-offer-Non-profit-Education-discount"
+updated_at: "2026-12-17T15:40:57Z"
+---
+
 # Does OptiSigns offer Non-profit/Education discount?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016252654-Does-OptiSigns-offer-Non-profit-Education-discount

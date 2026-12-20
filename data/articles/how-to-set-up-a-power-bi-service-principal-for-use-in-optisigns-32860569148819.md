@@ -1,3 +1,11 @@
+---
+title: "How to Set Up a Power BI Service Principal for Use in OptiSigns"
+slug: "how-to-set-up-a-power-bi-service-principal-for-use-in-optisigns-32860569148819"
+article_id: "32860569148819"
+source_url: "https://support.optisigns.com/hc/en-us/articles/32860569148819-How-to-Set-Up-a-Power-BI-Service-Principal-for-Use-in-OptiSigns"
+updated_at: "2026-11-25T17:31:38Z"
+---
+
 # How to Set Up a Power BI Service Principal for Use in OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/32860569148819-How-to-Set-Up-a-Power-BI-Service-Principal-for-Use-in-OptiSigns
@@ -61,7 +69,7 @@ Enable the **Embed Content in Apps Settings**, as below:
 
 In this example, we’ve set this embed to apply permissions to the entire organization. However, you can restrict access to specific security groups based on your needs. These security settings can be changed as per your requirements.
 
-Next, **Enable Service principals can create workspaces, connections, and deployment pipelines** and **Enable Service Principals can call Fabric public APIs**, as below:
+Next, **Enable Service principals can create workspaces, connections, and deployment pipelines** and **Enable Service Principals can call Fabric public APIs**, as below:
 
 ![image (28)(1).png](https://support.optisigns.com/hc/article_attachments/42225175622675)
 

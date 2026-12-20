@@ -1,3 +1,11 @@
+---
+title: "Installing OptiSigns on Samsung Tizen Smart TVs"
+slug: "installing-optisigns-on-samsung-tizen-smart-tvs-14726570281875"
+article_id: "14726570281875"
+source_url: "https://support.optisigns.com/hc/en-us/articles/14726570281875-Installing-OptiSigns-on-Samsung-Tizen-Smart-TVs"
+updated_at: "2026-11-25T18:00:46Z"
+---
+
 # Installing OptiSigns on Samsung Tizen Smart TVs
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/14726570281875-Installing-OptiSigns-on-Samsung-Tizen-Smart-TVs

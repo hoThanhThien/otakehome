@@ -1,3 +1,11 @@
+---
+title: "What types of files are supported?"
+slug: "what-types-of-files-are-supported-360016342373"
+article_id: "360016342373"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported"
+updated_at: "2026-12-17T15:34:44Z"
+---
+
 # What types of files are supported?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported

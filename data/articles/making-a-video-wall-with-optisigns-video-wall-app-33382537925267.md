@@ -1,3 +1,11 @@
+---
+title: "Making a Video Wall with OptiSigns (Video Wall App)"
+slug: "making-a-video-wall-with-optisigns-video-wall-app-33382537925267"
+article_id: "33382537925267"
+source_url: "https://support.optisigns.com/hc/en-us/articles/33382537925267-Making-a-Video-Wall-with-OptiSigns-Video-Wall-App"
+updated_at: "2026-11-25T17:31:33Z"
+---
+
 # Making a Video Wall with OptiSigns (Video Wall App)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/33382537925267-Making-a-Video-Wall-with-OptiSigns-Video-Wall-App
@@ -148,7 +156,7 @@ Clicking the **Gear** icon will lead you to this screen:
 
 ![picture of video wall configs menu with audio zone and primary zone options](https://support.optisigns.com/hc/article_attachments/33382521817235)
 
-**Audio Zone** - Lets you choose which screen the audio will come from. This can be **All**, or any one of the **HDMI ports**you've assigned a screen to.
+**Audio Zone** - Lets you choose which screen the audio will come from. This can be **All**, or any one of the **HDMI ports**you've assigned a screen to.
 
 **Primary Zone** - Setting one of your screens as a Primary Zone will provide a better experience or smoother content transition when you need to coordinate contents in different zones and put use the video wall app in a playlist.
 
@@ -250,7 +258,7 @@ Remember: in most setups, the player will be facing outward, with the AV ports f
 
 ![video wall hdmi diagram](https://support.optisigns.com/hc/article_attachments/36987172953491)
 
-**HD-A-1** goes to your farthest left or most vertical screen, **HD-A-2** goes to your middle screen, and **HD-A-3** goes to the farthest right or bottom screen. If using just two screens, HD-A-3 is not needed.
+**HD-A-1** goes to your farthest left or most vertical screen, **HD-A-2** goes to your middle screen, and **HD-A-3** goes to the farthest right or bottom screen. If using just two screens, HD-A-3 is not needed.
 
 ---
 
@@ -336,7 +344,7 @@ Then you can plug in FireStick, or any other player running OptiSigns and have i
 
 Note that if your wall is big, you should use a Video Controller with 4K support, and use FireStick 4K or equivalent devices to output 4K high-resolution content, which will help the quality of your video wall.
 
-If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
+If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

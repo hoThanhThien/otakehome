@@ -1,3 +1,11 @@
+---
+title: "Why Does My Screen Show as \"Offline\" on the Web Portal?"
+slug: "why-does-my-screen-show-as-offline-on-the-web-portal-360016484473"
+article_id: "360016484473"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016484473-Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal"
+updated_at: "2026-12-17T15:35:05Z"
+---
+
 # Why Does My Screen Show as "Offline" on the Web Portal?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016484473-Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal
@@ -27,4 +35,4 @@ If you'd like to make sure your OptiSigns app boots up when your device is turne
 
 ## That's all!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

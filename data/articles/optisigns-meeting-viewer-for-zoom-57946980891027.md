@@ -1,3 +1,11 @@
+---
+title: "OptiSigns Meeting Viewer for Zoom"
+slug: "optisigns-meeting-viewer-for-zoom-57946980891027"
+article_id: "57946980891027"
+source_url: "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom"
+updated_at: "2026-11-30T17:51:01Z"
+---
+
 # OptiSigns Meeting Viewer for Zoom
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom

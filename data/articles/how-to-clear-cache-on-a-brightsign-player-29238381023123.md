@@ -1,3 +1,11 @@
+---
+title: "How to Clear Cache on a BrightSign Player"
+slug: "how-to-clear-cache-on-a-brightsign-player-29238381023123"
+article_id: "29238381023123"
+source_url: "https://support.optisigns.com/hc/en-us/articles/29238381023123-How-to-Clear-Cache-on-a-BrightSign-Player"
+updated_at: "2026-11-25T17:32:20Z"
+---
+
 # How to Clear Cache on a BrightSign Player
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/29238381023123-How-to-Clear-Cache-on-a-BrightSign-Player

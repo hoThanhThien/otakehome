@@ -1,3 +1,11 @@
+---
+title: "Billing: Purchase Orders, Invoices and Tax Exemption"
+slug: "billing-purchase-orders-invoices-and-tax-exemption-57730354923923"
+article_id: "57730354923923"
+source_url: "https://support.optisigns.com/hc/en-us/articles/57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption"
+updated_at: "2026-11-25T17:16:41Z"
+---
+
 # Billing: Purchase Orders, Invoices and Tax Exemption
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption

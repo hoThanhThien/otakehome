@@ -1,3 +1,11 @@
+---
+title: "How to use published Google Slides with OptiSigns (old way)"
+slug: "how-to-use-published-google-slides-with-optisigns-old-way-360016375573"
+article_id: "360016375573"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016375573-How-to-use-published-Google-Slides-with-OptiSigns-old-way"
+updated_at: "2026-11-25T18:09:50Z"
+---
+
 # How to use published Google Slides with OptiSigns (old way)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016375573-How-to-use-published-Google-Slides-with-OptiSigns-old-way

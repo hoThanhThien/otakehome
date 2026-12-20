@@ -1,3 +1,11 @@
+---
+title: "How to use Streaming App with OptiSigns"
+slug: "how-to-use-streaming-app-with-optisigns-16364134190355"
+article_id: "16364134190355"
+source_url: "https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns"
+updated_at: "2026-12-08T23:04:56Z"
+---
+
 # How to use Streaming App with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns
@@ -8,9 +16,9 @@ Putting a Streaming video on your digital signs screens is easy with OptiSigns.
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide).
 
-Then log on to our portal: [https://app.optisigns.com/](http://app.optisigns.com/)
+Then log on to our portal: [https://app.optisigns.com/](http://app.optisigns.com/)
 
 Go to **Files/Assets**, then click on **Apps**. Choose the **Streaming App:**
 
@@ -52,4 +60,4 @@ You can assign the newly created Streaming App asset to your screen by going to 
 
 You can put the Streaming App inside a Playlist or Schedule, as well.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

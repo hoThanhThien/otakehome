@@ -1,3 +1,11 @@
+---
+title: "How to hide certain templates categories in Designers"
+slug: "how-to-hide-certain-templates-categories-in-designers-7865572050195"
+article_id: "7865572050195"
+source_url: "https://support.optisigns.com/hc/en-us/articles/7865572050195-How-to-hide-certain-templates-categories-in-Designers"
+updated_at: "2026-11-25T17:53:38Z"
+---
+
 # How to hide certain templates categories in Designers
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/7865572050195-How-to-hide-certain-templates-categories-in-Designers

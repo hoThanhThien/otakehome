@@ -1,3 +1,11 @@
+---
+title: "How to set up SAML 2.0 with OptiSigns and OneLogin(Shibboleth)"
+slug: "how-to-set-up-saml-2-0-with-optisigns-and-onelogin-shibboleth-4407476403859"
+article_id: "4407476403859"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4407476403859-How-to-set-up-SAML-2-0-with-OptiSigns-and-OneLogin-Shibboleth"
+updated_at: "2026-11-25T17:54:14Z"
+---
+
 # How to set up SAML 2.0 with OptiSigns and OneLogin(Shibboleth)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4407476403859-How-to-set-up-SAML-2-0-with-OptiSigns-and-OneLogin-Shibboleth
@@ -83,7 +91,7 @@ It's not required, but recommended to create groups of users to be assigned, and
 
 **IMPORTANT NOTE: If you don't configure this, all users will be assigned User Role & Default Team (screenshot see below)**
 
-To configure how OptiSigns should map the user groups to OptiSigns Roles by going to: <https://app.optisigns.com/app/s/saml-settings>
+To configure how OptiSigns should map the user groups to OptiSigns Roles by going to: <https://app.optisigns.com/app/s/saml-settings>
 
 Scroll to Advanced Settings and create a mapping.
 Group Name (roles assigned to the user from OneLogin), Role (role in OptiSigns) mapping.
@@ -119,7 +127,7 @@ The parameter names are corresponding to OptiSigns
 
 <https://app.optisigns.com/app/s/saml-settings>
 
-OptiSigns accept firstName, lastName, and group by default. Instead of setting the parameter names to the default attribute name used on OptiSigns,  you can also change the attribute name on OptiSigns to match the parameter names you defined on OneLogin as well.
+OptiSigns accept firstName, lastName, and group by default. Instead of setting the parameter names to the default attribute name used on OptiSigns,  you can also change the attribute name on OptiSigns to match the parameter names you defined on OneLogin as well.
 
 Shibboleth uses standard namespace and id for the predefined standard attributes. In the case of names, the id should be used in the attributes mapping on OptiSigns.
 
@@ -137,4 +145,4 @@ Now your users can log in using the subdomain that you configured (in this case 
 
 You can share the URL with your users and they can log in with their SSO credentials.
 
-If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

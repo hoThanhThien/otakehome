@@ -1,3 +1,11 @@
+---
+title: "How to Use the ESPN News App"
+slug: "how-to-use-the-espn-news-app-360040991474"
+article_id: "360040991474"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360040991474-How-to-Use-the-ESPN-News-App"
+updated_at: "2026-11-25T18:09:10Z"
+---
+
 # How to Use the ESPN News App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360040991474-How-to-Use-the-ESPN-News-App
@@ -33,7 +41,7 @@ Here is a Single view screenshot. View a live example [here](https://social-play
 
 Log in to our portal: [https://app.optisigns.com/](http://app.optisigns.com/).
 
-Then go to **Files/Assets**, Click on **Apps** and add **ESPN** on your Account.
+Then go to **Files/Assets**, Click on **Apps** and add **ESPN** on your Account.
 
 ![Files/Assets page with the Apps button highlighted in the left sidebar](https://support.optisigns.com/hc/article_attachments/55264464642451)
 
@@ -54,7 +62,7 @@ Enter your ESPN Wall App information:
 
 - Font Size: Set the font size for the ESPN Wall app.
 
-Clicking **Advanced**opens up additional options:
+Clicking **Advanced**opens up additional options:
 
 ![Advanced section expanded, showing Date and Time and Scrolling Strip Font Size](https://support.optisigns.com/hc/article_attachments/55264472860819)
 

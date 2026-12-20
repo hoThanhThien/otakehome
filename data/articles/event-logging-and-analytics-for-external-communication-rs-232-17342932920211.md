@@ -1,3 +1,11 @@
+---
+title: "Event logging and analytics for External Communication(RS-232)"
+slug: "event-logging-and-analytics-for-external-communication-rs-232-17342932920211"
+article_id: "17342932920211"
+source_url: "https://support.optisigns.com/hc/en-us/articles/17342932920211-Event-logging-and-analytics-for-External-Communication-RS-232"
+updated_at: "2026-11-25T17:34:44Z"
+---
+
 # Event logging and analytics for External Communication(RS-232)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/17342932920211-Event-logging-and-analytics-for-External-Communication-RS-232
@@ -45,7 +53,7 @@ If for some reason, you don't want real-time data (i.e. to reduce network usage 
 
 **2. Enable data collection on IoT sensors add-on**
 
-If you are using IoT sensors, you can set it up to collect the event data within the IoT Sensor Add-on. Simply tick the "Send Data" checkbox, it will start to track the event data.  **![](https://support.optisigns.com/hc/article_attachments/17351908243987)**
+If you are using IoT sensors, you can set it up to collect the event data within the IoT Sensor Add-on. Simply tick the "Send Data" checkbox, it will start to track the event data.  **![](https://support.optisigns.com/hc/article_attachments/17351908243987)**
 
 **3. Data collection with advanced scheduling**
 
@@ -86,4 +94,4 @@ The RS-232 logging and analytics will collect the event data and make it availab
 
 **That's all!**
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

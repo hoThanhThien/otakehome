@@ -1,3 +1,11 @@
+---
+title: "How to Display a Snowflake Dashboard with OptiSigns"
+slug: "how-to-display-a-snowflake-dashboard-with-optisigns-53028011485715"
+article_id: "53028011485715"
+source_url: "https://support.optisigns.com/hc/en-us/articles/53028011485715-How-to-Display-a-Snowflake-Dashboard-with-OptiSigns"
+updated_at: "2026-11-25T17:03:23Z"
+---
+
 # How to Display a Snowflake Dashboard with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/53028011485715-How-to-Display-a-Snowflake-Dashboard-with-OptiSigns

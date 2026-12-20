@@ -1,3 +1,11 @@
+---
+title: "How to Create Custom News Feeds with OptiSync"
+slug: "how-to-create-custom-news-feeds-with-optisync-35337746613139"
+article_id: "35337746613139"
+source_url: "https://support.optisigns.com/hc/en-us/articles/35337746613139-How-to-Create-Custom-News-Feeds-with-OptiSync"
+updated_at: "2026-11-25T20:19:52Z"
+---
+
 # How to Create Custom News Feeds with OptiSync
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/35337746613139-How-to-Create-Custom-News-Feeds-with-OptiSync
@@ -83,7 +91,7 @@ Setting up this API gateway will consist of two parts:
 
 The first step in this process is obtaining the SiteID value for your SharePoint site. This is necessary to obtain the proper URL to make the API request.
 
-To do this, download [**Postman**](https://www.postman.com/)or another API platform. Then, send a GET request to the following URL:
+To do this, download [**Postman**](https://www.postman.com/)or another API platform. Then, send a GET request to the following URL:
 
 ```auto
 https://graph.microsoft.com/v1.0/sites/[YOUR-SHAREPOINT-SITE-URL]
@@ -95,7 +103,7 @@ When configured correctly, this API request should return a string of JSON simil
 
 ![](https://support.optisigns.com/hc/article_attachments/45228746837523)
 
-As you can see, under the "id" section there are two values. You want the string after the URL. That is your **SiteID**value. This will be critical for setting up your API gateway in the next step.
+As you can see, under the "id" section there are two values. You want the string after the URL. That is your **SiteID**value. This will be critical for setting up your API gateway in the next step.
 
 #### Retrieving Proper Authentication Tokens from Microsoft
 

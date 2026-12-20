@@ -1,3 +1,11 @@
+---
+title: "Shapes and Elements"
+slug: "shapes-and-elements-42307234534547"
+article_id: "42307234534547"
+source_url: "https://support.optisigns.com/hc/en-us/articles/42307234534547-Shapes-and-Elements"
+updated_at: "2026-11-25T18:02:28Z"
+---
+
 # Shapes and Elements
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/42307234534547-Shapes-and-Elements

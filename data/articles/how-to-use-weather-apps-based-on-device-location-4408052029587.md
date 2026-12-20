@@ -1,3 +1,11 @@
+---
+title: "How to Use Weather Apps Based on Device Location"
+slug: "how-to-use-weather-apps-based-on-device-location-4408052029587"
+article_id: "4408052029587"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4408052029587-How-to-Use-Weather-Apps-Based-on-Device-Location"
+updated_at: "2026-12-17T20:43:24Z"
+---
+
 # How to Use Weather Apps Based on Device Location
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4408052029587-How-to-Use-Weather-Apps-Based-on-Device-Location

@@ -1,3 +1,11 @@
+---
+title: "Update OptiSigns player on OptiSigns Pro Player (Gen 2) via script"
+slug: "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script-21449362442003"
+article_id: "21449362442003"
+source_url: "https://support.optisigns.com/hc/en-us/articles/21449362442003-Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script"
+updated_at: "2026-12-04T20:39:35Z"
+---
+
 # Update OptiSigns player on OptiSigns Pro Player (Gen 2) via script
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/21449362442003-Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script
@@ -43,7 +51,7 @@ Other command line scripts:
   ~/bin/optisigns-unlockusb.sh
   ```
 
-If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

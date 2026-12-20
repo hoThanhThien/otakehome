@@ -1,3 +1,11 @@
+---
+title: "How to Use the Tableau App"
+slug: "how-to-use-the-tableau-app-39250660729747"
+article_id: "39250660729747"
+source_url: "https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App"
+updated_at: "2026-11-25T17:04:22Z"
+---
+
 # How to Use the Tableau App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App

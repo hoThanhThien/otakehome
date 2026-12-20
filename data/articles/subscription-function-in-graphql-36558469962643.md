@@ -1,3 +1,11 @@
+---
+title: "Subscription Function in GraphQL"
+slug: "subscription-function-in-graphql-36558469962643"
+article_id: "36558469962643"
+source_url: "https://support.optisigns.com/hc/en-us/articles/36558469962643-Subscription-Function-in-GraphQL"
+updated_at: "2026-11-25T18:03:40Z"
+---
+
 # Subscription Function in GraphQL
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/36558469962643-Subscription-Function-in-GraphQL
@@ -13,17 +21,17 @@ An example might be that you want to be notified of any changes made to your dev
 ```
 subscription subscribe($_id:String,$type:OBJECT_TYPES){
 
-  subscribe(_id:$_id,type:$type){
+  subscribe(_id:$_id,type:$type){
 
-    _id,
+    _id,
 
-    mutation,
+    mutation,
 
-    teamId
+    teamId
 
-    type
+    type
 
-  }
+  }
 
 }
 ```
@@ -33,7 +41,7 @@ subscription subscribe($_id:String,$type:OBJECT_TYPES){
 ```
 {"_id":"",
 
-  "type": ""
+  "type": ""
 
 }
 ```
@@ -54,17 +62,17 @@ Here, we have a Mutation script that is changing the name and playlist on the se
 
 ```
 mutation updateDevice($_id: String!,$payload: UpdateDeviceInput!, $teamId: String){
-  updateDevice(_id:$_id,payload:$payload,teamId:$teamId){
-     _id,
-     deviceName,
-     UUID,
-     pairingCode,
-     currentType,
-     currentAssetId,
-     currentPlaylistId,
-     path,
-     localAppVersion
-  }
+  updateDevice(_id:$_id,payload:$payload,teamId:$teamId){
+     _id,
+     deviceName,
+     UUID,
+     pairingCode,
+     currentType,
+     currentAssetId,
+     currentPlaylistId,
+     path,
+     localAppVersion
+  }
 }
 ```
 
@@ -72,11 +80,11 @@ mutation updateDevice($_id: String!,$payload: UpdateDeviceInput!, $teamId: Strin
 
 ```
 {"_id": "",
-  "payload": {"deviceName": "",
-    "currentType": "",
-    "currentAssetId": “”,
-    "currentPlaylistId": "",
-    "orientation": "LANDSCAPE"
+  "payload": {"deviceName": "",
+    "currentType": "",
+    "currentAssetId": “”,
+    "currentPlaylistId": "",
+    "orientation": "LANDSCAPE"
   }
 }
 ```

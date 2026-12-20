@@ -1,3 +1,11 @@
+---
+title: "How to Use the Walls.io App"
+slug: "how-to-use-the-walls-io-app-360049159814"
+article_id: "360049159814"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360049159814-How-to-Use-the-Walls-io-App"
+updated_at: "2026-12-18T19:33:22Z"
+---
+
 # How to Use the Walls.io App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360049159814-How-to-Use-the-Walls-io-App

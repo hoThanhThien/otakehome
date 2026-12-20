@@ -1,3 +1,11 @@
+---
+title: "How to Use the Website App and Display URLs on OptiSigns"
+slug: "how-to-use-the-website-app-and-display-urls-on-optisigns-360016382473"
+article_id: "360016382473"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-Use-the-Website-App-and-Display-URLs-on-OptiSigns"
+updated_at: "2026-12-17T20:43:13Z"
+---
+
 # How to Use the Website App and Display URLs on OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-Use-the-Website-App-and-Display-URLs-on-OptiSigns
@@ -87,4 +95,4 @@ In order to display multiple web pages, you can create individual Website assets
 
 ### That's all!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

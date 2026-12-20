@@ -1,3 +1,11 @@
+---
+title: "How to Change Engage/Kiosk Style Preferences"
+slug: "how-to-change-engage-kiosk-style-preferences-28115946505107"
+article_id: "28115946505107"
+source_url: "https://support.optisigns.com/hc/en-us/articles/28115946505107-How-to-Change-Engage-Kiosk-Style-Preferences"
+updated_at: "2026-12-15T17:46:25Z"
+---
+
 # How to Change Engage/Kiosk Style Preferences
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28115946505107-How-to-Change-Engage-Kiosk-Style-Preferences

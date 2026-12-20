@@ -1,3 +1,11 @@
+---
+title: "How to Use the Flash Message App"
+slug: "how-to-use-the-flash-message-app-360052827713"
+article_id: "360052827713"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360052827713-How-to-Use-the-Flash-Message-App"
+updated_at: "2026-12-04T20:40:06Z"
+---
+
 # How to Use the Flash Message App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360052827713-How-to-Use-the-Flash-Message-App
@@ -46,7 +54,7 @@ Set up your Flash Message:
 
 ![Flash Message setup form: settings on the left, live Preview pane on the right](https://support.optisigns.com/hc/article_attachments/55289118664083)
 
-- **Name**: Name of your Flash Message App, this is the name in your asset list and will **not** be displayed on your screens.
+- **Name**: Name of your Flash Message App, this is the name in your asset list and will **not** be displayed on your screens.
 - **Target:** Select the screens you want to target, or screens that has certain tags. Learn more about screens tagging [here](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns).
 
   ![Target dropdown open, showing the Screens and Tags options](https://support.optisigns.com/hc/article_attachments/55289118664979)

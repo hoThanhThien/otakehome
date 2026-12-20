@@ -1,3 +1,11 @@
+---
+title: "Data Residency and OptiSigns"
+slug: "data-residency-and-optisigns-9169378546195"
+article_id: "9169378546195"
+source_url: "https://support.optisigns.com/hc/en-us/articles/9169378546195-Data-Residency-and-OptiSigns"
+updated_at: "2026-11-25T17:53:30Z"
+---
+
 # Data Residency and OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/9169378546195-Data-Residency-and-OptiSigns

@@ -1,3 +1,11 @@
+---
+title: "What if the OptiSigns app does not auto-start on an Android TV?"
+slug: "what-if-the-optisigns-app-does-not-auto-start-on-an-android-tv-11412877112595"
+article_id: "11412877112595"
+source_url: "https://support.optisigns.com/hc/en-us/articles/11412877112595-What-if-the-OptiSigns-app-does-not-auto-start-on-an-Android-TV"
+updated_at: "2026-09-10T09:48:59Z"
+---
+
 # What if the OptiSigns app does not auto-start on an Android TV?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/11412877112595-What-if-the-OptiSigns-app-does-not-auto-start-on-an-Android-TV
@@ -19,4 +27,4 @@ To enable OptiSigns auto start:
 Settings -> Apps -> Special app access -> Energy optimization -> OptiSigns app -> Disable it
 Then go to "Turn screen on" in the Special app access -> OptiSigns app -> Enable it.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

@@ -1,3 +1,11 @@
+---
+title: "How to Use iCloud Calendar with OptiSigns"
+slug: "how-to-use-icloud-calendar-with-optisigns-27356288211859"
+article_id: "27356288211859"
+source_url: "https://support.optisigns.com/hc/en-us/articles/27356288211859-How-to-Use-iCloud-Calendar-with-OptiSigns"
+updated_at: "2026-11-25T17:33:07Z"
+---
+
 # How to Use iCloud Calendar with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/27356288211859-How-to-Use-iCloud-Calendar-with-OptiSigns
@@ -12,7 +20,7 @@ Before we start, please take a quick moment to ensure your iCloud account is ful
 
 Sign in to <https://www.icloud.com/> and check your account information for the status of all features. This ensures smooth and optimal functionality for your iCloud experience.
 
-   ![iCloud account card labeled iCloud Web-Only, marked Cannot use](https://support.optisigns.com/hc/article_attachments/27359206807571)     ![iCloud account card labeled iCloud, marked Good](https://support.optisigns.com/hc/article_attachments/27359175323027)
+   ![iCloud account card labeled iCloud Web-Only, marked Cannot use](https://support.optisigns.com/hc/article_attachments/27359206807571)     ![iCloud account card labeled iCloud, marked Good](https://support.optisigns.com/hc/article_attachments/27359175323027)
 
 **Let's jump in and get started:**
 
@@ -43,7 +51,7 @@ To obtain your app-specific password:
 Once authenticated you'll be prompted to enter the details of your calendar:![iCloud Calendar settings: Name, Calendars, Title and Display Mode, with Advanced below](https://support.optisigns.com/hc/article_attachments/27359175343379)
 
 - **Name:** Name of your calendar that you wish to see labeled as within the OptiSigns platform. **This name is internal to you only.**
-- **Calendars:**  The dropdown will show all the calendars that are within the account. These can be calendars you created or subscribed to.
+- **Calendars:**  The dropdown will show all the calendars that are within the account. These can be calendars you created or subscribed to.
 - **Title:** Title of the calendar, this will be displayed on your screen.
 - **Display Mode:** Select the view of the calendar
   - Schedule - Linear listing of every event in succession by time and date.

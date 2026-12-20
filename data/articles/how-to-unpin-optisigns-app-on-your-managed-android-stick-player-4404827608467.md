@@ -1,3 +1,11 @@
+---
+title: "How to \"unpin\" OptiSigns app on your Managed Android Stick Player"
+slug: "how-to-unpin-optisigns-app-on-your-managed-android-stick-player-4404827608467"
+article_id: "4404827608467"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4404827608467-How-to-unpin-OptiSigns-app-on-your-Managed-Android-Stick-Player"
+updated_at: "2026-12-17T20:44:08Z"
+---
+
 # How to "unpin" OptiSigns app on your Managed Android Stick Player
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4404827608467-How-to-unpin-OptiSigns-app-on-your-Managed-Android-Stick-Player

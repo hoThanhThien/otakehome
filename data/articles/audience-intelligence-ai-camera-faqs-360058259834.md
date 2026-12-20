@@ -1,3 +1,11 @@
+---
+title: "Audience Intelligence (AI Camera) FAQs"
+slug: "audience-intelligence-ai-camera-faqs-360058259834"
+article_id: "360058259834"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360058259834-Audience-Intelligence-AI-Camera-FAQs"
+updated_at: "2026-12-15T17:47:09Z"
+---
+
 # Audience Intelligence (AI Camera) FAQs
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360058259834-Audience-Intelligence-AI-Camera-FAQs
@@ -65,7 +73,7 @@ This data is:
 - Anonymous and not personal identifiable
 - Processed on the fly on the local device
 
-OptiSigns does not store images or facial identification information on our servers, or locally on the device through the OptiSigns Digital Signage app. The ONLY stored data points are the four points above, which can be accessed through the **AI Analytics** tab in the OptiSigns web portal.
+OptiSigns does not store images or facial identification information on our servers, or locally on the device through the OptiSigns Digital Signage app. The ONLY stored data points are the four points above, which can be accessed through the **AI Analytics** tab in the OptiSigns web portal.
 
 Therefore, **OptiSigns is GDPR and SOCII compliant.**
 

@@ -1,3 +1,11 @@
+---
+title: "Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector"
+slug: "connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector-56987330525587"
+article_id: "56987330525587"
+source_url: "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector"
+updated_at: "2026-12-15T17:56:17Z"
+---
+
 # Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector

@@ -1,3 +1,11 @@
+---
+title: "How to Create & Use Playlists"
+slug: "how-to-create-use-playlists-28295104605843"
+article_id: "28295104605843"
+source_url: "https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists"
+updated_at: "2026-12-15T17:49:16Z"
+---
+
 # How to Create & Use Playlists
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists

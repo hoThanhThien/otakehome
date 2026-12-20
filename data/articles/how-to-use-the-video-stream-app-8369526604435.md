@@ -1,3 +1,11 @@
+---
+title: "How to use the Video Stream app"
+slug: "how-to-use-the-video-stream-app-8369526604435"
+article_id: "8369526604435"
+source_url: "https://support.optisigns.com/hc/en-us/articles/8369526604435-How-to-use-the-Video-Stream-app"
+updated_at: "2026-12-17T20:43:27Z"
+---
+
 # How to use the Video Stream app
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/8369526604435-How-to-use-the-Video-Stream-app
@@ -22,7 +30,7 @@ Enter your Video Stream app information:
 
 ![mceclip1.png](https://support.optisigns.com/hc/article_attachments/8369552339219)
 
-- Name: Name of your Video Stream app, this is the name of the app in your asset list. It will **not** be displayed on your screens.
+- Name: Name of your Video Stream app, this is the name of the app in your asset list. It will **not** be displayed on your screens.
 - URL: the URL link to the Video Stream link you want to display.
 
 Here are some free public HLS URLs:
@@ -53,4 +61,4 @@ You can change the wall any time by click on it in the Files/Assets tab.
 
 You can put the walls in a Playlist, Schedule too.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

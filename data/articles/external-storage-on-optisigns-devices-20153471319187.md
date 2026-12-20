@@ -1,3 +1,11 @@
+---
+title: "External Storage on OptiSigns Devices"
+slug: "external-storage-on-optisigns-devices-20153471319187"
+article_id: "20153471319187"
+source_url: "https://support.optisigns.com/hc/en-us/articles/20153471319187-External-Storage-on-OptiSigns-Devices"
+updated_at: "2026-12-15T20:48:59Z"
+---
+
 # External Storage on OptiSigns Devices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/20153471319187-External-Storage-on-OptiSigns-Devices

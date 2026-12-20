@@ -1,10 +1,18 @@
+---
+title: "How to get the list of playlists where the asset is used"
+slug: "how-to-get-the-list-of-playlists-where-the-asset-is-used-4472060158355"
+article_id: "4472060158355"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4472060158355-How-to-get-the-list-of-playlists-where-the-asset-is-used"
+updated_at: "2026-12-17T20:43:25Z"
+---
+
 # How to get the list of playlists where the asset is used
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4472060158355-How-to-get-the-list-of-playlists-where-the-asset-is-used
 
 Last updated: 2026-12-17T20:43:25Z
 
-When there are a lot of assets and playlists to manage, especially the assets are included in many playlists and you need to replace the asset, it may be difficult to find all the playlists and get the asset replaced.  Knowing in which playlist the asset is used is very helpful in this situation. And this is possible with OptiSigns.
+When there are a lot of assets and playlists to manage, especially the assets are included in many playlists and you need to replace the asset, it may be difficult to find all the playlists and get the asset replaced.  Knowing in which playlist the asset is used is very helpful in this situation. And this is possible with OptiSigns.
 
 **To get the list of playlists where the asset is used.**
 
@@ -31,4 +39,4 @@ You can see all the playlists in the popup window, and the playlist name is clic
 
 This is how you can get the list of playlists where the asset is used.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

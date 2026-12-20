@@ -1,3 +1,11 @@
+---
+title: "Connect Zoom Rooms to OptiSigns Digital Signage"
+slug: "connect-zoom-rooms-to-optisigns-digital-signage-52069065128723"
+article_id: "52069065128723"
+source_url: "https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage"
+updated_at: "2026-11-25T17:03:35Z"
+---
+
 # Connect Zoom Rooms to OptiSigns Digital Signage
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage

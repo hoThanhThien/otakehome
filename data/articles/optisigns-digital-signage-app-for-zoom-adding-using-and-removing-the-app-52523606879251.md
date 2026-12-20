@@ -1,3 +1,11 @@
+---
+title: "OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App"
+slug: "optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app-52523606879251"
+article_id: "52523606879251"
+source_url: "https://support.optisigns.com/hc/en-us/articles/52523606879251-OptiSigns-Digital-Signage-App-for-Zoom-Adding-Using-and-Removing-the-App"
+updated_at: "2026-11-25T17:03:27Z"
+---
+
 # OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/52523606879251-OptiSigns-Digital-Signage-App-for-Zoom-Adding-Using-and-Removing-the-App

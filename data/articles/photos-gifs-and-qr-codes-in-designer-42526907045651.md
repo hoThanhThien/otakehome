@@ -1,3 +1,11 @@
+---
+title: "Photos, GIFs, and QR Codes in Designer"
+slug: "photos-gifs-and-qr-codes-in-designer-42526907045651"
+article_id: "42526907045651"
+source_url: "https://support.optisigns.com/hc/en-us/articles/42526907045651-Photos-GIFs-and-QR-Codes-in-Designer"
+updated_at: "2026-11-25T18:01:16Z"
+---
+
 # Photos, GIFs, and QR Codes in Designer
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/42526907045651-Photos-GIFs-and-QR-Codes-in-Designer

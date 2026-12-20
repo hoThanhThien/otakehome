@@ -1,3 +1,11 @@
+---
+title: "How to Use the Monday.com App"
+slug: "how-to-use-the-monday-com-app-11032964830227"
+article_id: "11032964830227"
+source_url: "https://support.optisigns.com/hc/en-us/articles/11032964830227-How-to-Use-the-Monday-com-App"
+updated_at: "2026-11-25T18:03:56Z"
+---
+
 # How to Use the Monday.com App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/11032964830227-How-to-Use-the-Monday-com-App
@@ -22,7 +30,7 @@ If you don't want to share your Monday.com Board publicly, on your device you wi
 You only need to do it once and set remember credential.
 If you are using an Amazon FireStick, you can connect up a Bluetooth keyboard, mouse to enter the User name and password. Here is a related [article](https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-display-content-inside-websites-that-require-login-).
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

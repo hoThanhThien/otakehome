@@ -1,3 +1,11 @@
+---
+title: "Edit Screen: What Does Each Option Do?"
+slug: "edit-screen-what-does-each-option-do-360048914673"
+article_id: "360048914673"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do"
+updated_at: "2026-12-10T21:10:18Z"
+---
+
 # Edit Screen: What Does Each Option Do?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do

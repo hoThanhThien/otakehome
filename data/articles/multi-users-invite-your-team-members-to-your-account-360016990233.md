@@ -1,3 +1,11 @@
+---
+title: "Multi-users: Invite your team members to your account"
+slug: "multi-users-invite-your-team-members-to-your-account-360016990233"
+article_id: "360016990233"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account"
+updated_at: "2026-12-17T20:43:49Z"
+---
+
 # Multi-users: Invite your team members to your account
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account

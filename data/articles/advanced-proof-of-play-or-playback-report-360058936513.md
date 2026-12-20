@@ -1,3 +1,11 @@
+---
+title: "Advanced: Proof of Play (or Playback report)"
+slug: "advanced-proof-of-play-or-playback-report-360058936513"
+article_id: "360058936513"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360058936513-Advanced-Proof-of-Play-or-Playback-report"
+updated_at: "2026-12-04T20:40:08Z"
+---
+
 # Advanced: Proof of Play (or Playback report)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360058936513-Advanced-Proof-of-Play-or-Playback-report

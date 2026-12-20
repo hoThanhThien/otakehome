@@ -1,3 +1,11 @@
+---
+title: "Present or Share Your Screen with OptiSigns and the AeriCast Add-on"
+slug: "present-or-share-your-screen-with-optisigns-and-the-aericast-add-on-14502378549907"
+article_id: "14502378549907"
+source_url: "https://support.optisigns.com/hc/en-us/articles/14502378549907-Present-or-Share-Your-Screen-with-OptiSigns-and-the-AeriCast-Add-on"
+updated_at: "2026-11-25T18:02:41Z"
+---
+
 # Present or Share Your Screen with OptiSigns and the AeriCast Add-on
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/14502378549907-Present-or-Share-Your-Screen-with-OptiSigns-and-the-AeriCast-Add-on

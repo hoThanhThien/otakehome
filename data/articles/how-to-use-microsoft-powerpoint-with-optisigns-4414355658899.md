@@ -1,3 +1,11 @@
+---
+title: "How to Use Microsoft PowerPoint with OptiSigns"
+slug: "how-to-use-microsoft-powerpoint-with-optisigns-4414355658899"
+article_id: "4414355658899"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4414355658899-How-to-Use-Microsoft-PowerPoint-with-OptiSigns"
+updated_at: "2026-11-25T18:05:16Z"
+---
+
 # How to Use Microsoft PowerPoint with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4414355658899-How-to-Use-Microsoft-PowerPoint-with-OptiSigns
@@ -102,7 +110,7 @@ This option allows you to access private PowerPoint files directly from your Mic
    ![Add App dialog searched for PowerPoint, with the PowerPoint Online app card highlighted](https://support.optisigns.com/hc/article_attachments/55936724808595)
 9. Paste the **modified embed code.**
    **![PowerPoint Online app form with the embed code pasted and Update Interval 600 under Advanced](https://support.optisigns.com/hc/article_attachments/55936708681363)**
-10. Optionally, **customize the Update** **Interval** (default: 600 seconds).
+10. Optionally, **customize the Update** **Interval** (default: 600 seconds).
 11. Click **Save.**
 12. [**Push to Screens**](https://support.optisigns.com/hc/en-us/articles/18988049363859)
 

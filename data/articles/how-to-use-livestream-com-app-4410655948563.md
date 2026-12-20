@@ -1,3 +1,11 @@
+---
+title: "How to use livestream.com app"
+slug: "how-to-use-livestream-com-app-4410655948563"
+article_id: "4410655948563"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4410655948563-How-to-use-livestream-com-app"
+updated_at: "2026-11-25T18:05:25Z"
+---
+
 # How to use livestream.com app
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4410655948563-How-to-use-livestream-com-app
@@ -10,9 +18,9 @@ With livestream.com you can even create your event ahead of time, then schedule 
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
-Then log on to our portal: <http://app.optisigns.com/>
+Then log on to our portal: <http://app.optisigns.com/>
 
 Go to Files/Assets, Click on "App" and add Instagram on your Account.
 
@@ -63,4 +71,4 @@ After Saving, if the event is already live, you can just assign it to your scree
 
 If your event is scheduled, you can use our schedule feature to schedule the event to go live on your screens.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

@@ -1,3 +1,11 @@
+---
+title: "How to Use the New York Times app"
+slug: "how-to-use-the-new-york-times-app-360045121233"
+article_id: "360045121233"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360045121233-How-to-Use-the-New-York-Times-app"
+updated_at: "2026-11-25T18:08:33Z"
+---
+
 # How to Use the New York Times app
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360045121233-How-to-Use-the-New-York-Times-app
@@ -59,7 +67,7 @@ Enter your The New York Times Wall App information:
 
 - Font Size: Set the font size for the The New York Times Wall app.
 
-Clicking **Advanced**opens up additional options:
+Clicking **Advanced**opens up additional options:
 
 ![Advanced section expanded, showing the Date & Time and Scrolling Strip Font Size dropdowns.](https://support.optisigns.com/hc/article_attachments/55302330320915)
 

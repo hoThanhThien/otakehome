@@ -1,3 +1,11 @@
+---
+title: "How to Order a Preconfigured OptiSigns Android Stick"
+slug: "how-to-order-a-preconfigured-optisigns-android-stick-31960461758611"
+article_id: "31960461758611"
+source_url: "https://support.optisigns.com/hc/en-us/articles/31960461758611-How-to-Order-a-Preconfigured-OptiSigns-Android-Stick"
+updated_at: "2026-12-17T20:43:12Z"
+---
+
 # How to Order a Preconfigured OptiSigns Android Stick
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/31960461758611-How-to-Order-a-Preconfigured-OptiSigns-Android-Stick
@@ -17,7 +25,7 @@ OptiSigns devices are designed for easy, fast deployment. To support it, OptiSig
 ## How to Order Devices:
 
 1. **Login** to your account within [**our portal**](https://app.optisigns.com/app/screenManagement).
-2. Either navigate to the [**Screens page**](https://app.optisigns.com/app/screenManagement) and select "**Order Device**" **or** select **"Order Devices"** under your account name.
+2. Either navigate to the [**Screens page**](https://app.optisigns.com/app/screenManagement) and select "**Order Device**" **or** select **"Order Devices"** under your account name.
    ![The Screens page header with the Order Devices button highlighted](https://support.optisigns.com/hc/article_attachments/54796963539219)
 3. Select **how many devices** you'd like to order, then select **Next**.
    ![Device price and quantity stepper with the Next: Pre-configure button highlighted](https://support.optisigns.com/hc/article_attachments/54796963540243)
@@ -42,7 +50,7 @@ OptiSigns devices are designed for easy, fast deployment. To support it, OptiSig
 You can also order devices through other channels:
 
 - Buy directly from [the OptiSigns website.](https://shop.optisigns.com/products/optisigns-android-stick-player-2)
-- Buy from [Amazon.com](https://links.optisigns.com/optistick-amazon-us) ([CA](https://links.optisigns.com/optistick-amazon-ca), [UK](https://links.optisigns.com/optistick-amazon-uk), [DE](https://links.optisigns.com/optistick-amazon-de))
+- Buy from [Amazon.com](https://links.optisigns.com/optistick-amazon-us) ([CA](https://links.optisigns.com/optistick-amazon-ca), [UK](https://links.optisigns.com/optistick-amazon-uk), [DE](https://links.optisigns.com/optistick-amazon-de))
 
 #### That's it! Now, you can bring your screens to life with OptiSigns!
 

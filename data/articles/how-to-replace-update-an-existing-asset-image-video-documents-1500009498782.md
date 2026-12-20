@@ -1,3 +1,11 @@
+---
+title: "How to replace/update an existing asset (image, video, documents)"
+slug: "how-to-replace-update-an-existing-asset-image-video-documents-1500009498782"
+article_id: "1500009498782"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500009498782-How-to-replace-update-an-existing-asset-image-video-documents"
+updated_at: "2026-11-25T16:57:01Z"
+---
+
 # How to replace/update an existing asset (image, video, documents)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500009498782-How-to-replace-update-an-existing-asset-image-video-documents
@@ -13,7 +21,7 @@ You can replace/change an existing asset (image, video or document) by hovering 
 
 ![Asset card menu open in Files/Assets, with Replace Asset highlighted](https://support.optisigns.com/hc/article_attachments/55295157180179)
 
-A window will pop up.  You can drag in the new file that you want to use.
+A window will pop up.  You can drag in the new file that you want to use.
 
 Click Upload 1 File.
 

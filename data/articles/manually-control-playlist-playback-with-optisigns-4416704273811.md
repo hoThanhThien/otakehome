@@ -1,3 +1,11 @@
+---
+title: "Manually control playlist playback with OptiSigns"
+slug: "manually-control-playlist-playback-with-optisigns-4416704273811"
+article_id: "4416704273811"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4416704273811-Manually-control-playlist-playback-with-OptiSigns"
+updated_at: "2026-11-25T16:54:39Z"
+---
+
 # Manually control playlist playback with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4416704273811-Manually-control-playlist-playback-with-OptiSigns
@@ -31,7 +39,7 @@ With the playback control, you can pause/play the playlist, advance to the next 
 
 **That's it!** Now you know how to control playlist playback with OptiSigns.
 
-If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

@@ -1,3 +1,11 @@
+---
+title: "How to Use Google Sheets with OptiSigns"
+slug: "how-to-use-google-sheets-with-optisigns-360056977214"
+article_id: "360056977214"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360056977214-How-to-Use-Google-Sheets-with-OptiSigns"
+updated_at: "2026-11-25T18:06:56Z"
+---
+
 # How to Use Google Sheets with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360056977214-How-to-Use-Google-Sheets-with-OptiSigns

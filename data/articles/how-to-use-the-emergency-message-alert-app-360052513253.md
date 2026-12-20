@@ -1,3 +1,11 @@
+---
+title: "How to Use the Emergency Message/Alert App"
+slug: "how-to-use-the-emergency-message-alert-app-360052513253"
+article_id: "360052513253"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360052513253-How-to-Use-the-Emergency-Message-Alert-App"
+updated_at: "2026-11-25T18:07:13Z"
+---
+
 # How to Use the Emergency Message/Alert App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360052513253-How-to-Use-the-Emergency-Message-Alert-App

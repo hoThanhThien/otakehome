@@ -1,3 +1,11 @@
+---
+title: "How to Set Up SAML 2.0 with OptiSigns and MS Entra ID (formerly Azure AD)"
+slug: "how-to-set-up-saml-2-0-with-optisigns-and-ms-entra-id-formerly-azure-ad-4407252213395"
+article_id: "4407252213395"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4407252213395-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-MS-Entra-ID-formerly-Azure-AD"
+updated_at: "2026-11-25T20:20:43Z"
+---
+
 # How to Set Up SAML 2.0 with OptiSigns and MS Entra ID (formerly Azure AD)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4407252213395-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-MS-Entra-ID-formerly-Azure-AD
@@ -240,7 +248,7 @@ Finally, go to the **Users and groups** section within Azure and assign your gro
 
 It’s often convenient to have the OptiSigns app appear as a clickable option on your company’s Office.com portal.
 
-To set this up, you'll first need to find your OptiSigns Account ID. To do this, simply find a paired screen, and hit **Edit** **→** **Advanced** **→** **More**.
+To set this up, you'll first need to find your OptiSigns Account ID. To do this, simply find a paired screen, and hit **Edit** **→** **Advanced** **→** **More**.
 
 ![edit screen advanced more](https://support.optisigns.com/hc/article_attachments/38825933298579)
 

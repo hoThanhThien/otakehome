@@ -1,3 +1,11 @@
+---
+title: "How to use a PDF with OptiSigns"
+slug: "how-to-use-a-pdf-with-optisigns-360024310813"
+article_id: "360024310813"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360024310813-How-to-use-a-PDF-with-OptiSigns"
+updated_at: "2026-11-25T17:18:54Z"
+---
+
 # How to use a PDF with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360024310813-How-to-use-a-PDF-with-OptiSigns

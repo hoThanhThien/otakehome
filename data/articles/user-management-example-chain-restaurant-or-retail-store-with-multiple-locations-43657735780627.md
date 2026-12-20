@@ -1,3 +1,11 @@
+---
+title: "User Management Example - Chain Restaurant or Retail Store with Multiple Locations"
+slug: "user-management-example-chain-restaurant-or-retail-store-with-multiple-locations-43657735780627"
+article_id: "43657735780627"
+source_url: "https://support.optisigns.com/hc/en-us/articles/43657735780627-User-Management-Example-Chain-Restaurant-or-Retail-Store-with-Multiple-Locations"
+updated_at: "2026-11-25T17:23:05Z"
+---
+
 # User Management Example - Chain Restaurant or Retail Store with Multiple Locations
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/43657735780627-User-Management-Example-Chain-Restaurant-or-Retail-Store-with-Multiple-Locations
@@ -142,7 +150,7 @@ Finally, ***Refresh your browser***. You’ll need to do this before the next st
 
 Now that we’ve made our Teams, it’s time to set up Folder Level security. We only want to grant access to screens that the users on the Team will actually use, and no more.
 
-To do this, go to your **Screens** tab. Find the Folder you want to set permissions for. In this case, we’ll start with the **Pacific** folder at the top of the structure. Click the **Three Dots →  Change Permissions:**
+To do this, go to your **Screens** tab. Find the Folder you want to set permissions for. In this case, we’ll start with the **Pacific** folder at the top of the structure. Click the **Three Dots →  Change Permissions:**
 
 ![find change permission tab on folder](https://support.optisigns.com/hc/article_attachments/43657783484051)
 

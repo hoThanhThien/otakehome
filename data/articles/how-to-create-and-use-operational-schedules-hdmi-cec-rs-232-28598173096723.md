@@ -1,3 +1,11 @@
+---
+title: "How To Create and Use Operational Schedules (HDMI-CEC, RS-232)"
+slug: "how-to-create-and-use-operational-schedules-hdmi-cec-rs-232-28598173096723"
+article_id: "28598173096723"
+source_url: "https://support.optisigns.com/hc/en-us/articles/28598173096723-How-To-Create-and-Use-Operational-Schedules-HDMI-CEC-RS-232"
+updated_at: "2026-11-25T17:32:33Z"
+---
+
 # How To Create and Use Operational Schedules (HDMI-CEC, RS-232)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28598173096723-How-To-Create-and-Use-Operational-Schedules-HDMI-CEC-RS-232
@@ -67,7 +75,7 @@ For more on Schedules, see our article on [**Creating and Using Schedules**](htt
 
 ![Operational Schedule dialog in simple mode, showing Active Days and Active Hours](https://support.optisigns.com/hc/article_attachments/55337755008531)
 
-**4.**Select your **Operational Schedule**, assign your desired content, then click **Save.**
+**4.**Select your **Operational Schedule**, assign your desired content, then click **Save.**
 
 ![Edit Screen dialog with an operational schedule selected and Save enabled](https://support.optisigns.com/hc/article_attachments/55337755009683)
 
@@ -81,7 +89,7 @@ For more on Schedules, see our article on [**Creating and Using Schedules**](htt
 
 ## **Create Your Own Advanced Schedule**
 
-**1.**Navigate to your [**Screens Management**](https://app.optisigns.com/app/screenManagement), select your desired screen, click **Operational Schedule**, select **+ New** from the Operational Schedule dropdown menu.
+**1.**Navigate to your [**Screens Management**](https://app.optisigns.com/app/screenManagement), select your desired screen, click **Operational Schedule**, select **+ New** from the Operational Schedule dropdown menu.
 
 ![Operational Schedule dropdown open, with + New at the top of the list](https://support.optisigns.com/hc/article_attachments/55337722713875)
 
@@ -115,11 +123,11 @@ On the side menu, you can customize your schedule with the following options:
 - **RS-232 Commands:** If you have already configured [**RS-232 commands**](https://support.optisigns.com/hc/en-us/articles/9061950942995-Using-RS-232-to-Schedule-TV-Power-On-Off-or-other-commands), you can select them from this dropdown.
 - **HDMI Lock:**If checked, the system will periodically check which HDMI input the TV is using. If it detects that the TV has been switched away from the OptiSigns HDMI-CEC input, it will automatically switch back. This check runs approximately once every hour.
 
-**3.**Make sure to **Save** your event at the bottom so that it will assign the event to the schedule. Then, click "**Apply**" to assign it to your screen.
+**3.**Make sure to **Save** your event at the bottom so that it will assign the event to the schedule. Then, click "**Apply**" to assign it to your screen.
 
 ![Week calendar showing the saved event, with Apply at the bottom right](https://support.optisigns.com/hc/article_attachments/55337755018259)
 
-**4.**Once applied, click **Save** to apply and activate all changes to your screens.
+**4.**Once applied, click **Save** to apply and activate all changes to your screens.
 
 ![Operational Schedule set on the screen, with the Save button highlighted](https://support.optisigns.com/hc/article_attachments/55337722720275)
 

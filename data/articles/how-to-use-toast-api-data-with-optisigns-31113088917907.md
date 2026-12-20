@@ -1,3 +1,11 @@
+---
+title: "How to Use Toast API Data with OptiSigns"
+slug: "how-to-use-toast-api-data-with-optisigns-31113088917907"
+article_id: "31113088917907"
+source_url: "https://support.optisigns.com/hc/en-us/articles/31113088917907-How-to-Use-Toast-API-Data-with-OptiSigns"
+updated_at: "2026-11-25T17:32:02Z"
+---
+
 # How to Use Toast API Data with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/31113088917907-How-to-Use-Toast-API-Data-with-OptiSigns
@@ -41,7 +49,7 @@ Refer to Toast's documentation [here](https://doc.toasttab.com/doc/devguide/port
 |  |
 | --- |
 | **NOTE** |
-| To read data from Toast's API, you need [**Toast Standard API access**](https://doc.toasttab.com/doc/devguide/devApiAccessUserGuide.html)**.**This usually comes with an additional charge (to Toast) of $25/month per location. |
+| To read data from Toast's API, you need [**Toast Standard API access**](https://doc.toasttab.com/doc/devguide/devApiAccessUserGuide.html)**.**This usually comes with an additional charge (to Toast) of $25/month per location. |
 
 ---
 
@@ -96,7 +104,7 @@ The final request will look something like this:
 
 You can enable this request and Save the Request. Click **Run Test**.
 
-You should receive a *(200 OK)* response, with data returning from the API. This means the API request has successfully contacted Toast and is transferring data.
+You should receive a *(200 OK)* response, with data returning from the API. This means the API request has successfully contacted Toast and is transferring data.
 
 ![Response (200 OK) showing menu data returned from the Toast API](https://support.optisigns.com/hc/article_attachments/31870683910291)
 

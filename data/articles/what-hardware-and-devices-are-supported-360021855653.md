@@ -1,3 +1,11 @@
+---
+title: "What hardware and devices are supported?"
+slug: "what-hardware-and-devices-are-supported-360021855653"
+article_id: "360021855653"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported"
+updated_at: "2026-12-07T17:10:39Z"
+---
+
 # What hardware and devices are supported?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported

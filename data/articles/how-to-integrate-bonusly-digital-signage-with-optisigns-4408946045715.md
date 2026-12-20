@@ -1,3 +1,11 @@
+---
+title: "How to Integrate Bonusly Digital Signage with Optisigns"
+slug: "how-to-integrate-bonusly-digital-signage-with-optisigns-4408946045715"
+article_id: "4408946045715"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4408946045715-How-to-Integrate-Bonusly-Digital-Signage-with-Optisigns"
+updated_at: "2026-11-25T17:54:02Z"
+---
+
 # How to Integrate Bonusly Digital Signage with Optisigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4408946045715-How-to-Integrate-Bonusly-Digital-Signage-with-Optisigns
@@ -6,9 +14,9 @@ Last updated: 2026-11-25T17:54:02Z
 
 ### In this article, we will show you how to use Bonusly with OptiSigns Digital Signage.
 
-Some companies use [Bonusly](bonus.ly) for internal communication channels and want to show the Messages sent between agents on signage across their work spaces.
+Some companies use [Bonusly](bonus.ly) for internal communication channels and want to show the Messages sent between agents on signage across their work spaces.
 
-The first step is to open a website app on your Optisigns account. Here is [how to use Website app](https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-use-a-Website-link-with-OptiSigns).
+The first step is to open a website app on your Optisigns account. Here is [how to use Website app](https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-use-a-Website-link-with-OptiSigns).
 
 Within the OptiSigns portal, navigate to **Files/Assets >** **Apps**.
 

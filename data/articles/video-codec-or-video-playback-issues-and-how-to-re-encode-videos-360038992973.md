@@ -1,3 +1,11 @@
+---
+title: "Video Codec or Video Playback Issues and How to Re-encode Videos"
+slug: "video-codec-or-video-playback-issues-and-how-to-re-encode-videos-360038992973"
+article_id: "360038992973"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360038992973-Video-Codec-or-Video-Playback-Issues-and-How-to-Re-encode-Videos"
+updated_at: "2026-11-25T17:57:13Z"
+---
+
 # Video Codec or Video Playback Issues and How to Re-encode Videos
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360038992973-Video-Codec-or-Video-Playback-Issues-and-How-to-Re-encode-Videos

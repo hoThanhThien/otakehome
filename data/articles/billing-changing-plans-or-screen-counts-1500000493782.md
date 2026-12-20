@@ -1,3 +1,11 @@
+---
+title: "Billing: Changing Plans or Screen Counts"
+slug: "billing-changing-plans-or-screen-counts-1500000493782"
+article_id: "1500000493782"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts"
+updated_at: "2026-12-07T21:28:22Z"
+---
+
 # Billing: Changing Plans or Screen Counts
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts

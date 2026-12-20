@@ -1,3 +1,11 @@
+---
+title: "Broadcast: Send Scheduled Snapshots of Your Dashboards"
+slug: "broadcast-send-scheduled-snapshots-of-your-dashboards-55416185869331"
+article_id: "55416185869331"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55416185869331-Broadcast-Send-Scheduled-Snapshots-of-Your-Dashboards"
+updated_at: "2026-11-25T17:03:09Z"
+---
+
 # Broadcast: Send Scheduled Snapshots of Your Dashboards
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55416185869331-Broadcast-Send-Scheduled-Snapshots-of-Your-Dashboards

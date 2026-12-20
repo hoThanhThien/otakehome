@@ -1,3 +1,11 @@
+---
+title: "Handle OAuth Authentication using API Gateway Pre-request Configuration"
+slug: "handle-oauth-authentication-using-api-gateway-pre-request-configuration-39080869746067"
+article_id: "39080869746067"
+source_url: "https://support.optisigns.com/hc/en-us/articles/39080869746067-Handle-OAuth-Authentication-using-API-Gateway-Pre-request-Configuration"
+updated_at: "2026-11-25T16:53:06Z"
+---
+
 # Handle OAuth Authentication using API Gateway Pre-request Configuration
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/39080869746067-Handle-OAuth-Authentication-using-API-Gateway-Pre-request-Configuration
@@ -48,11 +56,11 @@ Now configure the **Header**:
 
 ![properly configured API header](https://support.optisigns.com/hc/article_attachments/39080900411795)
 
-With this and the rest of the required fields filled out, you've properly configured your Pre-request. Hitting **Run Test** should return a **200 OK** Response.
+With this and the rest of the required fields filled out, you've properly configured your Pre-request. Hitting **Run Test** should return a **200 OK** Response.
 
 ![successful api request](https://support.optisigns.com/hc/article_attachments/39080869736211)
 
-If so, hit **Save**to finish your API Request.
+If so, hit **Save**to finish your API Request.
 
 ---
 

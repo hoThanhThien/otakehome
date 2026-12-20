@@ -1,3 +1,11 @@
+---
+title: "Apple TV player release notes & limitations"
+slug: "apple-tv-player-release-notes-limitations-6605515731603"
+article_id: "6605515731603"
+source_url: "https://support.optisigns.com/hc/en-us/articles/6605515731603-Apple-TV-player-release-notes-limitations"
+updated_at: "2026-11-25T17:53:45Z"
+---
+
 # Apple TV player release notes & limitations
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/6605515731603-Apple-TV-player-release-notes-limitations

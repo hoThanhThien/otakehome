@@ -1,3 +1,11 @@
+---
+title: "Tutorial: Creating Schedules and Adding Schedule Items Using GraphQL"
+slug: "tutorial-creating-schedules-and-adding-schedule-items-using-graphql-36558834998291"
+article_id: "36558834998291"
+source_url: "https://support.optisigns.com/hc/en-us/articles/36558834998291-Tutorial-Creating-Schedules-and-Adding-Schedule-Items-Using-GraphQL"
+updated_at: "2026-11-25T18:02:32Z"
+---
+
 # Tutorial: Creating Schedules and Adding Schedule Items Using GraphQL
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/36558834998291-Tutorial-Creating-Schedules-and-Adding-Schedule-Items-Using-GraphQL
@@ -66,37 +74,37 @@ Now, we’ll want to add an item to the schedule. For that, we’ll need another
 ```
 mutation addScheduleItem($force:Boolean,$payload: AddScheduleItemInput!, $teamId: String!){
 
-  addScheduleItem(force:$force,payload:$payload,teamId:$teamId){
+  addScheduleItem(force:$force,payload:$payload,teamId:$teamId){
 
-         _id,
+         _id,
 
-       name,
+       name,
 
-       assetId,
+       assetId,
 
-       teamId,
+       teamId,
 
-       playlistId,
+       playlistId,
 
-       repeatObject{
+       repeatObject{
 
-         id,
+         id,
 
-         repeat,
+         repeat,
 
-         text,
+         text,
 
-         type,
+         type,
 
-         rrule
+         rrule
 
-       },
+       },
 
-       range{startDate,endDate},
+       range{startDate,endDate},
 
-       documentDuration
+       documentDuration
 
-  }
+  }
 
 }
 ```
@@ -108,17 +116,17 @@ mutation addScheduleItem($force:Boolean,$payload: AddScheduleItemInput!, $teamId
 ```
 {"force": false,
  "payload": {"scheduleId": "",
-            "assetId": "",
-            "playlistId":"",
-            "type": "",
-            "repeatObject": {
-              "rrule": ""
-            },
-             "range": {
-               "startDate": "",
-               "endDate": ""
-            }
-     },
+            "assetId": "",
+            "playlistId":"",
+            "type": "",
+            "repeatObject": {
+              "rrule": ""
+            },
+             "range": {
+               "startDate": "",
+               "endDate": ""
+            }
+     },
  "teamId": ""
 }
 ```
@@ -136,22 +144,22 @@ Once you’ve created a schedule and set an item on it, it’s possible to edit 
 ```
 mutation updateScheduleItem($force:Boolean,$payload: UpdateScheduleItemInput!, $scope: APPLY_SCHEDULE_ITEM_SCOPES!){
 
-  updateScheduleItem(force:$force,payload:$payload,scope:$scope){
-       _id,
-       name,
-       assetId,
-       teamId,
-       playlistId,
-       repeatObject{
-         id,
-         repeat,
-         text,
-         type,
-         rrule
-       },
-       range{startDate,endDate},
-       documentDuration
-  }
+  updateScheduleItem(force:$force,payload:$payload,scope:$scope){
+       _id,
+       name,
+       assetId,
+       teamId,
+       playlistId,
+       repeatObject{
+         id,
+         repeat,
+         text,
+         type,
+         rrule
+       },
+       range{startDate,endDate},
+       documentDuration
+  }
 }
 ```
 
@@ -162,15 +170,15 @@ With this mutation, we’ll input these variables:
 ```
 {"force": false,
  "payload": {"_id": "",
-            "assetId": "",
-            "playlistId":"",
-            "repeatObject": {
-              "rrule": ""
-             },
-            "range": {
-              "startDate": "",
-              "endDate": ""
-            }
+            "assetId": "",
+            "playlistId":"",
+            "repeatObject": {
+              "rrule": ""
+             },
+            "range": {
+              "startDate": "",
+              "endDate": ""
+            }
  },
  "scope": ""
 }

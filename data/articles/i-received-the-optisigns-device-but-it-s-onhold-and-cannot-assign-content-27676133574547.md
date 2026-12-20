@@ -1,3 +1,11 @@
+---
+title: "I received the OptiSigns device but it's OnHold and cannot assign content"
+slug: "i-received-the-optisigns-device-but-it-s-onhold-and-cannot-assign-content-27676133574547"
+article_id: "27676133574547"
+source_url: "https://support.optisigns.com/hc/en-us/articles/27676133574547-I-received-the-OptiSigns-device-but-it-s-OnHold-and-cannot-assign-content"
+updated_at: "2026-11-25T17:59:55Z"
+---
+
 # I received the OptiSigns device but it's OnHold and cannot assign content
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/27676133574547-I-received-the-OptiSigns-device-but-it-s-OnHold-and-cannot-assign-content

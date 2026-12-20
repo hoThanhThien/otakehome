@@ -1,3 +1,11 @@
+---
+title: "How to get the MAC Address on your media player"
+slug: "how-to-get-the-mac-address-on-your-media-player-8099928867475"
+article_id: "8099928867475"
+source_url: "https://support.optisigns.com/hc/en-us/articles/8099928867475-How-to-get-the-MAC-Address-on-your-media-player"
+updated_at: "2026-12-17T20:44:09Z"
+---
+
 # How to get the MAC Address on your media player
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/8099928867475-How-to-get-the-MAC-Address-on-your-media-player
@@ -65,7 +73,7 @@ The MAC address is visible after the **“ether”** keyword.
 
 ### 4) How to get the MAC Address on the Windows
 
-1. Enter **cmd**in the search box at the bottom left-hand corner of your screen. You will see the "Command Prompt" and click it
+1. Enter **cmd**in the search box at the bottom left-hand corner of your screen. You will see the "Command Prompt" and click it
 
 ![mceclip15.png](https://support.optisigns.com/hc/article_attachments/8099829447827)
 
@@ -96,4 +104,4 @@ ipconfig /all
 
 ## That's all!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

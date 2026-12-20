@@ -1,3 +1,11 @@
+---
+title: "How to approve OptiSigns as Enterprise App on Microsoft Azure (for Power BI, Calendar, etc. access)"
+slug: "how-to-approve-optisigns-as-enterprise-app-on-microsoft-azure-for-power-bi-calen-4403616315539"
+article_id: "4403616315539"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4403616315539-How-to-approve-OptiSigns-as-Enterprise-App-on-Microsoft-Azure-for-Power-BI-Calendar-etc-access"
+updated_at: "2026-11-25T17:54:42Z"
+---
+
 # How to approve OptiSigns as Enterprise App on Microsoft Azure (for Power BI, Calendar, etc. access)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4403616315539-How-to-approve-OptiSigns-as-Enterprise-App-on-Microsoft-Azure-for-Power-BI-Calendar-etc-access
@@ -16,7 +24,7 @@ Let's dive in.
 
 #### **1) OptiSigns User/Admin: How to send request approval for OptiSigns to access your Power BI, Calendar, etc.**
 
-If you are using a work account from your organization, sometimes, your organization's Admin have set security workflow so that apps like OptiSigns will need to be reviewed by your  Microsoft Azure Admin before granting access to your organization resources (like Power BI, Calendar, OneDrive).
+If you are using a work account from your organization, sometimes, your organization's Admin have set security workflow so that apps like OptiSigns will need to be reviewed by your  Microsoft Azure Admin before granting access to your organization resources (like Power BI, Calendar, OneDrive).
 
 In OptiSigns, when click Log In with Microsoft account, it will prompt a window like below.
 
@@ -56,7 +64,7 @@ Click "Review permission & consent"
 
 Review the permissions requested by OptiSigns. OptiSigns, as a digital signage application, only reads and displays assets. It will not modify, move, or delete objects. See our [Privacy Policy](https://www.optisigns.com/privacy-policy) for more information.
 
-Click **Accept:**
+Click **Accept:**
 
 ![mceclip7.png](https://support.optisigns.com/hc/article_attachments/4403627456531)
 
@@ -88,4 +96,4 @@ This administrator access is only needed for first time access. Once the OptiSig
 
 [Quickstart: Configure properties for an application in your Azure Active Directory (Azure AD) tenant | Microsoft Docs](https://docs.microsoft.com/en-us/azure/active-directory/manage-apps/add-application-portal-configure)
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

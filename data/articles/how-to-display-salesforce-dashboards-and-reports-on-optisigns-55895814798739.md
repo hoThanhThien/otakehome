@@ -1,3 +1,11 @@
+---
+title: "How to Display Salesforce Dashboards and Reports on OptiSigns"
+slug: "how-to-display-salesforce-dashboards-and-reports-on-optisigns-55895814798739"
+article_id: "55895814798739"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55895814798739-How-to-Display-Salesforce-Dashboards-and-Reports-on-OptiSigns"
+updated_at: "2026-11-25T17:02:53Z"
+---
+
 # How to Display Salesforce Dashboards and Reports on OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55895814798739-How-to-Display-Salesforce-Dashboards-and-Reports-on-OptiSigns

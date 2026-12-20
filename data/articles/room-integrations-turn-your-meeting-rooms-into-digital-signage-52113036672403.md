@@ -1,3 +1,11 @@
+---
+title: "Room Integrations: Turn Your Meeting Rooms into Digital Signage"
+slug: "room-integrations-turn-your-meeting-rooms-into-digital-signage-52113036672403"
+article_id: "52113036672403"
+source_url: "https://support.optisigns.com/hc/en-us/articles/52113036672403-Room-Integrations-Turn-Your-Meeting-Rooms-into-Digital-Signage"
+updated_at: "2026-11-25T17:03:33Z"
+---
+
 # Room Integrations: Turn Your Meeting Rooms into Digital Signage
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/52113036672403-Room-Integrations-Turn-Your-Meeting-Rooms-into-Digital-Signage

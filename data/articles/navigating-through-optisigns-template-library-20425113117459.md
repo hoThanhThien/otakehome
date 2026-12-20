@@ -1,3 +1,11 @@
+---
+title: "Navigating Through OptiSigns' Template Library"
+slug: "navigating-through-optisigns-template-library-20425113117459"
+article_id: "20425113117459"
+source_url: "https://support.optisigns.com/hc/en-us/articles/20425113117459-Navigating-Through-OptiSigns-Template-Library"
+updated_at: "2026-11-25T17:34:05Z"
+---
+
 # Navigating Through OptiSigns' Template Library
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/20425113117459-Navigating-Through-OptiSigns-Template-Library
@@ -52,7 +60,7 @@ Once you've accessed the template library, you should be taken to this home page
 
 ## Selecting and Customizing a Template
 
-Once you have chosen your category or found a template you'd like to use, click on the **thumbnail** to preview the template in detail.
+Once you have chosen your category or found a template you'd like to use, click on the **thumbnail** to preview the template in detail.
 
 - You will see the template's size and relevant tags.
 
@@ -64,7 +72,7 @@ Click **Use this Template** to open the template in our **Designer app**.
 
 To learn more about how to use OptiSigns' Designer app to be able to customize your templates, please click [here](https://support.optisigns.com/hc/en-us/articles/4404151402899-How-to-use-OptiSigns-Template-Designer-app-to-make-your-Digital-Signs-in-minutes).
 
-Once you're done customizing your template, click the **Save**icon. **Push to Screens** stays greyed out until the design is saved.
+Once you're done customizing your template, click the **Save**icon. **Push to Screens** stays greyed out until the design is saved.
 
 You can also directly push this template to your screens or do so from the screens page. Follow [this guide](https://support.optisigns.com/hc/en-us/articles/18988049363859) to learn more about assigning content to your screens.
 

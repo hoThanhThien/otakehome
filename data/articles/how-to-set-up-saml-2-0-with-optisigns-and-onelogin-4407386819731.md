@@ -1,3 +1,11 @@
+---
+title: "How to Set Up SAML 2.0 with OptiSigns and OneLogin"
+slug: "how-to-set-up-saml-2-0-with-optisigns-and-onelogin-4407386819731"
+article_id: "4407386819731"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4407386819731-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-OneLogin"
+updated_at: "2026-11-25T17:54:18Z"
+---
+
 # How to Set Up SAML 2.0 with OptiSigns and OneLogin
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4407386819731-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-OneLogin

@@ -1,3 +1,11 @@
+---
+title: "How to Best Use Canva with OptiSigns"
+slug: "how-to-best-use-canva-with-optisigns-1500005888781"
+article_id: "1500005888781"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500005888781-How-to-Best-Use-Canva-with-OptiSigns"
+updated_at: "2026-11-25T18:06:20Z"
+---
+
 # How to Best Use Canva with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500005888781-How-to-Best-Use-Canva-with-OptiSigns
@@ -51,9 +59,9 @@ After downloading your chosen file type, you can upload it to OptiSigns.
 
 **2.** Go to your [**Files/Assets Page.**](https://app.optisigns.com/app/assetManagement)
 
-**3.** Click **Apps** → Search for **Canva.**
+**3.** Click **Apps** → Search for **Canva.**
 
-**4.** Click **Option 1 → Export & Upload**, then **Drag and drop** or **Upload** your file.
+**4.** Click **Option 1 → Export & Upload**, then **Drag and drop** or **Upload** your file.
 
 ![Canva Option 1: Export & Upload screen with the file drop zone highlighted](https://support.optisigns.com/hc/article_attachments/56024375028371)
 
@@ -87,7 +95,7 @@ To use the Canva Embedded link, start by navigating to your selected design on C
 
 **6.** Paste the **HTML embed code** inside the **Embed Code** text box to enable automatic updates.
 
-**7.** Click **Save,** then your asset will be successfully added to your asset library!
+**7.** Click **Save,** then your asset will be successfully added to your asset library!
 
 ![Canva Live Embed form with Name, Embed code and Save numbered 1 to 3](https://support.optisigns.com/hc/article_attachments/56024375040659)
 

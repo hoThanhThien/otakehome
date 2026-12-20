@@ -1,3 +1,11 @@
+---
+title: "Pre-configure Wi-Fi with OptiSigns devices"
+slug: "pre-configure-wi-fi-with-optisigns-devices-360055549854"
+article_id: "360055549854"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360055549854-Pre-configure-Wi-Fi-with-OptiSigns-devices"
+updated_at: "2026-11-25T17:56:02Z"
+---
+
 # Pre-configure Wi-Fi with OptiSigns devices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360055549854-Pre-configure-Wi-Fi-with-OptiSigns-devices

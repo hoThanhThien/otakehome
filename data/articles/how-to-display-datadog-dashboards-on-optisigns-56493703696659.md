@@ -1,3 +1,11 @@
+---
+title: "How to Display Datadog Dashboards on OptiSigns"
+slug: "how-to-display-datadog-dashboards-on-optisigns-56493703696659"
+article_id: "56493703696659"
+source_url: "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
+updated_at: "2026-12-01T04:08:56Z"
+---
+
 # How to Display Datadog Dashboards on OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns

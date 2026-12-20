@@ -1,3 +1,11 @@
+---
+title: "Adjust the GPU memory on the Raspberry Pi"
+slug: "adjust-the-gpu-memory-on-the-raspberry-pi-1500010436341"
+article_id: "1500010436341"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500010436341-Adjust-the-GPU-memory-on-the-Raspberry-Pi"
+updated_at: "2026-09-28T17:02:14Z"
+---
+
 # Adjust the GPU memory on the Raspberry Pi
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500010436341-Adjust-the-GPU-memory-on-the-Raspberry-Pi

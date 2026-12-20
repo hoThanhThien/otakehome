@@ -1,3 +1,11 @@
+---
+title: "How to Use the Taggbox Display App"
+slug: "how-to-use-the-taggbox-display-app-1500009343862"
+article_id: "1500009343862"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500009343862-How-to-Use-the-Taggbox-Display-App"
+updated_at: "2026-11-25T18:06:13Z"
+---
+
 # How to Use the Taggbox Display App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500009343862-How-to-Use-the-Taggbox-Display-App

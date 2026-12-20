@@ -1,3 +1,11 @@
+---
+title: "How to Use the Guardian News App"
+slug: "how-to-use-the-guardian-news-app-360044613874"
+article_id: "360044613874"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360044613874-How-to-Use-the-Guardian-News-App"
+updated_at: "2026-11-25T18:08:36Z"
+---
+
 # How to Use the Guardian News App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360044613874-How-to-Use-the-Guardian-News-App
@@ -56,7 +64,7 @@ Enter your The Guardian Wall App information:
 
 - Font Size: Set the font size for The Guardian Wall app.
 
-Clicking **Advanced**opens up additional options:
+Clicking **Advanced**opens up additional options:
 
 ![Advanced section expanded, showing the Date & Time and Scrolling Strip Font Size dropdowns](https://support.optisigns.com/hc/article_attachments/55263751997459)
 

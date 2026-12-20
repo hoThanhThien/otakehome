@@ -1,3 +1,11 @@
+---
+title: "How to enable SSH for your Raspberry Pi"
+slug: "how-to-enable-ssh-for-your-raspberry-pi-1500008008981"
+article_id: "1500008008981"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500008008981-How-to-enable-SSH-for-your-Raspberry-Pi"
+updated_at: "2026-12-17T20:43:39Z"
+---
+
 # How to enable SSH for your Raspberry Pi
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500008008981-How-to-enable-SSH-for-your-Raspberry-Pi

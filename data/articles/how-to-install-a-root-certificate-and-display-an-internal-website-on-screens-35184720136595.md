@@ -1,3 +1,11 @@
+---
+title: "How to Install a Root Certificate and Display an Internal Website on Screens"
+slug: "how-to-install-a-root-certificate-and-display-an-internal-website-on-screens-35184720136595"
+article_id: "35184720136595"
+source_url: "https://support.optisigns.com/hc/en-us/articles/35184720136595-How-to-Install-a-Root-Certificate-and-Display-an-Internal-Website-on-Screens"
+updated_at: "2026-11-25T17:31:20Z"
+---
+
 # How to Install a Root Certificate and Display an Internal Website on Screens
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/35184720136595-How-to-Install-a-Root-Certificate-and-Display-an-Internal-Website-on-Screens

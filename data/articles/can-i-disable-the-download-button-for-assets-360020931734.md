@@ -1,3 +1,11 @@
+---
+title: "Can I Disable the Download Button for Assets?"
+slug: "can-i-disable-the-download-button-for-assets-360020931734"
+article_id: "360020931734"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360020931734-Can-I-Disable-the-Download-Button-for-Assets"
+updated_at: "2026-11-25T17:57:45Z"
+---
+
 # Can I Disable the Download Button for Assets?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360020931734-Can-I-Disable-the-Download-Button-for-Assets

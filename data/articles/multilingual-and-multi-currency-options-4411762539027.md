@@ -1,3 +1,11 @@
+---
+title: "Multilingual and Multi-Currency Options"
+slug: "multilingual-and-multi-currency-options-4411762539027"
+article_id: "4411762539027"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4411762539027-Multilingual-and-Multi-Currency-Options"
+updated_at: "2026-11-25T18:01:32Z"
+---
+
 # Multilingual and Multi-Currency Options
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4411762539027-Multilingual-and-Multi-Currency-Options

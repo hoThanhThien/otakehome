@@ -1,3 +1,11 @@
+---
+title: "How to add Google Sheets as a DataSource for OptiSync"
+slug: "how-to-add-google-sheets-as-a-datasource-for-optisync-29838866920211"
+article_id: "29838866920211"
+source_url: "https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync"
+updated_at: "2026-12-17T15:40:06Z"
+---
+
 # How to add Google Sheets as a DataSource for OptiSync
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync

@@ -1,3 +1,11 @@
+---
+title: "Setting Up Audit Logging"
+slug: "setting-up-audit-logging-4403332894867"
+article_id: "4403332894867"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4403332894867-Setting-Up-Audit-Logging"
+updated_at: "2026-12-17T20:44:06Z"
+---
+
 # Setting Up Audit Logging
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4403332894867-Setting-Up-Audit-Logging
@@ -8,7 +16,7 @@ With the Pro Plus, Engage, or Enterprise Plan, you can enable our Audit Log feat
 
 Here are some feature highlights:
 
-- Audit Log data is kept for **2 years or 200K records which ever reached first** (if you need longer data retention, please contact [support@optisigns.com](mailto:support@optisigns.com), this will incur additional cost)
+- Audit Log data is kept for **2 years or 200K records which ever reached first** (if you need longer data retention, please contact [support@optisigns.com](mailto:support@optisigns.com), this will incur additional cost)
 - User login (how user logged in via Google SSO, MS SSO or email, password)
 - New, Update, Delete Screens
 - New, Update. Delete Assets/Files
@@ -61,7 +69,7 @@ You can also export the data out to CSV, Excel or PDF:
 
 You have activated and learned how to use the Audit Log feature.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
 
 ---
 

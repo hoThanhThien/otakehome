@@ -1,3 +1,11 @@
+---
+title: "How to use YouTube Live Schedule with OptiSigns"
+slug: "how-to-use-youtube-live-schedule-with-optisigns-360060284174"
+article_id: "360060284174"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360060284174-How-to-use-YouTube-Live-Schedule-with-OptiSigns"
+updated_at: "2026-11-25T18:06:41Z"
+---
+
 # How to use YouTube Live Schedule with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360060284174-How-to-use-YouTube-Live-Schedule-with-OptiSigns
@@ -26,9 +34,9 @@ You just need to copy the YouTube channel link and paste in the YouTube Live Sch
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
-Then log on to our portal: <http://app.optisigns.com/>
+Then log on to our portal: <http://app.optisigns.com/>
 
 Go to Files/Assets, Click on "App".
 
@@ -105,4 +113,4 @@ You can assign the newly created YouTube Live Schedule asset to your screen by g
 
 You can put the YouTube Live Schedule to a Playlist, Schedule too.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

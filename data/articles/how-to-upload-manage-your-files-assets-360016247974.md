@@ -1,3 +1,11 @@
+---
+title: "How to Upload & Manage Your Files/ Assets"
+slug: "how-to-upload-manage-your-files-assets-360016247974"
+article_id: "360016247974"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016247974-How-to-Upload-Manage-Your-Files-Assets"
+updated_at: "2026-11-25T17:57:49Z"
+---
+
 # How to Upload & Manage Your Files/ Assets
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016247974-How-to-Upload-Manage-Your-Files-Assets

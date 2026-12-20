@@ -1,3 +1,11 @@
+---
+title: "Displaying SharePoint Sites on OptiSigns"
+slug: "displaying-sharepoint-sites-on-optisigns-4414539282067"
+article_id: "4414539282067"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4414539282067-Displaying-SharePoint-Sites-on-OptiSigns"
+updated_at: "2026-11-25T18:05:11Z"
+---
+
 # Displaying SharePoint Sites on OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4414539282067-Displaying-SharePoint-Sites-on-OptiSigns

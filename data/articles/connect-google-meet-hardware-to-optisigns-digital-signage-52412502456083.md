@@ -1,3 +1,11 @@
+---
+title: "Connect Google Meet Hardware to OptiSigns Digital Signage"
+slug: "connect-google-meet-hardware-to-optisigns-digital-signage-52412502456083"
+article_id: "52412502456083"
+source_url: "https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage"
+updated_at: "2026-11-25T17:03:29Z"
+---
+
 # Connect Google Meet Hardware to OptiSigns Digital Signage
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage
@@ -12,7 +20,7 @@ This guide covers the **two ways to connect Google Meet hardware to OptiSigns**,
 
 ## Two ways to connect
 
-|  | **Signage URL**  ·  *Recommended, fastest start* | **Service Account** |
+|  | **Signage URL**  ·  *Recommended, fastest start* | **Service Account** |
 | --- | --- | --- |
 | **What it gives you** | Get content on a room in minutes — no Google Cloud setup. | OptiSigns **discovers and lists all your Meet hardware** (model, online/offline) in one place. |
 | **Google setup** | None. You paste a URL in the Google Admin Console. | A Workspace super-admin registers a read-only service account with domain-wide delegation. |

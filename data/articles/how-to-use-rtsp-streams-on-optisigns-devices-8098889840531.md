@@ -1,3 +1,11 @@
+---
+title: "How to Use RTSP Streams on OptiSigns Devices"
+slug: "how-to-use-rtsp-streams-on-optisigns-devices-8098889840531"
+article_id: "8098889840531"
+source_url: "https://support.optisigns.com/hc/en-us/articles/8098889840531-How-to-Use-RTSP-Streams-on-OptiSigns-Devices"
+updated_at: "2026-12-09T17:44:19Z"
+---
+
 # How to Use RTSP Streams on OptiSigns Devices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/8098889840531-How-to-Use-RTSP-Streams-on-OptiSigns-Devices

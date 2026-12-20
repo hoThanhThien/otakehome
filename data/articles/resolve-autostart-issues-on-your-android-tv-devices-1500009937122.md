@@ -1,3 +1,11 @@
+---
+title: "Resolve Autostart issues on your Android TV devices"
+slug: "resolve-autostart-issues-on-your-android-tv-devices-1500009937122"
+article_id: "1500009937122"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500009937122-Resolve-Autostart-issues-on-your-Android-TV-devices"
+updated_at: "2026-12-17T20:43:40Z"
+---
+
 # Resolve Autostart issues on your Android TV devices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500009937122-Resolve-Autostart-issues-on-your-Android-TV-devices
@@ -36,4 +44,4 @@ Go to Settings > Apps > Special app access > Display over other apps, make sure 
 
 Your Auto Start feature will be worked.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

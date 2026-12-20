@@ -1,3 +1,11 @@
+---
+title: "How to Use the Simple Clock App"
+slug: "how-to-use-the-simple-clock-app-360042950593"
+article_id: "360042950593"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360042950593-How-to-Use-the-Simple-Clock-App"
+updated_at: "2026-11-25T18:08:48Z"
+---
+
 # How to Use the Simple Clock App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360042950593-How-to-Use-the-Simple-Clock-App
@@ -82,7 +90,7 @@ The remaining options live in two collapsible sections, **Clock Settings** and *
 |  |
 | --- |
 | **NOTE** |
-| Using Modern Digital, there are 6 Color Presets: Neon Cyberpunk, Minimalist Zen, Retro Digital, Elegant Classic, Gaming RGB, and Nature Organic.  The Background colors of these Presets cannot have their gradients changed. Modern Digital also has its own **Font Family**, **Font Size**, and **Text Animation** options. |
+| Using Modern Digital, there are 6 Color Presets: Neon Cyberpunk, Minimalist Zen, Retro Digital, Elegant Classic, Gaming RGB, and Nature Organic.  The Background colors of these Presets cannot have their gradients changed. Modern Digital also has its own **Font Family**, **Font Size**, and **Text Animation** options. |
 
 #### Analog Clocks
 
@@ -138,4 +146,4 @@ You can also deploy it as part of a split screen, allowing you to show other ass
 
 ### That's all!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

@@ -1,3 +1,11 @@
+---
+title: "How to Use OptiSigns with Microsoft Teams Rooms"
+slug: "how-to-use-optisigns-with-microsoft-teams-rooms-36911639377683"
+article_id: "36911639377683"
+source_url: "https://support.optisigns.com/hc/en-us/articles/36911639377683-How-to-Use-OptiSigns-with-Microsoft-Teams-Rooms"
+updated_at: "2026-11-25T17:11:15Z"
+---
+
 # How to Use OptiSigns with Microsoft Teams Rooms
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/36911639377683-How-to-Use-OptiSigns-with-Microsoft-Teams-Rooms

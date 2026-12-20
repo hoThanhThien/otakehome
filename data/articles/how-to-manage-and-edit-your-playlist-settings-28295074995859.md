@@ -1,3 +1,11 @@
+---
+title: "How to Manage and Edit Your Playlist Settings"
+slug: "how-to-manage-and-edit-your-playlist-settings-28295074995859"
+article_id: "28295074995859"
+source_url: "https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings"
+updated_at: "2026-12-17T20:43:44Z"
+---
+
 # How to Manage and Edit Your Playlist Settings
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings
@@ -35,7 +43,7 @@ or, hover over the item in the playlist and check the checkbox.
 
 ![Hovering a playlist item reveals its checkbox](https://support.optisigns.com/hc/article_attachments/55401188507795)
 
-**2.** Select assets within your playlist to access **Remove** and **Edit Duration** options.
+**2.** Select assets within your playlist to access **Remove** and **Edit Duration** options.
 
 ![Selected playlist items showing the Edit Duration and Remove buttons](https://support.optisigns.com/hc/article_attachments/55401188510483)
 
@@ -118,11 +126,11 @@ To add items from your files/asset to your playlist:
 - **Target Screens:** This field will only be visible if you have selected the option "**Play on**" or "**Not play on**" in the "**Adv. playback settings apply to**" option.
   - Select the target screens by either Screen name or Screen Tags.
 - **Screen Tags**: Add a tag name.
-- **Screens:** Choose your paired screen.
+- **Screens:** Choose your paired screen.
 - **Target tags:** A grouping method for screens, enabling you to push content to tags, with all screens assigned to those tags receiving the content.
   - **Use Asset Default:** By mixing content for different screens within the same playlist, you can simplify the management of your screens.
     - You will also need to set up content tagging which you can learn more about it [here](https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-The-Asset-Tag-Features-in-The-Playlist).
-  - **Use Playlist Default:** By mixing content for different screens within the same playlist, you can simplify the management of your screens.
+  - **Use Playlist Default:** By mixing content for different screens within the same playlist, you can simplify the management of your screens.
     - Create a tag name.
     - You will also need to set up content tagging which you can learn more about [here](https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-The-Asset-Tag-Features-in-The-Playlist).
     - Make sure to select "Use Playlist Default".
@@ -227,6 +235,6 @@ To learn more about this feature, click [here](https://support.optisigns.com/hc/
 
 ## **That's all!**
 
-If you're interested in exploring our advanced features further, consider [Nested Playlists.](https://support.optisigns.com/hc/en-us/articles/360043621953-How-to-create-and-use-Nested-Playlists) These resources offer detailed insights into optimizing your playlist management experience with OptiSigns.
+If you're interested in exploring our advanced features further, consider [Nested Playlists.](https://support.optisigns.com/hc/en-us/articles/360043621953-How-to-create-and-use-Nested-Playlists) These resources offer detailed insights into optimizing your playlist management experience with OptiSigns.
 
 Please let us know if you have any questions or feedback.

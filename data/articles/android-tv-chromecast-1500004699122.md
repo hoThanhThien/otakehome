@@ -1,3 +1,11 @@
+---
+title: "Android TV / ChromeCast"
+slug: "android-tv-chromecast-1500004699122"
+article_id: "1500004699122"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500004699122-Android-TV-ChromeCast"
+updated_at: "2026-11-25T18:00:56Z"
+---
+
 # Android TV / ChromeCast
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500004699122-Android-TV-ChromeCast

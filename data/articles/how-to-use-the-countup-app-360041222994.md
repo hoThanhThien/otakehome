@@ -1,3 +1,11 @@
+---
+title: "How to Use the CountUp App"
+slug: "how-to-use-the-countup-app-360041222994"
+article_id: "360041222994"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360041222994-How-to-Use-the-CountUp-App"
+updated_at: "2026-12-15T17:44:20Z"
+---
+
 # How to Use the CountUp App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360041222994-How-to-Use-the-CountUp-App

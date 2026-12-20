@@ -1,3 +1,11 @@
+---
+title: "How to access the Troubleshooting page of the OptiSigns Player"
+slug: "how-to-access-the-troubleshooting-page-of-the-optisigns-player-36501302096915"
+article_id: "36501302096915"
+source_url: "https://support.optisigns.com/hc/en-us/articles/36501302096915-How-to-access-the-Troubleshooting-page-of-the-OptiSigns-Player"
+updated_at: "2026-09-10T16:15:36Z"
+---
+
 # How to access the Troubleshooting page of the OptiSigns Player
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/36501302096915-How-to-access-the-Troubleshooting-page-of-the-OptiSigns-Player

@@ -1,3 +1,11 @@
+---
+title: "How to set up Monitoring Alert feature"
+slug: "how-to-set-up-monitoring-alert-feature-4403306341523"
+article_id: "4403306341523"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4403306341523-How-to-set-up-Monitoring-Alert-feature"
+updated_at: "2026-11-25T17:54:49Z"
+---
+
 # How to set up Monitoring Alert feature
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4403306341523-How-to-set-up-Monitoring-Alert-feature
@@ -53,7 +61,7 @@ You can click "Manage Alert Rules" to go to manage alert rule pages and update y
 
 You have created Monitoring Alert rule to help you get notifications when your screens are down, so you can take actions.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

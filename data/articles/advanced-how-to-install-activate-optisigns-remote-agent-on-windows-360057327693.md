@@ -1,3 +1,11 @@
+---
+title: "Advanced: How to Install & Activate OptiSigns Remote Agent on Windows"
+slug: "advanced-how-to-install-activate-optisigns-remote-agent-on-windows-360057327693"
+article_id: "360057327693"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360057327693-Advanced-How-to-Install-Activate-OptiSigns-Remote-Agent-on-Windows"
+updated_at: "2026-11-25T17:56:09Z"
+---
+
 # Advanced: How to Install & Activate OptiSigns Remote Agent on Windows
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360057327693-Advanced-How-to-Install-Activate-OptiSigns-Remote-Agent-on-Windows

@@ -1,3 +1,11 @@
+---
+title: "How to install OptiSigns Player on Apple TV"
+slug: "how-to-install-optisigns-player-on-apple-tv-6636047009427"
+article_id: "6636047009427"
+source_url: "https://support.optisigns.com/hc/en-us/articles/6636047009427-How-to-install-OptiSigns-Player-on-Apple-TV"
+updated_at: "2026-11-25T18:00:03Z"
+---
+
 # How to install OptiSigns Player on Apple TV
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/6636047009427-How-to-install-OptiSigns-Player-on-Apple-TV
@@ -11,7 +19,7 @@ Before we get going, a few limitations you should take note.
 - Apple does not recommend using Apple TV to play website, so some websites may not display properly or Apple may remove support for displaying website. We do not have control over Apple's roadmap.
 - More than 3-4 zones with heavy websites (like PowerBI dashboard) may result in crashing or freezing.
 
-If you need more features, please consider our **[Pre-Configured Android Stick](https://shop.optisigns.com/products/optisigns-android-stick-player-2)**[.](https://support.optisigns.com/hc/en-us/articles/360016174554)
+If you need more features, please consider our **[Pre-Configured Android Stick](https://shop.optisigns.com/products/optisigns-android-stick-player-2)**[.](https://support.optisigns.com/hc/en-us/articles/360016174554)
 
 |  |
 | --- |
@@ -41,7 +49,7 @@ It will show the pairing code on your screen.
 
 ![mceclip5.png](https://support.optisigns.com/hc/article_attachments/6673945834003)
 
-You now can go to our portal at: <https://app.optisigns.com/> to pair the screen.
+You now can go to our portal at: <https://app.optisigns.com/> to pair the screen.
 
 ![4.png](https://support.optisigns.com/hc/article_attachments/24124146067731)
 
@@ -67,7 +75,7 @@ Once you go to our portal at: <https://app.optisigns.com/>to pair the screen and
 - [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843)
 - [Create and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853)
 
-If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
+If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

@@ -1,3 +1,11 @@
+---
+title: "How to Use the Facebook Page App"
+slug: "how-to-use-the-facebook-page-app-360023848334"
+article_id: "360023848334"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360023848334-How-to-Use-the-Facebook-Page-App"
+updated_at: "2026-11-25T18:09:45Z"
+---
+
 # How to Use the Facebook Page App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360023848334-How-to-Use-the-Facebook-Page-App
@@ -52,7 +60,7 @@ Whether you connect a new Facebook page or choose it from an existing one, you'l
 
 After that, you can enter information for your wall.
 
-- **Name**: Name of your Facebook Wall, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+- **Name**: Name of your Facebook Wall, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
 - **Page**: Page you want to use (if you have more than 1).
 
   |  |
@@ -64,7 +72,7 @@ After that, you can enter information for your wall.
 - **Speed**: This determines how quickly your Facebook posts cycle. Choose between **Slow**, **Medium**, **Fast**, and **Custom**. When Custom is chosen, you will see the following slider:
 
   ![Speed set to Custom, showing the speed slider from 1 to 20 with Slow, Medium, Fast](https://support.optisigns.com/hc/article_attachments/55248467961107)
-- **Font Size**: Set the font size. Default is 20, but this can be set to **Custom** and changed to whatever you wish.
+- **Font Size**: Set the font size. Default is 20, but this can be set to **Custom** and changed to whatever you wish.
 - **Landscape / Portrait:** Choose the orientation for the Preview.
 
 ### Advanced
@@ -140,4 +148,4 @@ In order to display multiple Facebook pages, you can create individual page asse
 
 ### That's all!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

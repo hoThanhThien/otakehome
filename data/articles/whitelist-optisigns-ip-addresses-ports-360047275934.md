@@ -1,3 +1,11 @@
+---
+title: "Whitelist OptiSigns IP Addresses & Ports"
+slug: "whitelist-optisigns-ip-addresses-ports-360047275934"
+article_id: "360047275934"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports"
+updated_at: "2026-12-15T15:58:53Z"
+---
+
 # Whitelist OptiSigns IP Addresses & Ports
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports

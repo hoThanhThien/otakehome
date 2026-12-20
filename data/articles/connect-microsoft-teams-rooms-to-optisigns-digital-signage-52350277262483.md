@@ -1,3 +1,11 @@
+---
+title: "Connect Microsoft Teams Rooms to OptiSigns Digital Signage"
+slug: "connect-microsoft-teams-rooms-to-optisigns-digital-signage-52350277262483"
+article_id: "52350277262483"
+source_url: "https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage"
+updated_at: "2026-11-25T17:03:31Z"
+---
+
 # Connect Microsoft Teams Rooms to OptiSigns Digital Signage
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage
@@ -12,7 +20,7 @@ This guide covers the **two ways to connect a Teams Room to OptiSigns**, so you 
 
 ## Two ways to connect
 
-|  | **Signage URL**  ·  *Recommended, fastest start* | **Service Principal** |
+|  | **Signage URL**  ·  *Recommended, fastest start* | **Service Principal** |
 | --- | --- | --- |
 | **What it gives you** | Get content on a room in minutes — no app registration. | OptiSigns **discovers and lists all your Teams Rooms** (model, online/offline, health) in one place. |
 | **Microsoft setup** | None in Azure. You paste a URL in the Teams Rooms portal. | An Entra admin registers a read-only app and grants two permissions. |

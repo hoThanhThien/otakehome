@@ -1,3 +1,11 @@
+---
+title: "What Do I Get With an OptiSigns Free Plan?"
+slug: "what-do-i-get-with-an-optisigns-free-plan-33940834613139"
+article_id: "33940834613139"
+source_url: "https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan"
+updated_at: "2026-11-25T17:31:29Z"
+---
+
 # What Do I Get With an OptiSigns Free Plan?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan

@@ -1,3 +1,11 @@
+---
+title: "Advanced: Custom Domain Mapping"
+slug: "advanced-custom-domain-mapping-1500000480302"
+article_id: "1500000480302"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500000480302-Advanced-Custom-Domain-Mapping"
+updated_at: "2026-11-25T17:55:46Z"
+---
+
 # Advanced: Custom Domain Mapping
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500000480302-Advanced-Custom-Domain-Mapping
@@ -47,11 +55,11 @@ Refer to your domain host documentation for more specific details.
 Here are the generic steps:
 
 1. Go to your domain’s DNS records.
-2. Add a record to your DNS settings, selecting **CNAME** as the record type.
-3. Return to the first window or tab and copy the contents of the **Label/Host** field.
-4. Paste the copied contents into the **Label** or **Host** field with your DNS records.
-5. Return to the first window or tab and copy the contents of the **Destination/Target** field.
-6. Paste the copied contents into the **Destination** or **Target** field with your DNS records.
+2. Add a record to your DNS settings, selecting **CNAME** as the record type.
+3. Return to the first window or tab and copy the contents of the **Label/Host** field.
+4. Paste the copied contents into the **Label** or **Host** field with your DNS records.
+5. Return to the first window or tab and copy the contents of the **Destination/Target** field.
+6. Paste the copied contents into the **Destination** or **Target** field with your DNS records.
 
    Your record should look similar to one of the tables below:
 

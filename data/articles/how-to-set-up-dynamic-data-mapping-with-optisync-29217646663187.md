@@ -1,3 +1,11 @@
+---
+title: "How to Set Up Dynamic Data Mapping with OptiSync"
+slug: "how-to-set-up-dynamic-data-mapping-with-optisync-29217646663187"
+article_id: "29217646663187"
+source_url: "https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync"
+updated_at: "2026-11-25T17:32:28Z"
+---
+
 # How to Set Up Dynamic Data Mapping with OptiSync
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync
@@ -160,7 +168,7 @@ You can also adjust the formatting of a Repeater by selecting it, then selecting
 
 ![](https://support.optisigns.com/hc/article_attachments/42705270087059)
 
-This will open up the **Data Mapping**section for the Repeater on the Side Menu:
+This will open up the **Data Mapping**section for the Repeater on the Side Menu:
 
 ![](https://support.optisigns.com/hc/article_attachments/53326317461011)
 
@@ -181,7 +189,7 @@ Then, these options will be presented:
 - **Item Display Alignment:** Change the alignment of the remaining element items (less than the configured items) to be aligned left/center/right or top/center/bottom.
 - **Total Items Displayed per Page:** Increase or decrease how many Repeater items you'd like to be shown.
 - **Maximum Items in Each Row/Column:** Increase or decrease how many Repeater items you'd like shown in each row/column.
-- **Additional Row/Column Spacing:** Increase or decrease the spacing between rows/columns.![](https://support.optisigns.com/hc/article_attachments/53326329465619)
+- **Additional Row/Column Spacing:** Increase or decrease the spacing between rows/columns.![](https://support.optisigns.com/hc/article_attachments/53326329465619)
 - **Duration (seconds):** Adjust the duration of time for how long each Repeater item is shown before.
 - **Page Transition:** Create a page transition for your Repeater. You can choose between Fade and Carousel options, or None at all.
 - **Sort by:** Allows you to quickly sort Repeaters by any data field, with quick filter shortcuts.

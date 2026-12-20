@@ -1,3 +1,11 @@
+---
+title: "The New Designer: Complete Feature Guide"
+slug: "the-new-designer-complete-feature-guide-57645638683411"
+article_id: "57645638683411"
+source_url: "https://support.optisigns.com/hc/en-us/articles/57645638683411-The-New-Designer-Complete-Feature-Guide"
+updated_at: "2026-11-25T17:20:22Z"
+---
+
 # The New Designer: Complete Feature Guide
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/57645638683411-The-New-Designer-Complete-Feature-Guide

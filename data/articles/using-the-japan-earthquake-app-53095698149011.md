@@ -1,3 +1,11 @@
+---
+title: "Using the Japan Earthquake App"
+slug: "using-the-japan-earthquake-app-53095698149011"
+article_id: "53095698149011"
+source_url: "https://support.optisigns.com/hc/en-us/articles/53095698149011-Using-the-Japan-Earthquake-App"
+updated_at: "2026-11-25T17:12:31Z"
+---
+
 # Using the Japan Earthquake App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/53095698149011-Using-the-Japan-Earthquake-App

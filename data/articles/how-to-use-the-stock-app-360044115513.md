@@ -1,3 +1,11 @@
+---
+title: "How to Use the Stock App"
+slug: "how-to-use-the-stock-app-360044115513"
+article_id: "360044115513"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360044115513-How-to-Use-the-Stock-App"
+updated_at: "2026-11-25T18:08:44Z"
+---
+
 # How to Use the Stock App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360044115513-How-to-Use-the-Stock-App
@@ -113,4 +121,4 @@ That's it! It is now ready to be part of a Split Screen. See our article on [**C
 
 ### That's all!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

@@ -1,3 +1,11 @@
+---
+title: "How to Display Grafana Dashboards on OptiSigns"
+slug: "how-to-display-grafana-dashboards-on-optisigns-55447693635731"
+article_id: "55447693635731"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns"
+updated_at: "2026-11-25T17:12:48Z"
+---
+
 # How to Display Grafana Dashboards on OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns

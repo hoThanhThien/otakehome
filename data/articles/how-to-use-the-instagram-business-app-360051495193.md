@@ -1,3 +1,11 @@
+---
+title: "How to Use the Instagram Business App"
+slug: "how-to-use-the-instagram-business-app-360051495193"
+article_id: "360051495193"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360051495193-How-to-Use-the-Instagram-Business-App"
+updated_at: "2026-11-25T18:07:24Z"
+---
+
 # How to Use the Instagram Business App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360051495193-How-to-Use-the-Instagram-Business-App

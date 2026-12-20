@@ -1,3 +1,11 @@
+---
+title: "Is there storage limit for my account?"
+slug: "is-there-storage-limit-for-my-account-360016253694"
+article_id: "360016253694"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016253694-Is-there-storage-limit-for-my-account"
+updated_at: "2026-11-25T16:57:21Z"
+---
+
 # Is there storage limit for my account?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016253694-Is-there-storage-limit-for-my-account

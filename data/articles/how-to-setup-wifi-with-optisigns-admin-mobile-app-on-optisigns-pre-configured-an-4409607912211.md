@@ -1,3 +1,11 @@
+---
+title: "How to setup WIFI with OptiSigns Admin mobile app on OptiSigns Pre-Configured Android Player"
+slug: "how-to-setup-wifi-with-optisigns-admin-mobile-app-on-optisigns-pre-configured-an-4409607912211"
+article_id: "4409607912211"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4409607912211-How-to-setup-WIFI-with-OptiSigns-Admin-mobile-app-on-OptiSigns-Pre-Configured-Android-Player"
+updated_at: "2026-11-25T18:05:32Z"
+---
+
 # How to setup WIFI with OptiSigns Admin mobile app on OptiSigns Pre-Configured Android Player
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4409607912211-How-to-setup-WIFI-with-OptiSigns-Admin-mobile-app-on-OptiSigns-Pre-Configured-Android-Player
@@ -48,11 +56,11 @@ Your OptiSigns Pre-Configured Android Stick should be connected to internet now.
 
 You're ready to go.
 
-And the screen should show you the screen pairing code. Then you can enter this pairing code on your web portal. If you want to learn more, you can click [here](https://support.optisigns.com/hc/en-us/articles/360016374813-Set-up-add-a-screen). Or you can simply add the screens to your account by scanning the QR code.
+And the screen should show you the screen pairing code. Then you can enter this pairing code on your web portal. If you want to learn more, you can click [here](https://support.optisigns.com/hc/en-us/articles/360016374813-Set-up-add-a-screen). Or you can simply add the screens to your account by scanning the QR code.
 
 ![mceclip7.png](https://support.optisigns.com/hc/article_attachments/4409611859475)
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

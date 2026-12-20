@@ -1,3 +1,11 @@
+---
+title: "How to Display Dynamic Event Schedules Using OptiSync"
+slug: "how-to-display-dynamic-event-schedules-using-optisync-33468569218067"
+article_id: "33468569218067"
+source_url: "https://support.optisigns.com/hc/en-us/articles/33468569218067-How-to-Display-Dynamic-Event-Schedules-Using-OptiSync"
+updated_at: "2026-11-25T18:00:37Z"
+---
+
 # How to Display Dynamic Event Schedules Using OptiSync
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/33468569218067-How-to-Display-Dynamic-Event-Schedules-Using-OptiSync

@@ -1,3 +1,11 @@
+---
+title: "Using the X Social App / Add-On"
+slug: "using-the-x-social-app-add-on-55709616003219"
+article_id: "55709616003219"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55709616003219-Using-the-X-Social-App-Add-On"
+updated_at: "2026-11-25T17:14:54Z"
+---
+
 # Using the X Social App / Add-On
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55709616003219-Using-the-X-Social-App-Add-On

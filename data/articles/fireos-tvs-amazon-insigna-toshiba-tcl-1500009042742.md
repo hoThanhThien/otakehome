@@ -1,3 +1,11 @@
+---
+title: "FireOS TVs (Amazon, Insigna, Toshiba, TCL)"
+slug: "fireos-tvs-amazon-insigna-toshiba-tcl-1500009042742"
+article_id: "1500009042742"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500009042742-FireOS-TVs-Amazon-Insigna-Toshiba-TCL"
+updated_at: "2026-11-25T18:03:12Z"
+---
+
 # FireOS TVs (Amazon, Insigna, Toshiba, TCL)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500009042742-FireOS-TVs-Amazon-Insigna-Toshiba-TCL

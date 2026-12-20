@@ -1,3 +1,11 @@
+---
+title: "How to Use the Air Quality Index App"
+slug: "how-to-use-the-air-quality-index-app-56498363329683"
+article_id: "56498363329683"
+source_url: "https://support.optisigns.com/hc/en-us/articles/56498363329683-How-to-Use-the-Air-Quality-Index-App"
+updated_at: "2026-11-25T17:15:29Z"
+---
+
 # How to Use the Air Quality Index App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/56498363329683-How-to-Use-the-Air-Quality-Index-App

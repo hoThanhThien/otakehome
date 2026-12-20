@@ -1,3 +1,11 @@
+---
+title: "How to Set an Asset to Go Live or Expire at a Specific Time"
+slug: "how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time-360042736794"
+article_id: "360042736794"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time"
+updated_at: "2026-12-02T23:02:29Z"
+---
+
 # How to Set an Asset to Go Live or Expire at a Specific Time
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time

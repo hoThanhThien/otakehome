@@ -1,3 +1,11 @@
+---
+title: "How to add a QR Code in designs using OptiSigns’ Designer"
+slug: "how-to-add-a-qr-code-in-designs-using-optisigns-designer-25127398699667"
+article_id: "25127398699667"
+source_url: "https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer"
+updated_at: "2026-12-17T20:43:11Z"
+---
+
 # How to add a QR Code in designs using OptiSigns’ Designer
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer
@@ -21,7 +29,7 @@ You can set the QR Code to:
 
 **Here’s how you get started to place a QR code on your design with our Designer app.**
 
-Go to  [canvas.optisigns.com](https://canvas.optisigns.com/). Choose your own template from our library of over 1000 free templates or upload your own design. On the left side menu bar, click on 'QR Code,' and then select 'Add QR Code.'
+Go to  [canvas.optisigns.com](https://canvas.optisigns.com/). Choose your own template from our library of over 1000 free templates or upload your own design. On the left side menu bar, click on 'QR Code,' and then select 'Add QR Code.'
 
 Choose the QR code style for your design, input the necessary information, and click 'Update QR Code' to generate.
 

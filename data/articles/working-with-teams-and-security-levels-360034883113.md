@@ -1,3 +1,11 @@
+---
+title: "Working with Teams and Security Levels"
+slug: "working-with-teams-and-security-levels-360034883113"
+article_id: "360034883113"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels"
+updated_at: "2026-11-25T17:18:22Z"
+---
+
 # Working with Teams and Security Levels
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels
@@ -10,7 +18,7 @@ Team(like workspace) is built for segregation, all the resources (Screens, Asset
 |  |
 | --- |
 | **NOTE** |
-| Teams can only be added under the **Pro Plus****plan**or above. Free and Standard plan users can still Add/Invite members to the Default team. |
+| Teams can only be added under the **Pro Plus****plan**or above. Free and Standard plan users can still Add/Invite members to the Default team. |
 
 This article will guide you through how to work with Teams, and set security for your account.
 

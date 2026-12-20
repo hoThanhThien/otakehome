@@ -1,3 +1,11 @@
+---
+title: "How to use Google Docs with OptiSigns"
+slug: "how-to-use-google-docs-with-optisigns-360058855273"
+article_id: "360058855273"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360058855273-How-to-use-Google-Docs-with-OptiSigns"
+updated_at: "2026-11-25T18:06:52Z"
+---
+
 # How to use Google Docs with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360058855273-How-to-use-Google-Docs-with-OptiSigns
@@ -88,4 +96,4 @@ You can put the created Google Docs in a Playlist, Schedule too.
 | **IMPORTANT NOTE** |
 | Make sure your asset file size **does not exceed 10MB**. If it does, it will only display a black screen. |
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

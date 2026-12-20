@@ -1,3 +1,11 @@
+---
+title: "Tagging in OptiSigns"
+slug: "tagging-in-optisigns-38062664690195"
+article_id: "38062664690195"
+source_url: "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns"
+updated_at: "2026-12-04T20:40:10Z"
+---
+
 # Tagging in OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns
@@ -76,7 +84,7 @@ With Tag Rules, it's possible to set a network of Tags for an Asset to display o
 
 For example, let's say you want an advertisement to play only in customer-facing screens, but only in certain locations. You can combine these screens into a single Tag Rule, then push content to only those screens.
 
-To do this, select the **Target**to say **Tag Rules**on the Push to Screens tab:
+To do this, select the **Target**to say **Tag Rules**on the Push to Screens tab:
 
 ![firefox_Cnp46Hnyhc.jpg](https://support.optisigns.com/hc/article_attachments/39406606002195)
 
@@ -88,7 +96,7 @@ This will bring up the Screen Tag Rule screen:
 
 ![rpA5cqMfxw.jpg](https://support.optisigns.com/hc/article_attachments/39406606004371)
 
-Here, you have the ability to **Include**or **Exclude**certain tags using and/or logic commands. You can add **Rules**or **Rulesets**to make these as elaborate as you like:
+Here, you have the ability to **Include**or **Exclude**certain tags using and/or logic commands. You can add **Rules**or **Rulesets**to make these as elaborate as you like:
 
 ![firefox_XiHCAOKT8K.jpg](https://support.optisigns.com/hc/article_attachments/39406606006547)
 

@@ -1,3 +1,11 @@
+---
+title: "How to use HDMI & Other Video Input Sources in with OptiSigns"
+slug: "how-to-use-hdmi-other-video-input-sources-in-with-optisigns-1500002042241"
+article_id: "1500002042241"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500002042241-How-to-use-HDMI-Other-Video-Input-Sources-in-with-OptiSigns"
+updated_at: "2026-12-09T17:31:29Z"
+---
+
 # How to use HDMI & Other Video Input Sources in with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500002042241-How-to-use-HDMI-Other-Video-Input-Sources-in-with-OptiSigns

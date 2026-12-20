@@ -1,3 +1,11 @@
+---
+title: "Connect SharePoint News to OptiSigns Digital Signage"
+slug: "connect-sharepoint-news-to-optisigns-digital-signage-55450681344915"
+article_id: "55450681344915"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55450681344915-Connect-SharePoint-News-to-OptiSigns-Digital-Signage"
+updated_at: "2026-11-25T17:10:32Z"
+---
+
 # Connect SharePoint News to OptiSigns Digital Signage
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55450681344915-Connect-SharePoint-News-to-OptiSigns-Digital-Signage

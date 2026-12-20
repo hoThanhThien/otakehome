@@ -1,3 +1,11 @@
+---
+title: "How to Use the Weather Radar App"
+slug: "how-to-use-the-weather-radar-app-55906396437523"
+article_id: "55906396437523"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App"
+updated_at: "2026-11-25T17:15:38Z"
+---
+
 # How to Use the Weather Radar App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App

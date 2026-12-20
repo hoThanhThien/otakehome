@@ -1,3 +1,11 @@
+---
+title: "How to Create and Use the Split Screen App"
+slug: "how-to-create-and-use-the-split-screen-app-360026559573"
+article_id: "360026559573"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App"
+updated_at: "2026-12-10T22:25:30Z"
+---
+
 # How to Create and Use the Split Screen App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App

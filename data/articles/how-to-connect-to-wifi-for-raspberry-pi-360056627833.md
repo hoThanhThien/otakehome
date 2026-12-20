@@ -1,3 +1,11 @@
+---
+title: "How To Connect To WiFi For Raspberry Pi"
+slug: "how-to-connect-to-wifi-for-raspberry-pi-360056627833"
+article_id: "360056627833"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360056627833-How-To-Connect-To-WiFi-For-Raspberry-Pi"
+updated_at: "2026-11-25T17:56:21Z"
+---
+
 # How To Connect To WiFi For Raspberry Pi
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360056627833-How-To-Connect-To-WiFi-For-Raspberry-Pi
@@ -28,7 +36,7 @@ Let's dive in.
 
 ![RPi_Wifi_connection-3.png](https://support.optisigns.com/hc/article_attachments/360092720674)
 
-**5.  Click OK**
+**5.  Click OK**
 
 ![RPi_Wifi_connection-5.png](https://support.optisigns.com/hc/article_attachments/360094946253)
 
@@ -60,4 +68,4 @@ Follow this guide for a more GUI approach:
 
 <https://raspberrypi.stackexchange.com/a/119653>
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

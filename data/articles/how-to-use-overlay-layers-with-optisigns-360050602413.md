@@ -1,3 +1,11 @@
+---
+title: "How to Use Overlay layers with OptiSigns"
+slug: "how-to-use-overlay-layers-with-optisigns-360050602413"
+article_id: "360050602413"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360050602413-How-to-Use-Overlay-layers-with-OptiSigns"
+updated_at: "2026-11-25T17:56:29Z"
+---
+
 # How to Use Overlay layers with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360050602413-How-to-Use-Overlay-layers-with-OptiSigns

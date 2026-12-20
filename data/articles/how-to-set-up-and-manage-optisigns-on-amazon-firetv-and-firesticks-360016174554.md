@@ -1,3 +1,11 @@
+---
+title: "How to Set Up and Manage OptiSigns on Amazon FireTV and Firesticks"
+slug: "how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks-360016174554"
+article_id: "360016174554"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks"
+updated_at: "2026-12-09T17:39:58Z"
+---
+
 # How to Set Up and Manage OptiSigns on Amazon FireTV and Firesticks
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks

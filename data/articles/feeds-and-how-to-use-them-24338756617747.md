@@ -1,3 +1,11 @@
+---
+title: "Feeds and How to Use Them"
+slug: "feeds-and-how-to-use-them-24338756617747"
+article_id: "24338756617747"
+source_url: "https://support.optisigns.com/hc/en-us/articles/24338756617747-Feeds-and-How-to-Use-Them"
+updated_at: "2026-12-17T20:43:10Z"
+---
+
 # Feeds and How to Use Them
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/24338756617747-Feeds-and-How-to-Use-Them
@@ -17,11 +25,11 @@ OptiSigns Feeds are collections of prebuilt, fresh, and engaging content designe
 
 We provide a rich tapestry of categories to suit various environments:
 
-- **Food and Travel:** Serves up culinary inspiration and destination highlights — a fit for restaurants, cafés, hotels, and break rooms.
-- **Arts and Culture:** Brings art, architecture, and cultural landmarks to your screens for a touch of the extraordinary.
-- **History:** Shares notable events, milestones, and this-day-in-history moments to spark curiosity in shared spaces.
-- **Sports:** Keeps fans current with schedules, standings, and matchups from the leagues they follow.
-- **Science:** Explores discoveries, natural phenomena, and how-it-works explainers to inform and engage.
+- **Food and Travel:** Serves up culinary inspiration and destination highlights — a fit for restaurants, cafés, hotels, and break rooms.
+- **Arts and Culture:** Brings art, architecture, and cultural landmarks to your screens for a touch of the extraordinary.
+- **History:** Shares notable events, milestones, and this-day-in-history moments to spark curiosity in shared spaces.
+- **Sports:** Keeps fans current with schedules, standings, and matchups from the leagues they follow.
+- **Science:** Explores discoveries, natural phenomena, and how-it-works explainers to inform and engage.
 - **Health and Wellness:** Offers practical health tips, wellness advice, and the latest in nutrition and fitness trends, tailored to inspire healthier lives.
 - **Kids Zone:** Makes learning and waiting fun for children by transforming screens into platforms for education and entertainment.
 - **Entertainment and Lifestyle:** Brings a mix of fun, news, and lifestyle tips to communal spaces, waiting areas, or retail locations.
@@ -46,7 +54,7 @@ Start browsing and select which Feeds you want to use.
 
 ![Create Feed Asset dialog previewing a feed, with the Next button highlighted](https://support.optisigns.com/hc/article_attachments/55262874868243)
 
-Press **"Next"**, and you can rename the Feed if you'd like, then press **"Save".**
+Press **"Next"**, and you can rename the Feed if you'd like, then press **"Save".**
 
 Finally, push your Feeds to your screen! If you need help learning how to do this please visit this article: [**Push Contents to your Screens**](https://support.optisigns.com/hc/en-us/articles/18988049363859)**.**
 

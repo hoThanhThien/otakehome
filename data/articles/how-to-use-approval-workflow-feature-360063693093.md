@@ -1,3 +1,11 @@
+---
+title: "How to use Approval Workflow feature"
+slug: "how-to-use-approval-workflow-feature-360063693093"
+article_id: "360063693093"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360063693093-How-to-use-Approval-Workflow-feature"
+updated_at: "2026-12-17T20:43:23Z"
+---
+
 # How to use Approval Workflow feature
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360063693093-How-to-use-Approval-Workflow-feature
@@ -101,7 +109,7 @@ Content Proposer cannot Edit Screens, Change Assets, Schedule.
 
 We would like to keep the process simple for both the Proposers and Approvers. Imagine if an approver needs to look at a change in an asset that belong to a Playlist that's in a Schedule 2 weeks from now. It would not be easy for the approver to figure out what's the actual impact of the change.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

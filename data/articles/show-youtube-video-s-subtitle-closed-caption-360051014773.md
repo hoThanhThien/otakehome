@@ -1,3 +1,11 @@
+---
+title: "Show YouTube video's subtitle/closed caption"
+slug: "show-youtube-video-s-subtitle-closed-caption-360051014773"
+article_id: "360051014773"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360051014773-Show-YouTube-video-s-subtitle-closed-caption"
+updated_at: "2026-09-14T11:06:00Z"
+---
+
 # Show YouTube video's subtitle/closed caption
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360051014773-Show-YouTube-video-s-subtitle-closed-caption

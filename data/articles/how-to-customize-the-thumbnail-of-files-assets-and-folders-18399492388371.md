@@ -1,3 +1,11 @@
+---
+title: "How to Customize the Thumbnail of Files, Assets, and Folders"
+slug: "how-to-customize-the-thumbnail-of-files-assets-and-folders-18399492388371"
+article_id: "18399492388371"
+source_url: "https://support.optisigns.com/hc/en-us/articles/18399492388371-How-to-Customize-the-Thumbnail-of-Files-Assets-and-Folders"
+updated_at: "2026-11-25T16:56:14Z"
+---
+
 # How to Customize the Thumbnail of Files, Assets, and Folders
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/18399492388371-How-to-Customize-the-Thumbnail-of-Files-Assets-and-Folders
@@ -49,4 +57,4 @@ Once the upload is complete, your thumbnail will be updated.
 
 You have successfully updated your thumbnail, and it is now ready to go!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

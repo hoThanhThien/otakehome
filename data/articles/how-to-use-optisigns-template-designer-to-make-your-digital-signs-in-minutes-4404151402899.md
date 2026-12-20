@@ -1,3 +1,11 @@
+---
+title: "How to Use OptiSigns' Template & Designer to Make Your Digital Signs in Minutes"
+slug: "how-to-use-optisigns-template-designer-to-make-your-digital-signs-in-minutes-4404151402899"
+article_id: "4404151402899"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4404151402899-How-to-Use-OptiSigns-Template-Designer-to-Make-Your-Digital-Signs-in-Minutes"
+updated_at: "2026-11-25T17:54:38Z"
+---
+
 # How to Use OptiSigns' Template & Designer to Make Your Digital Signs in Minutes
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4404151402899-How-to-Use-OptiSigns-Template-Designer-to-Make-Your-Digital-Signs-in-Minutes
@@ -153,7 +161,7 @@ This will make a copy of your current design and set it as template. Now other u
 | **Designer 1.0** | **Designer 2.0** |
 |  |  |
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

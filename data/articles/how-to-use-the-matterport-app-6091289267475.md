@@ -1,3 +1,11 @@
+---
+title: "How to Use the Matterport App"
+slug: "how-to-use-the-matterport-app-6091289267475"
+article_id: "6091289267475"
+source_url: "https://support.optisigns.com/hc/en-us/articles/6091289267475-How-to-Use-the-Matterport-App"
+updated_at: "2026-12-18T19:38:29Z"
+---
+
 # How to Use the Matterport App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/6091289267475-How-to-Use-the-Matterport-App

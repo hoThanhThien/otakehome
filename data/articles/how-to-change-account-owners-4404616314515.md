@@ -1,3 +1,11 @@
+---
+title: "How to Change Account Owners"
+slug: "how-to-change-account-owners-4404616314515"
+article_id: "4404616314515"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4404616314515-How-to-Change-Account-Owners"
+updated_at: "2026-11-25T18:02:14Z"
+---
+
 # How to Change Account Owners
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4404616314515-How-to-Change-Account-Owners
@@ -45,4 +53,4 @@ To do this, an authorized representative will need to fill out [this form](https
 
 You have changed the owner to another account successfully.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

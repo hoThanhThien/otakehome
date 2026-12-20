@@ -1,3 +1,11 @@
+---
+title: "Clean install of OptiSigns Player on Windows"
+slug: "clean-install-of-optisigns-player-on-windows-1500005467601"
+article_id: "1500005467601"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500005467601-Clean-install-of-OptiSigns-Player-on-Windows"
+updated_at: "2026-11-25T20:02:43Z"
+---
+
 # Clean install of OptiSigns Player on Windows
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500005467601-Clean-install-of-OptiSigns-Player-on-Windows

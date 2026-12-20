@@ -1,3 +1,11 @@
+---
+title: "Multi-select assets in Files/Assets view"
+slug: "multi-select-assets-in-files-assets-view-1500006056101"
+article_id: "1500006056101"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500006056101-Multi-select-assets-in-Files-Assets-view"
+updated_at: "2026-11-25T17:55:13Z"
+---
+
 # Multi-select assets in Files/Assets view
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500006056101-Multi-select-assets-in-Files-Assets-view

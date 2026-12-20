@@ -1,3 +1,11 @@
+---
+title: "How to Use Coordinate-Based Positioning and Sizing of Elements in OptiSigns' Designer"
+slug: "how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi-20428606424723"
+article_id: "20428606424723"
+source_url: "https://support.optisigns.com/hc/en-us/articles/20428606424723-How-to-Use-Coordinate-Based-Positioning-and-Sizing-of-Elements-in-OptiSigns-Designer"
+updated_at: "2026-12-15T17:20:08Z"
+---
+
 # How to Use Coordinate-Based Positioning and Sizing of Elements in OptiSigns' Designer
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/20428606424723-How-to-Use-Coordinate-Based-Positioning-and-Sizing-of-Elements-in-OptiSigns-Designer
@@ -36,7 +44,7 @@ Under the **Advanced** section, you will see the following options:
   - You can input a numerical value to specify how wide the element should be.
 - **Height** - This option allows you to set the vertical size of the selected element.
   - By entering a numerical value, you determine how tall the element should be.
-- **Maintain Aspect Ratio link (for images or graphical elements only)** - This feature is a convenient tool for maintaining the original proportions of the selected element while adjusting its width and height.
+- **Maintain Aspect Ratio link (for images or graphical elements only)** - This feature is a convenient tool for maintaining the original proportions of the selected element while adjusting its width and height.
   - When activated (with the link set to "Vertical," as shown above), changing one dimension (width or height) will automatically adjust the other dimension to preserve the aspect ratio.
   - This ensures that the element doesn't become distorted when resized.
 

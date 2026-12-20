@@ -1,3 +1,11 @@
+---
+title: "How to Use the Web Scripting App"
+slug: "how-to-use-the-web-scripting-app-1500012522362"
+article_id: "1500012522362"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App"
+updated_at: "2026-12-09T16:45:04Z"
+---
+
 # How to Use the Web Scripting App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App

@@ -1,3 +1,11 @@
+---
+title: "How to Use the Dropbox App"
+slug: "how-to-use-the-dropbox-app-360050665413"
+article_id: "360050665413"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App"
+updated_at: "2026-12-04T20:40:03Z"
+---
+
 # How to Use the Dropbox App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App

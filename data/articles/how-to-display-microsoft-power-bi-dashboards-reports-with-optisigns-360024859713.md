@@ -1,3 +1,11 @@
+---
+title: "How to Display Microsoft Power BI Dashboards & Reports with OptiSigns"
+slug: "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns-360024859713"
+article_id: "360024859713"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns"
+updated_at: "2026-11-25T18:09:41Z"
+---
+
 # How to Display Microsoft Power BI Dashboards & Reports with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns

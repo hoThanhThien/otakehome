@@ -1,3 +1,11 @@
+---
+title: "How to use Airtable with OptiSigns"
+slug: "how-to-use-airtable-with-optisigns-9392587446675"
+article_id: "9392587446675"
+source_url: "https://support.optisigns.com/hc/en-us/articles/9392587446675-How-to-use-Airtable-with-OptiSigns"
+updated_at: "2026-11-25T18:04:18Z"
+---
+
 # How to use Airtable with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/9392587446675-How-to-use-Airtable-with-OptiSigns
@@ -11,7 +19,7 @@ You can view an example here:
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
 On the OptiSigns portal, go to **Files/Assets > Apps**, then find the Airtable app.
 

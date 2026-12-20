@@ -1,3 +1,11 @@
+---
+title: "Move Screens or Devices from One Account to Another"
+slug: "move-screens-or-devices-from-one-account-to-another-27458261258387"
+article_id: "27458261258387"
+source_url: "https://support.optisigns.com/hc/en-us/articles/27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another"
+updated_at: "2026-11-25T17:26:29Z"
+---
+
 # Move Screens or Devices from One Account to Another
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another
@@ -29,7 +37,7 @@ Click [**here**](#Portal) if you want to use the web portal, which can let you u
 
 ### Using OptiSigns Player (With Device Access)
 
-If you have access to the device, simply open the **Hamburger menu** on the OptiSigns Player and hit **Unpair**.
+If you have access to the device, simply open the **Hamburger menu** on the OptiSigns Player and hit **Unpair**.
 
 ![optisigns player unpair option](https://support.optisigns.com/hc/article_attachments/38483285075347)
 
@@ -57,7 +65,7 @@ There, you can find the Pairing Code inside the data:
 
 Write this pairing code down or copy/paste it and do not lose it, or else you will not be able to perform the next step.
 
-Next, remove the device from the current account by backing out of this menu, clicking the **Three Dots**, then hitting **Remove**:
+Next, remove the device from the current account by backing out of this menu, clicking the **Three Dots**, then hitting **Remove**:
 
 ![web portal remove screen](https://support.optisigns.com/hc/article_attachments/38483257569427)
 

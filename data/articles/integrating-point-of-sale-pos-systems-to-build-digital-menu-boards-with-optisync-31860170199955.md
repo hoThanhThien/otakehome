@@ -1,3 +1,11 @@
+---
+title: "Integrating Point-of-Sale (POS) Systems to Build Digital Menu Boards with OptiSync"
+slug: "integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync-31860170199955"
+article_id: "31860170199955"
+source_url: "https://support.optisigns.com/hc/en-us/articles/31860170199955-Integrating-Point-of-Sale-POS-Systems-to-Build-Digital-Menu-Boards-with-OptiSync"
+updated_at: "2026-11-25T17:31:47Z"
+---
+
 # Integrating Point-of-Sale (POS) Systems to Build Digital Menu Boards with OptiSync
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/31860170199955-Integrating-Point-of-Sale-POS-Systems-to-Build-Digital-Menu-Boards-with-OptiSync
@@ -155,7 +163,7 @@ You should see this screen:
 
 Hit **Save**, and the DataSource is created.
 
-It should appear in the left column under **"Used in this design".**It will definitely appear in the **"Other DataSources"** section. You may need to refresh the page for it to appear.
+It should appear in the left column under **"Used in this design".**It will definitely appear in the **"Other DataSources"** section. You may need to refresh the page for it to appear.
 
 ![](https://support.optisigns.com/hc/article_attachments/31937799814163)
 
@@ -201,7 +209,7 @@ If your numbers need extra formatting, click on the number, then hit **Settings.
 
 **![](https://support.optisigns.com/hc/article_attachments/32077278901139)**
 
-Click **Advanced Options →** **"Display Format"** and choose **"Number,"** then click **"Number Format"** and select the formatting you'd like. This will allow you to add dollar signs to your prices, with other options.
+Click **Advanced Options →** **"Display Format"** and choose **"Number,"** then click **"Number Format"** and select the formatting you'd like. This will allow you to add dollar signs to your prices, with other options.
 
 ![ShareX_q0ybaobi0E.png](https://support.optisigns.com/hc/article_attachments/32060268867859)
 
@@ -284,4 +292,4 @@ Under **Type**, choose asset, then select your DMB asset to play.
 
 You should be able to create an Digital Menu Board with dynamic data features.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

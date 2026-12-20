@@ -1,3 +1,11 @@
+---
+title: "How to use the TechCrunch News App"
+slug: "how-to-use-the-techcrunch-news-app-360040991534"
+article_id: "360040991534"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360040991534-How-to-use-the-TechCrunch-News-App"
+updated_at: "2026-12-17T20:43:16Z"
+---
+
 # How to use the TechCrunch News App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360040991534-How-to-use-the-TechCrunch-News-App
@@ -13,7 +21,7 @@ The OptiSigns TechCrunch app allows you to display TechCrunch News on your digit
 
 QR Codes are displayed, which a viewer can scan with their phone to read the relevant article. TechCrunch News can also be displayed as [Scrolling Strip.](https://support.optisigns.com/hc/en-us/articles/360026559613)
 
-Below is an example screenshot of how it look on your screens, you can view a live example [here](https://social-player.optisigns.com/techcrunch/?asset_id=md9JJe4Abuidwem2x):
+Below is an example screenshot of how it look on your screens, you can view a live example [here](https://social-player.optisigns.com/techcrunch/?asset_id=md9JJe4Abuidwem2x):
 
 ![TechCrunch Startups story filling a signage screen, with a QR code viewers scan to read it](https://support.optisigns.com/hc/article_attachments/55262492894739)
 
@@ -56,7 +64,7 @@ Enter your TechCrunch Wall App information:
 
 - Font Size: Set the font size for the TechCrunch Wall app.
 
-Clicking **Advanced**opens up additional options:
+Clicking **Advanced**opens up additional options:
 
 ![The Advanced link expanded, revealing the Date and Time and Scrolling Strip Font Size settings](https://support.optisigns.com/hc/article_attachments/55262492899219)
 

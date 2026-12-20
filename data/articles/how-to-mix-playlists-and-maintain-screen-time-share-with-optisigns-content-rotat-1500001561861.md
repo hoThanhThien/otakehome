@@ -1,3 +1,11 @@
+---
+title: "How to mix playlists and maintain screen time share with OptiSigns Content Rotation App"
+slug: "how-to-mix-playlists-and-maintain-screen-time-share-with-optisigns-content-rotat-1500001561861"
+article_id: "1500001561861"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500001561861-How-to-mix-playlists-and-maintain-screen-time-share-with-OptiSigns-Content-Rotation-App"
+updated_at: "2026-11-25T17:55:28Z"
+---
+
 # How to mix playlists and maintain screen time share with OptiSigns Content Rotation App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500001561861-How-to-mix-playlists-and-maintain-screen-time-share-with-OptiSigns-Content-Rotation-App
@@ -64,7 +72,7 @@ You have added a Content Rotation app.
 
 You can assign the newly created Content Rotation asset to your screen by going to Screens, click Edit screens and assign the asset to screens that you want.
 
-**If you really curious about how the system mix the playlist, you can check out these cases:**
+**If you really curious about how the system mix the playlist, you can check out these cases:**
 
 **Case 1**- Enforce each item duration limit = checked + Repeat (This is the default case)
 Playlist A -> 5 items: Rotate A: 1 item - 20s
@@ -162,4 +170,4 @@ A2: 20s
 A3: 20s
 B1: 20s
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

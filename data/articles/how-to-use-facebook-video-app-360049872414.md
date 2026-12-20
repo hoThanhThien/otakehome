@@ -1,3 +1,11 @@
+---
+title: "How to use Facebook Video App"
+slug: "how-to-use-facebook-video-app-360049872414"
+article_id: "360049872414"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360049872414-How-to-use-Facebook-Video-App"
+updated_at: "2026-11-25T18:07:39Z"
+---
+
 # How to use Facebook Video App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360049872414-How-to-use-Facebook-Video-App
@@ -10,13 +18,13 @@ This article will guide you through how to create and use Facebook Video App.
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
 Open the Facebook video that you would like to use and copy the URL:
 
 ![mceclip2.png](https://support.optisigns.com/hc/article_attachments/360075549634)
 
-Then log on to our portal: [https://app.optisigns.com/](http://app.optisigns.com/)
+Then log on to our portal: [https://app.optisigns.com/](http://app.optisigns.com/)
 
 Go to Files/Assets, Click on "Apps".
 
@@ -30,7 +38,7 @@ Enter your information:
 
 ![Facebook Video settings with Name, Facebook Video URL and Mute fields](https://support.optisigns.com/hc/article_attachments/55240484547475)
 
-- Name: Name of your Facebook Video asset, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+- Name: Name of your Facebook Video asset, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
 - Facebook Video URL: Paste the video URL link that you copied from Facebook here.
 - Mute: Toggle if you want to mute the video during playback.
 
@@ -55,4 +63,4 @@ You can assign the newly created wall to your screen by going to Screens, click 
 
 You can put the created social walls in a Playlist, Schedule too.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

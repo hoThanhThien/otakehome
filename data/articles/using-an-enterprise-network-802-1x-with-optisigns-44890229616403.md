@@ -1,3 +1,11 @@
+---
+title: "Using an Enterprise Network (802.1x) with OptiSigns"
+slug: "using-an-enterprise-network-802-1x-with-optisigns-44890229616403"
+article_id: "44890229616403"
+source_url: "https://support.optisigns.com/hc/en-us/articles/44890229616403-Using-an-Enterprise-Network-802-1x-with-OptiSigns"
+updated_at: "2026-11-25T17:03:53Z"
+---
+
 # Using an Enterprise Network (802.1x) with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/44890229616403-Using-an-Enterprise-Network-802-1x-with-OptiSigns

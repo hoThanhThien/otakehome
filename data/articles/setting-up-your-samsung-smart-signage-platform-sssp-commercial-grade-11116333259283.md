@@ -1,3 +1,11 @@
+---
+title: "Setting Up Your Samsung Smart Signage Platform (SSSP - Commercial Grade)"
+slug: "setting-up-your-samsung-smart-signage-platform-sssp-commercial-grade-11116333259283"
+article_id: "11116333259283"
+source_url: "https://support.optisigns.com/hc/en-us/articles/11116333259283-Setting-Up-Your-Samsung-Smart-Signage-Platform-SSSP-Commercial-Grade"
+updated_at: "2026-11-25T18:03:51Z"
+---
+
 # Setting Up Your Samsung Smart Signage Platform (SSSP - Commercial Grade)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/11116333259283-Setting-Up-Your-Samsung-Smart-Signage-Platform-SSSP-Commercial-Grade

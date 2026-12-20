@@ -1,3 +1,11 @@
+---
+title: "Add 1 or multiple assets to many playlists at the same time"
+slug: "add-1-or-multiple-assets-to-many-playlists-at-the-same-time-4404616139411"
+article_id: "4404616139411"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4404616139411-Add-1-or-multiple-assets-to-many-playlists-at-the-same-time"
+updated_at: "2026-11-25T16:55:08Z"
+---
+
 # Add 1 or multiple assets to many playlists at the same time
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4404616139411-Add-1-or-multiple-assets-to-many-playlists-at-the-same-time
@@ -22,7 +30,7 @@ The assets will be added to the end of the playlists.
 
 That's it, you have added assets to many playlists at the same time.
 
-If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

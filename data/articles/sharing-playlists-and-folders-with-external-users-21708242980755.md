@@ -1,10 +1,18 @@
+---
+title: "Sharing Playlists and Folders with External Users"
+slug: "sharing-playlists-and-folders-with-external-users-21708242980755"
+article_id: "21708242980755"
+source_url: "https://support.optisigns.com/hc/en-us/articles/21708242980755-Sharing-Playlists-and-Folders-with-External-Users"
+updated_at: "2026-12-17T20:43:09Z"
+---
+
 # Sharing Playlists and Folders with External Users
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/21708242980755-Sharing-Playlists-and-Folders-with-External-Users
 
 Last updated: 2026-12-17T20:43:09Z
 
-Making it effortless to share playlists and folders with external users has become a must. Exclusive to our Pro Plus and higher plans, this feature opens the door to a wide array of content contributions, encompassing images, videos, and documents—essential for enhancing collaboration.
+Making it effortless to share playlists and folders with external users has become a must. Exclusive to our Pro Plus and higher plans, this feature opens the door to a wide array of content contributions, encompassing images, videos, and documents—essential for enhancing collaboration.
 
 Furthermore, there are several compelling use cases for this feature:
 

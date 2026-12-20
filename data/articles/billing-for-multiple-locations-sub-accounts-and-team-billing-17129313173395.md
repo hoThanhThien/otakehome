@@ -1,3 +1,11 @@
+---
+title: "Billing for Multiple Locations: Sub-Accounts and Team Billing"
+slug: "billing-for-multiple-locations-sub-accounts-and-team-billing-17129313173395"
+article_id: "17129313173395"
+source_url: "https://support.optisigns.com/hc/en-us/articles/17129313173395-Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing"
+updated_at: "2026-12-07T18:55:03Z"
+---
+
 # Billing for Multiple Locations: Sub-Accounts and Team Billing
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/17129313173395-Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing

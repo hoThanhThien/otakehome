@@ -1,3 +1,11 @@
+---
+title: "Screen Calibration: Fix Content Bleeding off the Screen"
+slug: "screen-calibration-fix-content-bleeding-off-the-screen-360041570153"
+article_id: "360041570153"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360041570153-Screen-Calibration-Fix-Content-Bleeding-off-the-Screen"
+updated_at: "2026-11-25T17:57:05Z"
+---
+
 # Screen Calibration: Fix Content Bleeding off the Screen
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360041570153-Screen-Calibration-Fix-Content-Bleeding-off-the-Screen

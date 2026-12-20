@@ -1,3 +1,11 @@
+---
+title: "How to Use the MindMeister App"
+slug: "how-to-use-the-mindmeister-app-1500005889381"
+article_id: "1500005889381"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500005889381-How-to-Use-the-MindMeister-App"
+updated_at: "2026-11-25T18:06:16Z"
+---
+
 # How to Use the MindMeister App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500005889381-How-to-Use-the-MindMeister-App
@@ -38,7 +46,7 @@ Then come back to OptiSigns and enter in your MindMeister info.
 
 ![MindMeister app settings with Name, Embed Code and Update Interval, and a live preview of the mind map](https://support.optisigns.com/hc/article_attachments/56030878794003)
 
-- Name: Name of your MindMeister app, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+- Name: Name of your MindMeister app, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
 - Embed Code: Paste your MindMeister embed code. Once pasted, you'll be able to Preview what it will look like on your screen. The Preview can also be adjusted between Landscape and Portrait. You can adjust the Frame width and height within this code to get it to fit exactly as you'd like to.
 - Update Interval: default is 10 minutes. This means the app will refresh the link every 10 mins for any changes in your presentation. You can also input an interval here on how often you want to refresh the content.
 
@@ -64,4 +72,4 @@ You can assign the newly created wall to your screen by going to Screens, click 
 
 You can put the created MindMeister in a Playlist or Schedule too.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

@@ -1,3 +1,11 @@
+---
+title: "How to Create a Content Library Kiosk"
+slug: "how-to-create-a-content-library-kiosk-17604055961747"
+article_id: "17604055961747"
+source_url: "https://support.optisigns.com/hc/en-us/articles/17604055961747-How-to-Create-a-Content-Library-Kiosk"
+updated_at: "2026-11-25T17:34:40Z"
+---
+
 # How to Create a Content Library Kiosk
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/17604055961747-How-to-Create-a-Content-Library-Kiosk
@@ -80,7 +88,7 @@ On the **Build** page, you will have several key features that you can customize
 - **Close Icon Location** - Location of where you would like the Close (X) icon to display on your kiosk screen; choose 'None' if you do not want the close icon to display.
 - **Theme:** The visual style applied to the kiosk interface.
 - **Font Size:** Specify the size of the text within the interface; set to Default
-- **Font  Family**: The chosen typeface for text elements.
+- **Font  Family**: The chosen typeface for text elements.
 
 **Advanced Settings**:
 

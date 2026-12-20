@@ -1,3 +1,11 @@
+---
+title: "LG WebOS Signage (Commercial Grade)"
+slug: "lg-webos-signage-commercial-grade-4414496579475"
+article_id: "4414496579475"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4414496579475-LG-WebOS-Signage-Commercial-Grade"
+updated_at: "2026-11-25T18:04:13Z"
+---
+
 # LG WebOS Signage (Commercial Grade)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4414496579475-LG-WebOS-Signage-Commercial-Grade

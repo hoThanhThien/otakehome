@@ -1,3 +1,11 @@
+---
+title: "How to Display Microsoft Teams Chat on OptiSigns"
+slug: "how-to-display-microsoft-teams-chat-on-optisigns-4417940565139"
+article_id: "4417940565139"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4417940565139-How-to-Display-Microsoft-Teams-Chat-on-OptiSigns"
+updated_at: "2026-11-25T18:12:25Z"
+---
+
 # How to Display Microsoft Teams Chat on OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4417940565139-How-to-Display-Microsoft-Teams-Chat-on-OptiSigns
@@ -12,7 +20,7 @@ You can display your Microsoft Teams Channels on your digital signs screen with 
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide).
 
 On our OptiSigns portal, go to **Files/Assets > Apps** then find **Microsoft Teams**.
 
@@ -24,10 +32,10 @@ Click the Sign In button to logon with your own team account:
 
 ![Microsoft Teams settings form: Name, Team, Channels, Display Mode, Theme, Background and Text Color, Font Size](https://support.optisigns.com/hc/article_attachments/55996102680083)
 
-- Name: Name of your Teams asset, this is the name shown in the asset list. It will **not** be displayed on your screens.
+- Name: Name of your Teams asset, this is the name shown in the asset list. It will **not** be displayed on your screens.
 - Team: Select from one of the team that you are part of.
-- Channels: Select list of channels you want to display. **Important**: you can only set this one time during the creation of the asset, if you want to change this later, you should delete the old asset and create a new one.
-- Display Mode: Select **Chat Log View** (real-time update),**Social Kiosk View**or **Timeline View**.
+- Channels: Select list of channels you want to display. **Important**: you can only set this one time during the creation of the asset, if you want to change this later, you should delete the old asset and create a new one.
+- Display Mode: Select **Chat Log View** (real-time update),**Social Kiosk View**or **Timeline View**.
 - Theme: Select Team, Light or Dark Theme.
 
   - Set Background Color and Text Color for your Theme.
@@ -37,8 +45,8 @@ Click the Sign In button to logon with your own team account:
 
 Click Advanced to set:
 
-- Moderation: This is option for you to moderate your content (show, hide certain posts). The default is "Always show new posts", meaning all new posts will automatically show up with no review or approval needed. Read more about our [content moderation feature here](https://support.optisigns.com/hc/en-us/articles/4403015887763).
-- Filter Posts: By Time (i.e last 30 days) or by last XX number of posts.
+- Moderation: This is option for you to moderate your content (show, hide certain posts). The default is "Always show new posts", meaning all new posts will automatically show up with no review or approval needed. Read more about our [content moderation feature here](https://support.optisigns.com/hc/en-us/articles/4403015887763).
+- Filter Posts: By Time (i.e last 30 days) or by last XX number of posts.
 - Scrolling Strip Font Size: If you place the Teams app as a scrolling strip in a SplitScreen zone, you can set how big you want the scrolling text to be.
 - Continue Playing Content in Playlist: In the playlist, the Teams app plays 10 items in the 1st round, and it will start with #11 item in the 2nd round.
 
@@ -69,4 +77,4 @@ This administrator access is only needed for first time access. Once the OptiSig
 
 Congratulations, you've created Microsoft Teams asset, now you can assign it to your screens, playlist, schedule like any other assets.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

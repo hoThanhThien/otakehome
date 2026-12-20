@@ -1,3 +1,11 @@
+---
+title: "How to Delete Your Account from OptiSigns"
+slug: "how-to-delete-your-account-from-optisigns-4404608957075"
+article_id: "4404608957075"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4404608957075-How-to-Delete-Your-Account-from-OptiSigns"
+updated_at: "2026-12-17T20:44:07Z"
+---
+
 # How to Delete Your Account from OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4404608957075-How-to-Delete-Your-Account-from-OptiSigns

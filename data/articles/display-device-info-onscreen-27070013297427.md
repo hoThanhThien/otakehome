@@ -1,3 +1,11 @@
+---
+title: "Display Device Info Onscreen"
+slug: "display-device-info-onscreen-27070013297427"
+article_id: "27070013297427"
+source_url: "https://support.optisigns.com/hc/en-us/articles/27070013297427-Display-Device-Info-Onscreen"
+updated_at: "2026-11-25T18:01:24Z"
+---
+
 # Display Device Info Onscreen
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/27070013297427-Display-Device-Info-Onscreen

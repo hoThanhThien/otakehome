@@ -1,3 +1,11 @@
+---
+title: "How to install OptiSigns as Screensaver on Roku"
+slug: "how-to-install-optisigns-as-screensaver-on-roku-1500002383502"
+article_id: "1500002383502"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500002383502-How-to-install-OptiSigns-as-Screensaver-on-Roku"
+updated_at: "2026-12-10T17:19:36Z"
+---
+
 # How to install OptiSigns as Screensaver on Roku
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500002383502-How-to-install-OptiSigns-as-Screensaver-on-Roku
@@ -28,15 +36,15 @@ First, please update these two settings on your Roku device.
 
 ![roku-1.jpg](https://support.optisigns.com/hc/article_attachments/1500002179302)
 
-2. Scroll up or down and select **Settings.**
+2. Scroll up or down and select **Settings.**
 
 ![roku-2.jpg](https://support.optisigns.com/hc/article_attachments/360103238393)
 
-3. Select **Theme** to open the *Theme* menu.
+3. Select **Theme** to open the *Theme* menu.
 
 ![roku-3.jpg](https://support.optisigns.com/hc/article_attachments/1500002241201)
 
-4. Select **Screensavers**.
+4. Select **Screensavers**.
 
 ![roku-4.jpg](https://support.optisigns.com/hc/article_attachments/360103237233)
 
@@ -54,7 +62,7 @@ Once the Roku is idle, your screen will run Optisigns app.
 
 ### How to set up Screensaver wait time.
 
-1. Open the ***Theme***menu using steps 1-3 above.
+1. Open the ***Theme***menu using steps 1-3 above.
 
 2. Select **Screensaver wait time**.
 
@@ -64,7 +72,7 @@ Once the Roku is idle, your screen will run Optisigns app.
 
 Then you are all set.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

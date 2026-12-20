@@ -1,3 +1,11 @@
+---
+title: "Fixing Unexpected Screen Rotation & Incorrect Orientation with OptiSigns Android Stick"
+slug: "fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-s-39488874989587"
+article_id: "39488874989587"
+source_url: "https://support.optisigns.com/hc/en-us/articles/39488874989587-Fixing-Unexpected-Screen-Rotation-Incorrect-Orientation-with-OptiSigns-Android-Stick"
+updated_at: "2026-11-25T17:47:10Z"
+---
+
 # Fixing Unexpected Screen Rotation & Incorrect Orientation with OptiSigns Android Stick
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/39488874989587-Fixing-Unexpected-Screen-Rotation-Incorrect-Orientation-with-OptiSigns-Android-Stick

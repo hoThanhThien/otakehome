@@ -1,3 +1,11 @@
+---
+title: "How to Use Google Slides with OptiSigns"
+slug: "how-to-use-google-slides-with-optisigns-360050642833"
+article_id: "360050642833"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360050642833-How-to-Use-Google-Slides-with-OptiSigns"
+updated_at: "2026-11-25T17:58:34Z"
+---
+
 # How to Use Google Slides with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360050642833-How-to-Use-Google-Slides-with-OptiSigns

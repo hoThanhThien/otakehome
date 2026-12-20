@@ -1,3 +1,11 @@
+---
+title: "How to add a Microsoft 365 Excel Spreadsheet as a DataSource for OptiSync"
+slug: "how-to-add-a-microsoft-365-excel-spreadsheet-as-a-datasource-for-optisync-29863080711059"
+article_id: "29863080711059"
+source_url: "https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync"
+updated_at: "2026-12-17T15:38:25Z"
+---
+
 # How to add a Microsoft 365 Excel Spreadsheet as a DataSource for OptiSync
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync

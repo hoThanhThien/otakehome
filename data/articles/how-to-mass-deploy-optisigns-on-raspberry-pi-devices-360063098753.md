@@ -1,3 +1,11 @@
+---
+title: "How to mass deploy OptiSigns on Raspberry Pi devices"
+slug: "how-to-mass-deploy-optisigns-on-raspberry-pi-devices-360063098753"
+article_id: "360063098753"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360063098753-How-to-mass-deploy-OptiSigns-on-Raspberry-Pi-devices"
+updated_at: "2026-11-25T16:53:30Z"
+---
+
 # How to mass deploy OptiSigns on Raspberry Pi devices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360063098753-How-to-mass-deploy-OptiSigns-on-Raspberry-Pi-devices

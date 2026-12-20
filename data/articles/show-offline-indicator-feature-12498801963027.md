@@ -1,3 +1,11 @@
+---
+title: "Show Offline Indicator Feature"
+slug: "show-offline-indicator-feature-12498801963027"
+article_id: "12498801963027"
+source_url: "https://support.optisigns.com/hc/en-us/articles/12498801963027-Show-Offline-Indicator-Feature"
+updated_at: "2026-11-25T18:04:05Z"
+---
+
 # Show Offline Indicator Feature
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/12498801963027-Show-Offline-Indicator-Feature

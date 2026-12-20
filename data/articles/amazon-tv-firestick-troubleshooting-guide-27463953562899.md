@@ -1,3 +1,11 @@
+---
+title: "Amazon TV / FireStick Troubleshooting Guide"
+slug: "amazon-tv-firestick-troubleshooting-guide-27463953562899"
+article_id: "27463953562899"
+source_url: "https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide"
+updated_at: "2026-12-10T17:44:41Z"
+---
+
 # Amazon TV / FireStick Troubleshooting Guide
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide
@@ -21,7 +29,7 @@ OptiSigns runs on new VegaOS FireStick models, but with some restrictions. The a
 
 **FireOS 8 (2023-2025) Model autostart:**
 
-If you already have a newer model and still want to try to use it, and you can handle ADB via USB commands, [please follow this guide to enable](https://support.optisigns.com/hc/en-us/articles/23274673797139-How-to-enable-auto-start-on-the-Amazon-Fire-TV-Stick-4K-Gen-2s-2023-model) ADB and autostart for your device.
+If you already have a newer model and still want to try to use it, and you can handle ADB via USB commands, [please follow this guide to enable](https://support.optisigns.com/hc/en-us/articles/23274673797139-How-to-enable-auto-start-on-the-Amazon-Fire-TV-Stick-4K-Gen-2s-2023-model) ADB and autostart for your device.
 
 **Networking: (This is the most common issue)**
 

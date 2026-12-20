@@ -1,3 +1,11 @@
+---
+title: "How to Display Vimeo Videos with OptiSigns"
+slug: "how-to-display-vimeo-videos-with-optisigns-360016254994"
+article_id: "360016254994"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016254994-How-to-Display-Vimeo-Videos-with-OptiSigns"
+updated_at: "2026-11-25T18:10:02Z"
+---
+
 # How to Display Vimeo Videos with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016254994-How-to-Display-Vimeo-Videos-with-OptiSigns

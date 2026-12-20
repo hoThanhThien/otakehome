@@ -1,3 +1,11 @@
+---
+title: "How to Set Up SAML 2.0 with OptiSigns and Okta"
+slug: "how-to-set-up-saml-2-0-with-optisigns-and-okta-4404590815635"
+article_id: "4404590815635"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4404590815635-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-Okta"
+updated_at: "2026-11-25T20:19:55Z"
+---
+
 # How to Set Up SAML 2.0 with OptiSigns and Okta
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4404590815635-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-Okta

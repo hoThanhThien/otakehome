@@ -1,3 +1,11 @@
+---
+title: "Advanced Playlist Item Playback Control & Campaign Management"
+slug: "advanced-playlist-item-playback-control-campaign-management-22474034993043"
+article_id: "22474034993043"
+source_url: "https://support.optisigns.com/hc/en-us/articles/22474034993043-Advanced-Playlist-Item-Playback-Control-Campaign-Management"
+updated_at: "2026-11-25T17:33:50Z"
+---
+
 # Advanced Playlist Item Playback Control & Campaign Management
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/22474034993043-Advanced-Playlist-Item-Playback-Control-Campaign-Management
@@ -15,7 +23,7 @@ For example, if you have an advertising need, you may want to have the sub-playl
 
 There are 5 advanced settings we will cover in this document:
 
-1. **Sub-playlist control**.  With Sub-playlist control, you can define how many items you want to play from the sub-playlist when the sub-playlist is embedded as a nested playlist. It can help you better manage the time allocation of a certain type of content.
+1. **Sub-playlist control**.  With Sub-playlist control, you can define how many items you want to play from the sub-playlist when the sub-playlist is embedded as a nested playlist. It can help you better manage the time allocation of a certain type of content.
 2. **Resume on next play**. With this enabled, the playlist will start from where it left off last time, instead of starting from the beginning. This may provide a better experience when the playlist has to be interrupted for any reason.
 3. **Split Screen primary zone with playlist**. This will provide a better experience or more smoother content transition if you use Split Screen to organize relevant content together and put it as an item in a playlist. The playlist will respect the duration of the content in the primary zone and let its playback finish before moving to the next item in the playlist.
 4. **Play Every Setting**. With this, you can define how you want to have the item repeated. For example, if you have a contractual agreement that an ad will play once every hour, this setting will put a timer on the item, and try to play it once every hour.
@@ -71,7 +79,7 @@ A major use case would be if you want to reinforce a specific message, or if you
 
 It is very simple to use the Play Every feature. Simply click the setting button of the item, then set the interval accordingly. Once it is set, you will see a timer-like icon on the item, which will help you easily identify the items where Play Every is enabled.
 
-Please note: the Play Every feature will only work in the root level playlist, when it is set in the sub-playlist it will not work.  Also, when Play Every is set on the item, the item playback will be controlled by the interval set, and the position where the item is placed in the playlist will not matter.
+Please note: the Play Every feature will only work in the root level playlist, when it is set in the sub-playlist it will not work.  Also, when Play Every is set on the item, the item playback will be controlled by the interval set, and the position where the item is placed in the playlist will not matter.
 
 ![](https://support.optisigns.com/hc/article_attachments/22476080167315)
 

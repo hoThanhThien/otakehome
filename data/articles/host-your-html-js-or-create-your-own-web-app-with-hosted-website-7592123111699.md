@@ -1,3 +1,11 @@
+---
+title: "Host your HTML/JS or Create your own Web App with Hosted Website"
+slug: "host-your-html-js-or-create-your-own-web-app-with-hosted-website-7592123111699"
+article_id: "7592123111699"
+source_url: "https://support.optisigns.com/hc/en-us/articles/7592123111699-Host-your-HTML-JS-or-Create-your-own-Web-App-with-Hosted-Website"
+updated_at: "2026-12-17T20:43:37Z"
+---
+
 # Host your HTML/JS or Create your own Web App with Hosted Website
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/7592123111699-Host-your-HTML-JS-or-Create-your-own-Web-App-with-Hosted-Website

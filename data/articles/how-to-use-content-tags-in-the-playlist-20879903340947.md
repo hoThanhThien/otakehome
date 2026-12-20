@@ -1,3 +1,11 @@
+---
+title: "How to Use Content Tags in The Playlist"
+slug: "how-to-use-content-tags-in-the-playlist-20879903340947"
+article_id: "20879903340947"
+source_url: "https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist"
+updated_at: "2026-12-04T20:39:33Z"
+---
+
 # How to Use Content Tags in The Playlist
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist
@@ -49,7 +57,7 @@ Then go to **Screens page** > Click **Edit** on your preferred screen > Assign y
 |  |  |
 | --- | --- |
 | **Inclusion** | **Exclusion** |
-| **And:** Will show assets that have all the tags selected.  **Or:** Will show any asset with at least one of the tags selected. | **And:** Will **not show** any assets that have all tags selected.  **Or:** Will **not show** any asset with at least one of the tags selected. |
+| **And:** Will show assets that have all the tags selected.  **Or:** Will show any asset with at least one of the tags selected. | **And:** Will **not show** any assets that have all tags selected.  **Or:** Will **not show** any asset with at least one of the tags selected. |
 
 - **+ Rule:** Will add an additional box for you to add more tags.
 - **+Ruleset:** Will create additional rules to attach to your original tag rules.

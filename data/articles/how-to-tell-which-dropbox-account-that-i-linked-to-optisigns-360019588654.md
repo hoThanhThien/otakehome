@@ -1,3 +1,11 @@
+---
+title: "How to tell which Dropbox account that I linked to OptiSigns?"
+slug: "how-to-tell-which-dropbox-account-that-i-linked-to-optisigns-360019588654"
+article_id: "360019588654"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360019588654-How-to-tell-which-Dropbox-account-that-I-linked-to-OptiSigns"
+updated_at: "2026-11-25T17:23:44Z"
+---
+
 # How to tell which Dropbox account that I linked to OptiSigns?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360019588654-How-to-tell-which-Dropbox-account-that-I-linked-to-OptiSigns

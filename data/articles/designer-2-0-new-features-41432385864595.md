@@ -1,3 +1,11 @@
+---
+title: "Designer 2.0 New Features"
+slug: "designer-2-0-new-features-41432385864595"
+article_id: "41432385864595"
+source_url: "https://support.optisigns.com/hc/en-us/articles/41432385864595-Designer-2-0-New-Features"
+updated_at: "2026-11-25T17:20:32Z"
+---
+
 # Designer 2.0 New Features
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/41432385864595-Designer-2-0-New-Features
@@ -102,7 +110,7 @@ Then you can select any of the elements and move them around to change their pos
 
 This new feature allows you to track all your most recent changes to your design.
 
-Careful! Clicking on a previous “event” and starting to make changes to your design will erase any events  created after that specific event.
+Careful! Clicking on a previous “event” and starting to make changes to your design will erase any events  created after that specific event.
 
 To access History:
 
@@ -171,7 +179,7 @@ To remove the background:
 - Wait for the **loading icon** to finish
 - Click **Save**
 
- Afterwards, it will simply disappear!
+ Afterwards, it will simply disappear!
 
 ![bee with loading icon on gray background](https://support.optisigns.com/hc/article_attachments/41432385847955)![Designer screenshot showing how to use background remover function and image of bee on gray background to a bee no background](https://support.optisigns.com/hc/article_attachments/41432385848211)
 

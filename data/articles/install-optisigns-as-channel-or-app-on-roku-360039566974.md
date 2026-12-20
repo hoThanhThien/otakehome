@@ -1,3 +1,11 @@
+---
+title: "Install OptiSigns as Channel or App on Roku"
+slug: "install-optisigns-as-channel-or-app-on-roku-360039566974"
+article_id: "360039566974"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360039566974-Install-OptiSigns-as-Channel-or-App-on-Roku"
+updated_at: "2026-11-25T17:57:09Z"
+---
+
 # Install OptiSigns as Channel or App on Roku
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360039566974-Install-OptiSigns-as-Channel-or-App-on-Roku

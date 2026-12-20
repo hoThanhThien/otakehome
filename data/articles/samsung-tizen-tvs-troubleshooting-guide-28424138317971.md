@@ -1,3 +1,11 @@
+---
+title: "Samsung Tizen TVs Troubleshooting Guide"
+slug: "samsung-tizen-tvs-troubleshooting-guide-28424138317971"
+article_id: "28424138317971"
+source_url: "https://support.optisigns.com/hc/en-us/articles/28424138317971-Samsung-Tizen-TVs-Troubleshooting-Guide"
+updated_at: "2026-11-25T17:32:40Z"
+---
+
 # Samsung Tizen TVs Troubleshooting Guide
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28424138317971-Samsung-Tizen-TVs-Troubleshooting-Guide

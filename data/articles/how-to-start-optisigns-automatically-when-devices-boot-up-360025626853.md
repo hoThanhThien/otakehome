@@ -1,3 +1,11 @@
+---
+title: "How to start OptiSigns automatically when devices boot up"
+slug: "how-to-start-optisigns-automatically-when-devices-boot-up-360025626853"
+article_id: "360025626853"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360025626853-How-to-start-OptiSigns-automatically-when-devices-boot-up"
+updated_at: "2026-11-25T17:23:58Z"
+---
+
 # How to start OptiSigns automatically when devices boot up
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360025626853-How-to-start-OptiSigns-automatically-when-devices-boot-up

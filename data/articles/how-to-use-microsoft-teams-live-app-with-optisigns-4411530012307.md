@@ -1,3 +1,11 @@
+---
+title: "How to Use Microsoft Teams Live app with OptiSigns"
+slug: "how-to-use-microsoft-teams-live-app-with-optisigns-4411530012307"
+article_id: "4411530012307"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4411530012307-How-to-Use-Microsoft-Teams-Live-app-with-OptiSigns"
+updated_at: "2026-11-25T18:05:20Z"
+---
+
 # How to Use Microsoft Teams Live app with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4411530012307-How-to-Use-Microsoft-Teams-Live-app-with-OptiSigns
@@ -68,7 +76,7 @@ Now you can assign this MS Teams Live app to your screens, or put it on a schedu
 Have the host start the event a few mins before screens are joining automatically.
 It will take a device 10-15s to join the event, so it's not a good idea to put the MS Teams Live in a playlist. It's better to use it as single asset to take up full screen or be part of a [SplitScreen zone](https://support.optisigns.com/hc/en-us/articles/360026559573).
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

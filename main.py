@@ -8,8 +8,13 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from assistant import ask_assistant  # noqa: E402
-from scraper import scrape_articles  # noqa: E402
-from syncer import save_scraped_articles, sync_articles  # noqa: E402
+from scraper import get_last_scrape_stats, scrape_articles  # noqa: E402
+from syncer import (  # noqa: E402
+    get_last_save_stats,
+    reset_last_save_stats,
+    save_scraped_articles,
+    sync_articles,
+)
 
 
 def configure_logging():
@@ -50,8 +55,20 @@ def main(argv=None):
     articles = _fetch_and_validate()
 
     if args.command == "scrape":
+        reset_last_save_stats()
         count = save_scraped_articles(articles)
-        logging.info("SCRAPE SUMMARY | articles_saved=%s", count)
+        scrape_stats = get_last_scrape_stats()
+        save_stats = get_last_save_stats()
+        logging.info(
+            "SCRAPE SUMMARY | articles_saved=%d succeeded=%d failed=%d skipped=%d (drafts=%d duplicates=%d empty=%d)",
+            count,
+            count,
+            scrape_stats.get("failed", 0) + save_stats.get("failed", 0),
+            scrape_stats.get("skipped", 0) + save_stats.get("skipped", 0),
+            scrape_stats.get("skipped_drafts", 0),
+            scrape_stats.get("skipped_duplicates", 0) + save_stats.get("skipped", 0),
+            scrape_stats.get("skipped_empty", 0),
+        )
         return
 
     stats = sync_articles(articles)

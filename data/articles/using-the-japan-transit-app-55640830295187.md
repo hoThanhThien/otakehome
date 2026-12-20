@@ -1,3 +1,11 @@
+---
+title: "Using the Japan Transit App"
+slug: "using-the-japan-transit-app-55640830295187"
+article_id: "55640830295187"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55640830295187-Using-the-Japan-Transit-App"
+updated_at: "2026-11-25T17:12:36Z"
+---
+
 # Using the Japan Transit App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55640830295187-Using-the-Japan-Transit-App

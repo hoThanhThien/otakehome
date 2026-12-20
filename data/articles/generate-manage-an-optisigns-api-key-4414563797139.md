@@ -1,3 +1,11 @@
+---
+title: "Generate & Manage an OptiSigns API Key"
+slug: "generate-manage-an-optisigns-api-key-4414563797139"
+article_id: "4414563797139"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key"
+updated_at: "2026-11-25T17:58:26Z"
+---
+
 # Generate & Manage an OptiSigns API Key
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key

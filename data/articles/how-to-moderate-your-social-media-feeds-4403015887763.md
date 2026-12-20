@@ -1,3 +1,11 @@
+---
+title: "How to Moderate Your Social Media Feeds"
+slug: "how-to-moderate-your-social-media-feeds-4403015887763"
+article_id: "4403015887763"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4403015887763-How-to-Moderate-Your-Social-Media-Feeds"
+updated_at: "2026-12-17T20:44:06Z"
+---
+
 # How to Moderate Your Social Media Feeds
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4403015887763-How-to-Moderate-Your-Social-Media-Feeds

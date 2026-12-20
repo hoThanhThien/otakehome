@@ -1,3 +1,11 @@
+---
+title: "Custom Branding Settings and Branded Portals"
+slug: "custom-branding-settings-and-branded-portals-1500000485202"
+article_id: "1500000485202"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500000485202-Custom-Branding-Settings-and-Branded-Portals"
+updated_at: "2026-11-25T17:55:42Z"
+---
+
 # Custom Branding Settings and Branded Portals
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500000485202-Custom-Branding-Settings-and-Branded-Portals

@@ -1,3 +1,11 @@
+---
+title: "How to use Kiosk Lite (formerly known as Interactive Kiosk app)"
+slug: "how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app-360053993934"
+article_id: "360053993934"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360053993934-How-to-use-Kiosk-Lite-formerly-known-as-Interactive-Kiosk-app"
+updated_at: "2026-11-25T18:07:05Z"
+---
+
 # How to use Kiosk Lite (formerly known as Interactive Kiosk app)
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360053993934-How-to-use-Kiosk-Lite-formerly-known-as-Interactive-Kiosk-app
@@ -12,9 +20,9 @@ This feature is supported on iOS, Androids, Windows, Linux, MacOS, Raspberry Pi,
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
-Then log on to our portal: <http://app.optisigns.com/>
+Then log on to our portal: <http://app.optisigns.com/>
 
 Go to Engage page
 
@@ -34,7 +42,7 @@ Enter your kiosk information:
 
 ![](https://support.optisigns.com/hc/article_attachments/27028402258707)
 
-- Name: Name of your Kiosk Lite App, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+- Name: Name of your Kiosk Lite App, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
 - Default Content Type: Choose between Asset or Playlist as your content type.
 - Select Asset/Playlist: Pick the asset or playlist you want to play as your standard content.
 - Kiosk URL: The URL of the web page you want to load when the customer touches the screen.
@@ -75,4 +83,4 @@ You have created your Kiosk Lite app.
 
 **Note**: Integrating the Kiosk Lite app into a Playlist may not offer an optimal user experience, as the content may inadvertently advance to the next item on the Playlist before completing their interaction with the touch screen. For a more seamless user experience, we recommend placing your playlist within the dedicated Kiosk Lite app.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

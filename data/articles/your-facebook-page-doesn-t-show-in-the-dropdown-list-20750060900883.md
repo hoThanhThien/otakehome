@@ -1,3 +1,11 @@
+---
+title: "Your Facebook Page Doesn't Show in The Dropdown List"
+slug: "your-facebook-page-doesn-t-show-in-the-dropdown-list-20750060900883"
+article_id: "20750060900883"
+source_url: "https://support.optisigns.com/hc/en-us/articles/20750060900883-Your-Facebook-Page-Doesn-t-Show-in-The-Dropdown-List"
+updated_at: "2026-12-17T20:43:43Z"
+---
+
 # Your Facebook Page Doesn't Show in The Dropdown List
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/20750060900883-Your-Facebook-Page-Doesn-t-Show-in-The-Dropdown-List
@@ -30,7 +38,7 @@ Then you can recreate the Facebook app in the OptiSigns portal: <https://app.opt
 
 You should be able to see your Facebook page in the dropdown list.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

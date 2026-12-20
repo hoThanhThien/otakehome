@@ -1,3 +1,11 @@
+---
+title: "Assign content to your screens"
+slug: "assign-content-to-your-screens-360016375153"
+article_id: "360016375153"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360016375153-Assign-content-to-your-screens"
+updated_at: "2026-12-17T20:43:46Z"
+---
+
 # Assign content to your screens
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016375153-Assign-content-to-your-screens
@@ -9,7 +17,7 @@ The steps below are for you to assign a playlist, but you can follow the same pr
 
 ### 1) Assign content to your screen
 
-To assign the playlist to your screen: Go to the **Screens** tab.
+To assign the playlist to your screen: Go to the **Screens** tab.
 
 ![OptiSigns top navigation with the Screens tab highlighted](https://support.optisigns.com/hc/article_attachments/55502788583059)
 

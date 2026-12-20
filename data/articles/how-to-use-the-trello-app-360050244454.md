@@ -1,3 +1,11 @@
+---
+title: "How to Use the Trello App"
+slug: "how-to-use-the-trello-app-360050244454"
+article_id: "360050244454"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360050244454-How-to-Use-the-Trello-App"
+updated_at: "2026-11-25T18:07:28Z"
+---
+
 # How to Use the Trello App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360050244454-How-to-Use-the-Trello-App
@@ -30,7 +38,7 @@ Let's get started.
 
 First, open the board you want to display at **trello.com**. Copy its address from your browser's address bar. It will look like:
 
- https://trello.com/b/boardId/board-name
+ https://trello.com/b/boardId/board-name
 
 Next, go to the OptiSigns portal. Go to **Files/Assets** and select **Apps**.
 

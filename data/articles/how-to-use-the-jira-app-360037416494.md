@@ -1,3 +1,11 @@
+---
+title: "How to Use the Jira App"
+slug: "how-to-use-the-jira-app-360037416494"
+article_id: "360037416494"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360037416494-How-to-Use-the-Jira-App"
+updated_at: "2026-11-25T17:57:16Z"
+---
+
 # How to Use the Jira App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360037416494-How-to-Use-the-Jira-App

@@ -1,3 +1,11 @@
+---
+title: "What Access Does OptiSigns Have to My Account and Devices?"
+slug: "what-access-does-optisigns-have-to-my-account-and-devices-53216900345875"
+article_id: "53216900345875"
+source_url: "https://support.optisigns.com/hc/en-us/articles/53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices"
+updated_at: "2026-11-25T17:17:42Z"
+---
+
 # What Access Does OptiSigns Have to My Account and Devices?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices

@@ -1,3 +1,11 @@
+---
+title: "How to Use the Asana App"
+slug: "how-to-use-the-asana-app-1500002233221"
+article_id: "1500002233221"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500002233221-How-to-Use-the-Asana-App"
+updated_at: "2026-11-25T18:06:27Z"
+---
+
 # How to Use the Asana App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500002233221-How-to-Use-the-Asana-App

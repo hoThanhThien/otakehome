@@ -1,3 +1,11 @@
+---
+title: "How to Use the Data Studio App"
+slug: "how-to-use-the-data-studio-app-360052088413"
+article_id: "360052088413"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360052088413-How-to-Use-the-Data-Studio-App"
+updated_at: "2026-11-25T18:07:17Z"
+---
+
 # How to Use the Data Studio App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360052088413-How-to-Use-the-Data-Studio-App
@@ -108,4 +116,4 @@ You can also deploy it as part of a split screen, allowing you to show other ass
 
 ### That's all!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

@@ -1,3 +1,11 @@
+---
+title: "How to Set Up an Outlook Calendar App with Shared Permissions"
+slug: "how-to-set-up-an-outlook-calendar-app-with-shared-permissions-45619214182803"
+article_id: "45619214182803"
+source_url: "https://support.optisigns.com/hc/en-us/articles/45619214182803-How-to-Set-Up-an-Outlook-Calendar-App-with-Shared-Permissions"
+updated_at: "2026-11-25T17:47:35Z"
+---
+
 # How to Set Up an Outlook Calendar App with Shared Permissions
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/45619214182803-How-to-Set-Up-an-Outlook-Calendar-App-with-Shared-Permissions

@@ -1,3 +1,11 @@
+---
+title: "How to Control and Schedule Playlist Items"
+slug: "how-to-control-and-schedule-playlist-items-20062273670163"
+article_id: "20062273670163"
+source_url: "https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items"
+updated_at: "2026-12-04T14:34:18Z"
+---
+
 # How to Control and Schedule Playlist Items
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items

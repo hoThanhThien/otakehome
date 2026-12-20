@@ -345,14 +345,52 @@ def _remove_local_files(slug, paths):
             chunk_path.unlink()
 
 
+_LAST_SAVE_STATS = {"succeeded": 0, "failed": 0, "skipped": 0}
+
+
+def reset_last_save_stats():
+    global _LAST_SAVE_STATS
+    _LAST_SAVE_STATS = {"succeeded": 0, "failed": 0, "skipped": 0}
+
+
+def get_last_save_stats():
+    return dict(_LAST_SAVE_STATS)
+
+
+def _format_frontmatter(title, slug, article_id, source_url, updated_at):
+    lines = [
+        "---",
+        f"title: {json.dumps(str(title), ensure_ascii=False)}",
+        f"slug: {json.dumps(str(slug), ensure_ascii=False)}",
+        f"article_id: {json.dumps(str(article_id), ensure_ascii=False)}",
+        f"source_url: {json.dumps(str(source_url), ensure_ascii=False)}",
+        f"updated_at: {json.dumps(str(updated_at), ensure_ascii=False)}",
+        "---",
+    ]
+    return "\n".join(lines)
+
+
 def write_article(article, articles_dir):
     articles_dir = Path(articles_dir)
     articles_dir.mkdir(parents=True, exist_ok=True)
-    path = articles_dir / f"{article['slug']}.md"
+    title = article["title"]
+    slug = article["slug"]
+    article_id = article.get("article_id") or article.get("id") or ""
+    source_url = article.get("source_url") or article.get("url") or ""
+    updated_at = article.get("updated_at") or "unknown"
+    path = articles_dir / f"{slug}.md"
+    frontmatter = _format_frontmatter(
+        title=title,
+        slug=slug,
+        article_id=article_id,
+        source_url=source_url,
+        updated_at=updated_at,
+    )
     content = (
-        f"# {article['title']}\n\n"
-        f"Article URL: {article['url']}\n\n"
-        f"Last updated: {article.get('updated_at') or 'unknown'}\n\n"
+        f"{frontmatter}\n\n"
+        f"# {title}\n\n"
+        f"Article URL: {source_url}\n\n"
+        f"Last updated: {updated_at}\n\n"
         f"{article['markdown'].strip()}\n"
     )
     path.write_text(content, encoding="utf-8")
@@ -360,10 +398,36 @@ def write_article(article, articles_dir):
 
 
 def save_scraped_articles(articles, data_dir=None):
+    global _LAST_SAVE_STATS
     paths = _paths(data_dir)
+    stats = {"succeeded": 0, "failed": 0, "skipped": 0}
+    seen_slugs = set()
+
     for article in articles:
-        write_article(article, paths["articles_dir"])
-    return len(articles)
+        if not isinstance(article, dict):
+            stats["failed"] += 1
+            logging.error("Failed to save malformed article entry: %r", article)
+            continue
+        slug = str(article.get("slug") or "").strip()
+        markdown = str(article.get("markdown") or "").strip()
+        if not slug or not markdown:
+            stats["skipped"] += 1
+            logging.warning("Skipping article with missing slug or empty markdown: %r", article.get("title"))
+            continue
+        if slug in seen_slugs:
+            stats["skipped"] += 1
+            logging.debug("Skipping duplicate slug while saving: %s", slug)
+            continue
+        try:
+            write_article(article, paths["articles_dir"])
+            seen_slugs.add(slug)
+            stats["succeeded"] += 1
+        except (OSError, KeyError, TypeError, ValueError) as exc:
+            stats["failed"] += 1
+            logging.error("Failed to write article %s: %s", slug, exc)
+
+    _LAST_SAVE_STATS = dict(stats)
+    return stats["succeeded"]
 
 
 def _persist_env_store_id(provider, store_id):

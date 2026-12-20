@@ -1,3 +1,11 @@
+---
+title: "Amazon Fire Stick and security considerations"
+slug: "amazon-fire-stick-and-security-considerations-360047232054"
+article_id: "360047232054"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360047232054-Amazon-Fire-Stick-and-security-considerations"
+updated_at: "2026-11-25T17:56:39Z"
+---
+
 # Amazon Fire Stick and security considerations
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360047232054-Amazon-Fire-Stick-and-security-considerations
@@ -57,9 +65,9 @@ A even more secured way is to connect your FireStick to Ethernet cable for netwo
 Amazon regularly release security fixes, patches for Fire OS.
 It's automatically pushed to your devices. But you can manually check by:
 
-- Select **Settings > My Fire TV > Device**from the Fire OS setting menu.
-- Go to Software Version section to view the software version currently installed on your Fire TV.
-- Select **Check for System Update**to see if a software update is available for your device.
+- Select **Settings > My Fire TV > Device**from the Fire OS setting menu.
+- Go to Software Version section to view the software version currently installed on your Fire TV.
+- Select **Check for System Update**to see if a software update is available for your device.
 
 **6. Don't download other apps to the Fire Stick**
 

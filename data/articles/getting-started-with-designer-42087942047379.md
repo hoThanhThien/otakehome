@@ -1,3 +1,11 @@
+---
+title: "Getting Started with Designer"
+slug: "getting-started-with-designer-42087942047379"
+article_id: "42087942047379"
+source_url: "https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer"
+updated_at: "2026-11-25T17:20:27Z"
+---
+
 # Getting Started with Designer
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer

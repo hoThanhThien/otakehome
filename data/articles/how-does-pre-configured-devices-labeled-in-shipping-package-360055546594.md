@@ -1,3 +1,11 @@
+---
+title: "How does pre-configured devices labeled in shipping package?"
+slug: "how-does-pre-configured-devices-labeled-in-shipping-package-360055546594"
+article_id: "360055546594"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360055546594-How-does-pre-configured-devices-labeled-in-shipping-package"
+updated_at: "2026-11-25T17:56:06Z"
+---
+
 # How does pre-configured devices labeled in shipping package?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360055546594-How-does-pre-configured-devices-labeled-in-shipping-package

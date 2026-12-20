@@ -1,3 +1,11 @@
+---
+title: "How to Use the Calendar Mix app"
+slug: "how-to-use-the-calendar-mix-app-4408052949139"
+article_id: "4408052949139"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4408052949139-How-to-Use-the-Calendar-Mix-app"
+updated_at: "2026-11-25T18:05:40Z"
+---
+
 # How to Use the Calendar Mix app
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4408052949139-How-to-Use-the-Calendar-Mix-app
@@ -10,9 +18,9 @@ This app is similar to [Outlook Calendar app](https://support.optisigns.com/hc/e
 
 ## **Let's jump in and get started:**
 
-First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
+First, you will need to have your screens set up and paired. For more information on how to do that, click [here](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv).
 
-Then log on to our portal: <http://app.optisigns.com/>
+Then log on to our portal: <http://app.optisigns.com/>
 
 Go to Files/Assets, Click on "Apps" and add "Calendar Mix"
 
@@ -46,7 +54,7 @@ Go to Files/Assets, Click on "Apps" and add "Calendar Mix"
   - Background Image: When Photo is selected, this is where you will choose the image.
 - Text Color: text color of the display
 - Font Size: font size of the display
-- Start week on: (only available if you select Week as Display Mode) Enables you to choose either Monday or Sunday as start of week.
+- Start week on: (only available if you select Week as Display Mode) Enables you to choose either Monday or Sunday as start of week.
 - 24 Hours Format: format time in 24h
 - Auto Scroll: By default, the calendar will focus the display of events on current local time or your set time zone time. This can be less helpful if you anticipate viewers to be able to see all event activities of your calendar.
   Toggle the auto scroll pans the schedule so that all times are viewable.
@@ -64,7 +72,7 @@ The app will also auto-adjust the format to a screen in portrait orientation (ro
 
 You then can assign this newly created asset to your screens to display, or you can also use it in playlists, schedules, etc. like any other assets. If you need more information on how to set up & assign content to your screens [click here](https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-set-up-Digital-Signs-with-OptiSigns-and-Amazon-Fire-TV).
 
-If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
+If you have feedback on how to make the how-to guides better, please let us know at: [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

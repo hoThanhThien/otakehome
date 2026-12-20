@@ -1,3 +1,11 @@
+---
+title: "How to Use QR Overlay App in Engage"
+slug: "how-to-use-qr-overlay-app-in-engage-28140190892307"
+article_id: "28140190892307"
+source_url: "https://support.optisigns.com/hc/en-us/articles/28140190892307-How-to-Use-QR-Overlay-App-in-Engage"
+updated_at: "2026-11-25T17:32:52Z"
+---
+
 # How to Use QR Overlay App in Engage
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28140190892307-How-to-Use-QR-Overlay-App-in-Engage

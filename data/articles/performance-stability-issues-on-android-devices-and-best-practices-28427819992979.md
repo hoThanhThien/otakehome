@@ -1,10 +1,18 @@
+---
+title: "Performance/Stability issues on Android devices and Best Practices"
+slug: "performance-stability-issues-on-android-devices-and-best-practices-28427819992979"
+article_id: "28427819992979"
+source_url: "https://support.optisigns.com/hc/en-us/articles/28427819992979-Performance-Stability-issues-on-Android-devices-and-Best-Practices"
+updated_at: "2026-11-25T17:32:37Z"
+---
+
 # Performance/Stability issues on Android devices and Best Practices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28427819992979-Performance-Stability-issues-on-Android-devices-and-Best-Practices
 
 Last updated: 2026-11-25T17:32:37Z
 
-Android devices are devices such as Smart TV with Android TV, Google ChromeCast,  Amazon Fire TV, FireSticks devices and OptiSigns Android Sticks are good options for regular digital signage uses. It is low cost, small form factor or built-in TVs hence can be installed easily without drilling holes, and the Android system is user friendly too.
+Android devices are devices such as Smart TV with Android TV, Google ChromeCast,  Amazon Fire TV, FireSticks devices and OptiSigns Android Sticks are good options for regular digital signage uses. It is low cost, small form factor or built-in TVs hence can be installed easily without drilling holes, and the Android system is user friendly too.
 
 However, these devices are not powerful devices, generally with 1-2GB of RAM, and Android TV is mainly designed to run streaming contents at full screen for a few hours a day, if you are playing heavy contents for extended time, you may experience performance and stability issues.
 

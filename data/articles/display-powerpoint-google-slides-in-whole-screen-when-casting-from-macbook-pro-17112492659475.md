@@ -1,3 +1,11 @@
+---
+title: "Display PowerPoint/Google Slides in whole screen when casting from MacBook Pro"
+slug: "display-powerpoint-google-slides-in-whole-screen-when-casting-from-macbook-pro-17112492659475"
+article_id: "17112492659475"
+source_url: "https://support.optisigns.com/hc/en-us/articles/17112492659475-Display-PowerPoint-Google-Slides-in-whole-screen-when-casting-from-MacBook-Pro"
+updated_at: "2026-11-25T17:34:49Z"
+---
+
 # Display PowerPoint/Google Slides in whole screen when casting from MacBook Pro
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/17112492659475-Display-PowerPoint-Google-Slides-in-whole-screen-when-casting-from-MacBook-Pro
@@ -18,7 +26,7 @@ Here is a how-to video: [Link](https://www.loom.com/share/48181e8a857342b5b890c9
 
 Here is a how-to article: [Link](https://support.apple.com/guide/mac-help/change-your-displays-resolution-mchl86d72b76/)
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

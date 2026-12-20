@@ -1,3 +1,11 @@
+---
+title: "Advanced: How to assign security for users to only edit certain zones of the screens"
+slug: "advanced-how-to-assign-security-for-users-to-only-edit-certain-zones-of-the-scre-1500002047642"
+article_id: "1500002047642"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500002047642-Advanced-How-to-assign-security-for-users-to-only-edit-certain-zones-of-the-screens"
+updated_at: "2026-11-25T18:00:11Z"
+---
+
 # Advanced: How to assign security for users to only edit certain zones of the screens
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500002047642-Advanced-How-to-assign-security-for-users-to-only-edit-certain-zones-of-the-screens
@@ -70,7 +78,7 @@ DepartmentB User can see the
 - Department B folder in the Files/Assets
 - Department B Playlist Folder in the Playlist
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 
 ---
 

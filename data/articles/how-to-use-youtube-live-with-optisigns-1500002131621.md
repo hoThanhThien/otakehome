@@ -1,3 +1,11 @@
+---
+title: "How to use YouTube Live with OptiSigns"
+slug: "how-to-use-youtube-live-with-optisigns-1500002131621"
+article_id: "1500002131621"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500002131621-How-to-use-YouTube-Live-with-OptiSigns"
+updated_at: "2026-11-25T18:06:30Z"
+---
+
 # How to use YouTube Live with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500002131621-How-to-use-YouTube-Live-with-OptiSigns
@@ -18,4 +26,4 @@ A church is broadcasting their Sunday 9AM session on YouTube Live, the church al
 
 In this case, you should use our [YouTube Live Schedule app](https://support.optisigns.com/hc/en-us/articles/360060284174)
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

@@ -1,3 +1,11 @@
+---
+title: "How to Create an Attract Screen for Your Kiosk"
+slug: "how-to-create-an-attract-screen-for-your-kiosk-29232460955539"
+article_id: "29232460955539"
+source_url: "https://support.optisigns.com/hc/en-us/articles/29232460955539-How-to-Create-an-Attract-Screen-for-Your-Kiosk"
+updated_at: "2026-12-17T20:43:45Z"
+---
+
 # How to Create an Attract Screen for Your Kiosk
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/29232460955539-How-to-Create-an-Attract-Screen-for-Your-Kiosk
@@ -34,7 +42,7 @@ First, you'll want to navigate to the [**Engage Management**](https://app.optisi
 
 Select either **New App** or **Touch Screen** Kiosks → **Touch Screen Kiosks** → Click **Select App**
 
-Select **Kiosk Designer** **Pro** → Click **Build**
+Select **Kiosk Designer** **Pro** → Click **Build**
 
 You'll then be taken to our Designer Pro!
 
@@ -65,10 +73,10 @@ Once you've selected your desired link, you adjust your **"Link** **Options"** i
 - **Scale:** Adjust how the linked element will fit to your screen when pushed
 - **Duration:** This is the maximum duration the asset will display on the screen before returning to the original source it is linked from.
   - **Preload:** This will preload the asset before being clicked. Select this for a smoother kiosk experience.
-- **Close** **& Nav Bar Styler:** Customize the navigation bar and close icon to better fit your design.
+- **Close** **& Nav Bar Styler:** Customize the navigation bar and close icon to better fit your design.
   - **Icon Position:** Adjust where you'd like the icons to be on your screen.
   - **Icon Style:** Adjust the visual style of the home icon.
-  - **Icon** **Color:** Adjust the color of the icon and nav bar elements.
+  - **Icon** **Color:** Adjust the color of the icon and nav bar elements.
   - **Background Color:** Adjust the background color that exists behind the icons.
   - **Opacity:** This adjusts the visibility of the background color, *not* the icons.
   - **Icon Size:** Adjust how big or small you'd like the icon and nav bar to appear on your screen.

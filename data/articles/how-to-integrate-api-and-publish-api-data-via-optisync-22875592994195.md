@@ -1,3 +1,11 @@
+---
+title: "How to Integrate API and Publish API Data via OptiSync"
+slug: "how-to-integrate-api-and-publish-api-data-via-optisync-22875592994195"
+article_id: "22875592994195"
+source_url: "https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync"
+updated_at: "2026-12-15T15:54:47Z"
+---
+
 # How to Integrate API and Publish API Data via OptiSync
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync
@@ -94,7 +102,7 @@ This will open the **API Keystore.**
 
 ![](https://support.optisigns.com/hc/article_attachments/32427378817171)
 
-Click **Add Key**.
+Click **Add Key**.
 
 ![firefox_Af1bBuAYxy.png](https://support.optisigns.com/hc/article_attachments/32427378823187)
 
@@ -256,7 +264,7 @@ Here, you can choose what data specifically you want to add to the Design. If yo
 
 Hit **Done**, and the DataSource is created.
 
-It should appear in the left column under **"Used in this design".**It will definitely appear in the **"Other DataSources"** section. You may need to refresh the page for it to appear.
+It should appear in the left column under **"Used in this design".**It will definitely appear in the **"Other DataSources"** section. You may need to refresh the page for it to appear.
 
 Now, we move to step 2.
 
@@ -284,7 +292,7 @@ By clicking on any piece of this data and dragging it onto the screen, the data 
 
 In this case, we want to use it on its own. For menus, a Repeater makes the most sense.
 
-In order to check the data binding, you can click on any mapped element, then click **Settings**. You will see the **Asset Element Name** there.
+In order to check the data binding, you can click on any mapped element, then click **Settings**. You will see the **Asset Element Name** there.
 
 ![](https://support.optisigns.com/hc/article_attachments/42850937932307)
 
@@ -322,4 +330,4 @@ If you'd like more detail on API integration use cases, we have several addition
 
 This is how you integrate API data and get it published on your screen. Most importantly, with no coding!
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

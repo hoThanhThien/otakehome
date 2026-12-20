@@ -1,3 +1,11 @@
+---
+title: "How far back or how many posts will be fetched for my Social Walls?"
+slug: "how-far-back-or-how-many-posts-will-be-fetched-for-my-social-walls-360042424294"
+article_id: "360042424294"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360042424294-How-far-back-or-how-many-posts-will-be-fetched-for-my-Social-Walls"
+updated_at: "2026-11-25T16:57:25Z"
+---
+
 # How far back or how many posts will be fetched for my Social Walls?
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360042424294-How-far-back-or-how-many-posts-will-be-fetched-for-my-Social-Walls

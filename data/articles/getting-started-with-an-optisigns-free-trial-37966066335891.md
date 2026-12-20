@@ -1,3 +1,11 @@
+---
+title: "Getting Started with an OptiSigns Free Trial"
+slug: "getting-started-with-an-optisigns-free-trial-37966066335891"
+article_id: "37966066335891"
+source_url: "https://support.optisigns.com/hc/en-us/articles/37966066335891-Getting-Started-with-an-OptiSigns-Free-Trial"
+updated_at: "2026-11-25T17:04:30Z"
+---
+
 # Getting Started with an OptiSigns Free Trial
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/37966066335891-Getting-Started-with-an-OptiSigns-Free-Trial

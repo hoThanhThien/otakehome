@@ -1,3 +1,11 @@
+---
+title: "ChromeOS PWA Instructions"
+slug: "chromeos-pwa-instructions-49039295567891"
+article_id: "49039295567891"
+source_url: "https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions"
+updated_at: "2026-11-25T17:47:44Z"
+---
+
 # ChromeOS PWA Instructions
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions

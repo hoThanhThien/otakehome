@@ -1,3 +1,11 @@
+---
+title: "How to Fix the Scaling Issue on OptiSigns Android Devices"
+slug: "how-to-fix-the-scaling-issue-on-optisigns-android-devices-28026588373139"
+article_id: "28026588373139"
+source_url: "https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-the-Scaling-Issue-on-OptiSigns-Android-Devices"
+updated_at: "2026-12-09T17:33:15Z"
+---
+
 # How to Fix the Scaling Issue on OptiSigns Android Devices
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-the-Scaling-Issue-on-OptiSigns-Android-Devices

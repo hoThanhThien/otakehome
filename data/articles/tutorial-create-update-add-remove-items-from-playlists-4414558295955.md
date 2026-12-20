@@ -1,10 +1,18 @@
+---
+title: "Tutorial: Create, Update, Add, Remove items from Playlists"
+slug: "tutorial-create-update-add-remove-items-from-playlists-4414558295955"
+article_id: "4414558295955"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4414558295955-Tutorial-Create-Update-Add-Remove-items-from-Playlists"
+updated_at: "2026-11-25T18:01:29Z"
+---
+
 # Tutorial: Create, Update, Add, Remove items from Playlists
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4414558295955-Tutorial-Create-Update-Add-Remove-items-from-Playlists
 
 Last updated: 2026-11-25T18:01:29Z
 
-In this tutorial, we will walk through how to create a playlist and manage the assets assigned to the playlist through the API. Generally, it involves 4 steps.  Firstly, you will need to create a playlist. Secondly, you will need to add content to the playlist. Then you can update the playlist items to change the setting of the playlist items, e.g. change the play duration. Lastly, you can remove the contents from the playlist.
+In this tutorial, we will walk through how to create a playlist and manage the assets assigned to the playlist through the API. Generally, it involves 4 steps.  Firstly, you will need to create a playlist. Secondly, you will need to add content to the playlist. Then you can update the playlist items to change the setting of the playlist items, e.g. change the play duration. Lastly, you can remove the contents from the playlist.
 
 #### **1. Create a playlist**
 

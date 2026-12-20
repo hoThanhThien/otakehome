@@ -1,3 +1,11 @@
+---
+title: "How to Use the Google Reviews App"
+slug: "how-to-use-the-google-reviews-app-360037463934"
+article_id: "360037463934"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360037463934-How-to-Use-the-Google-Reviews-App"
+updated_at: "2026-11-25T18:09:25Z"
+---
+
 # How to Use the Google Reviews App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360037463934-How-to-Use-the-Google-Reviews-App

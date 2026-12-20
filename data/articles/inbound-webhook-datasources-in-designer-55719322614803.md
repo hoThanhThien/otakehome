@@ -1,3 +1,11 @@
+---
+title: "Inbound Webhook DataSources in Designer"
+slug: "inbound-webhook-datasources-in-designer-55719322614803"
+article_id: "55719322614803"
+source_url: "https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer"
+updated_at: "2026-11-25T17:02:55Z"
+---
+
 # Inbound Webhook DataSources in Designer
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer

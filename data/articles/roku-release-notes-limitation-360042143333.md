@@ -1,3 +1,11 @@
+---
+title: "Roku Release Notes & Limitation"
+slug: "roku-release-notes-limitation-360042143333"
+article_id: "360042143333"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360042143333-Roku-Release-Notes-Limitation"
+updated_at: "2026-12-10T12:26:44Z"
+---
+
 # Roku Release Notes & Limitation
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360042143333-Roku-Release-Notes-Limitation

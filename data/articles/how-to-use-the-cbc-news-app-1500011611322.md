@@ -1,3 +1,11 @@
+---
+title: "How to use the CBC News App"
+slug: "how-to-use-the-cbc-news-app-1500011611322"
+article_id: "1500011611322"
+source_url: "https://support.optisigns.com/hc/en-us/articles/1500011611322-How-to-use-the-CBC-News-App"
+updated_at: "2026-12-17T20:43:08Z"
+---
+
 # How to use the CBC News App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500011611322-How-to-use-the-CBC-News-App
@@ -54,7 +62,7 @@ Enter your CBC Wall App information:
 
 - Font Size: Set the font size for the CBC Wall app.
 
-Clicking **Advanced**opens up additional options:
+Clicking **Advanced**opens up additional options:
 
 ![Advanced section showing the Date & Time and Scrolling Strip Font Size dropdowns](https://support.optisigns.com/hc/article_attachments/55259190448659)
 

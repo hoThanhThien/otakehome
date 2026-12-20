@@ -1,3 +1,11 @@
+---
+title: "How to put Live TV on your screens with OptiSigns"
+slug: "how-to-put-live-tv-on-your-screens-with-optisigns-10159088954387"
+article_id: "10159088954387"
+source_url: "https://support.optisigns.com/hc/en-us/articles/10159088954387-How-to-put-Live-TV-on-your-screens-with-OptiSigns"
+updated_at: "2026-12-17T20:43:37Z"
+---
+
 # How to put Live TV on your screens with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/10159088954387-How-to-put-Live-TV-on-your-screens-with-OptiSigns
@@ -59,4 +67,4 @@ You can also put it in the splitscreen app, then you will be able to have other 
 
 ### **That's all! Congratulation!**
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

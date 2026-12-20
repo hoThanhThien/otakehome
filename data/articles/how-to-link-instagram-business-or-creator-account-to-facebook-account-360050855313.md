@@ -1,3 +1,11 @@
+---
+title: "How to link Instagram Business or Creator Account to Facebook Account"
+slug: "how-to-link-instagram-business-or-creator-account-to-facebook-account-360050855313"
+article_id: "360050855313"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360050855313-How-to-link-Instagram-Business-or-Creator-Account-to-Facebook-Account"
+updated_at: "2026-12-17T20:43:20Z"
+---
+
 # How to link Instagram Business or Creator Account to Facebook Account
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360050855313-How-to-link-Instagram-Business-or-Creator-Account-to-Facebook-Account

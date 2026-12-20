@@ -1,3 +1,11 @@
+---
+title: "OptiSigns Pro/ProMax Player Troubleshooting Guide"
+slug: "optisigns-pro-promax-player-troubleshooting-guide-40736654972563"
+article_id: "40736654972563"
+source_url: "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide"
+updated_at: "2026-12-04T20:40:15Z"
+---
+
 # OptiSigns Pro/ProMax Player Troubleshooting Guide
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide

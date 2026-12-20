@@ -1,10 +1,18 @@
+---
+title: "GraphQL API Tutorial: Pair and Assign Content to Screen"
+slug: "graphql-api-tutorial-pair-and-assign-content-to-screen-4414553099667"
+article_id: "4414553099667"
+source_url: "https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen"
+updated_at: "2026-12-18T17:38:45Z"
+---
+
 # GraphQL API Tutorial: Pair and Assign Content to Screen
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen
 
 Last updated: 2026-12-18T17:38:45Z
 
-In this tutorial, we will walk through how to get a new screen paired and assign content making it ready to use through the API. Generally, it involves 2 steps.  Firstly, you will need to get the screen paired to your account. Then you will need to update the screen to rename it, and assign the content to be played on the screen.
+In this tutorial, we will walk through how to get a new screen paired and assign content making it ready to use through the API. Generally, it involves 2 steps.  Firstly, you will need to get the screen paired to your account. Then you will need to update the screen to rename it, and assign the content to be played on the screen.
 
 #### **1. Pair screen**
 

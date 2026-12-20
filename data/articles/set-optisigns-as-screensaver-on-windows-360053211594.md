@@ -1,3 +1,11 @@
+---
+title: "Set OptiSigns as ScreenSaver on Windows"
+slug: "set-optisigns-as-screensaver-on-windows-360053211594"
+article_id: "360053211594"
+source_url: "https://support.optisigns.com/hc/en-us/articles/360053211594-Set-OptiSigns-as-ScreenSaver-on-Windows"
+updated_at: "2026-11-25T16:57:04Z"
+---
+
 # Set OptiSigns as ScreenSaver on Windows
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360053211594-Set-OptiSigns-as-ScreenSaver-on-Windows
@@ -29,7 +37,7 @@ Next, go to the "Actions" tab and set the action to whatever it is you want to r
 
 ![Task_Scheduel_1.png](https://support.optisigns.com/hc/article_attachments/360091166373)
 
-- **Create Task** in your Task Scheduler
+- **Create Task** in your Task Scheduler
 
 ![Task_Scheduel_2.png](https://support.optisigns.com/hc/article_attachments/360091166393)
 
