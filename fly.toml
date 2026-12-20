@@ -23,7 +23,7 @@ primary_region = "sin"
   initial_size = "1gb"
 
 [[restart]]
-  policy = "no"
+  policy = "never"
 
 [[vm]]
   cpu_kind = "shared"
