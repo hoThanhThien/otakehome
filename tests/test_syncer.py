@@ -25,9 +25,29 @@ class FakeVectorStoreFiles:
         self.deleted.append((vector_store_id, file_id))
 
 
+class FakeVectorStoreFileBatches:
+    def __init__(self, stores):
+        self._stores = stores
+        self.batches = []
+        self.override_response = None
+
+    def create_and_poll(self, vector_store_id, file_ids):
+        ids = list(file_ids)
+        self.batches.append((vector_store_id, ids))
+        if self.override_response is not None:
+            return self.override_response
+        for fid in ids:
+            self._stores.files.create_and_poll(vector_store_id, fid)
+        return SimpleNamespace(
+            status="completed",
+            file_counts=SimpleNamespace(completed=len(ids), failed=0, cancelled=0),
+        )
+
+
 class FakeVectorStores:
     def __init__(self, fail_on_call=None):
         self.files = FakeVectorStoreFiles(fail_on_call=fail_on_call)
+        self.file_batches = FakeVectorStoreFileBatches(self)
         self.created = []
 
     def create(self, name):
@@ -519,3 +539,61 @@ def test_save_last_run_writes_summary_json(tmp_path, monkeypatch):
     last_run_file = tmp_path / "last_run.json"
     assert last_run_file.exists()
     assert json.loads(last_run_file.read_text(encoding="utf-8")) == payload
+
+
+def test_sync_articles_openai_uses_single_file_batch_per_multi_chunk_article(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.setenv("VECTOR_STORE_ID", "vs_batch_1")
+    client = FakeOpenAI()
+    long_body = "\n\n".join(f"Paragraph {i}: " + ("content " * 80) for i in range(6))
+    article = {
+        "id": "10",
+        "title": "Long guide",
+        "url": "https://support.optisigns.com/hc/en-us/articles/10",
+        "updated_at": "2026-01-10T00:00:00Z",
+        "slug": "long-guide-10",
+        "markdown": long_body,
+    }
+
+    stats = syncer.sync_articles([article], client=client, data_dir=tmp_path)
+    assert stats["added"] == 1
+    assert stats["chunks_embedded"] >= 3
+    assert len(client.vector_stores.file_batches.batches) == 1
+    batch_store_id, batch_file_ids = client.vector_stores.file_batches.batches[0]
+    assert batch_store_id == "vs_batch_1"
+    assert len(batch_file_ids) == stats["chunks_embedded"]
+
+    manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
+    record = manifest["articles"][article["url"]]
+    assert record["chunk_count"] == stats["chunks_embedded"]
+    assert record["file_ids"] == batch_file_ids
+
+
+def test_sync_articles_openai_batch_failure_cleans_up_all_uploaded_files(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.setenv("VECTOR_STORE_ID", "vs_batch_fail")
+    client = FakeOpenAI()
+    client.vector_stores.file_batches.override_response = SimpleNamespace(
+        status="completed",
+        file_counts=SimpleNamespace(completed=2, failed=1, cancelled=0),
+    )
+    long_body = "\n\n".join(f"Paragraph {i}: " + ("content " * 80) for i in range(6))
+    article = {
+        "id": "11",
+        "title": "Failing batch guide",
+        "url": "https://support.optisigns.com/hc/en-us/articles/11",
+        "updated_at": "2026-01-11T00:00:00Z",
+        "slug": "failing-batch-guide-11",
+        "markdown": long_body,
+    }
+
+    with pytest.raises(RuntimeError, match="Batch indexing failed"):
+        syncer.sync_articles([article], client=client, data_dir=tmp_path)
+
+    uploaded_ids = [item[0] for item in client.files.uploaded]
+    assert len(uploaded_ids) >= 3
+    assert set(client.files.deleted) == set(uploaded_ids)
+    assert set(fid for _, fid in client.vector_stores.files.deleted) == set(uploaded_ids)
+
+    manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
+    assert article["url"] not in manifest["articles"]

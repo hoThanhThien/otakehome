@@ -22,6 +22,7 @@ except ImportError:  # pragma: no cover - POSIX fallback
 
 SUPPORTED_PROVIDERS = ("openai", "gemini")
 GEMINI_EMBEDDING_MODEL = "models/gemini-embedding-2"
+OPENAI_FILE_BATCH_LIMIT = 500
 
 
 def _paths(data_dir=None):
@@ -313,6 +314,52 @@ class _OpenAIStoreAdapter:
             self.delete_file(store_id, uploaded.id, delete_underlying=True)
             raise
         return uploaded.id
+
+    def upload_chunks(self, store_id, chunk_specs, article):
+        if not chunk_specs:
+            return []
+
+        file_batches = getattr(self.client.vector_stores, "file_batches", None)
+        if file_batches is None:
+            uploaded_ids = []
+            try:
+                for chunk_path, chunk_name in chunk_specs:
+                    uploaded_ids.append(
+                        self.upload_chunk(store_id, chunk_path, chunk_name, article)
+                    )
+            except Exception:
+                for uploaded_id in uploaded_ids:
+                    self.delete_file(store_id, uploaded_id, delete_underlying=True)
+                raise
+            return uploaded_ids
+
+        uploaded_ids = []
+        try:
+            for chunk_path, _chunk_name in chunk_specs:
+                with open(chunk_path, "rb") as fh:
+                    uploaded = self.client.files.create(file=fh, purpose="assistants")
+                uploaded_ids.append(uploaded.id)
+
+            for start in range(0, len(uploaded_ids), OPENAI_FILE_BATCH_LIMIT):
+                batch_ids = uploaded_ids[start : start + OPENAI_FILE_BATCH_LIMIT]
+                batch = file_batches.create_and_poll(
+                    vector_store_id=store_id,
+                    file_ids=batch_ids,
+                )
+                status = getattr(batch, "status", None)
+                file_counts = getattr(batch, "file_counts", None)
+                failed_count = getattr(file_counts, "failed", 0) or 0
+                cancelled_count = getattr(file_counts, "cancelled", 0) or 0
+                if status != "completed" or failed_count > 0 or cancelled_count > 0:
+                    raise RuntimeError(
+                        f"Batch indexing failed for {article.get('title', 'article')}: "
+                        f"status={status} failed={failed_count} cancelled={cancelled_count}"
+                    )
+        except Exception:
+            for uploaded_id in uploaded_ids:
+                self.delete_file(store_id, uploaded_id, delete_underlying=True)
+            raise
+        return uploaded_ids
 
     def delete_file(self, store_id, file_id, delete_underlying=None):
         try:
@@ -642,9 +689,9 @@ def sync_articles(articles, client=None, data_dir=None, provider=None):
 
             new_file_ids = []
             new_chunk_names = set()
+            chunk_specs = []
             paths["chunks_dir"].mkdir(parents=True, exist_ok=True)
             try:
-                logging.info("Waiting for indexing...")
                 for index, chunk in enumerate(chunks, start=1):
                     chunk_name = f"{article['slug']}__chunk_{index:03d}.md"
                     chunk_path = paths["chunks_dir"] / chunk_name
@@ -655,9 +702,16 @@ def sync_articles(articles, client=None, data_dir=None, provider=None):
                         f"{chunk}\n",
                         encoding="utf-8",
                     )
-                    file_id = adapter.upload_chunk(store_id, chunk_path, chunk_name, article)
-                    new_file_ids.append(file_id)
+                    chunk_specs.append((chunk_path, chunk_name))
                     new_chunk_names.add(chunk_name)
+
+                logging.info("Waiting for indexing (%d chunks)...", len(chunks))
+                if hasattr(adapter, "upload_chunks"):
+                    new_file_ids = adapter.upload_chunks(store_id, chunk_specs, article)
+                else:
+                    for chunk_path, chunk_name in chunk_specs:
+                        file_id = adapter.upload_chunk(store_id, chunk_path, chunk_name, article)
+                        new_file_ids.append(file_id)
             except Exception:
                 for uploaded_id in new_file_ids:
                     if isinstance(adapter, _OpenAIStoreAdapter):
