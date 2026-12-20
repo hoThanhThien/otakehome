@@ -4,5 +4,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 data/manifest.json
+data/last_run.json
+data/.sync.lock
 data/chunks/
 logs/*.log

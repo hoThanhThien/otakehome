@@ -147,7 +147,7 @@ def test_sync_articles_lifecycle_add_skip_update_delete(tmp_path, monkeypatch):
     assert stats3["deleted"] == 0
     assert stats3["files_embedded"] == 1
     assert ("vs_fake_1", "file_fake_1") in client.vector_stores.files.deleted
-    assert "file_fake_1" in client.files.deleted
+    assert "file_fake_1" not in client.files.deleted
 
     # 4. Remove 1 article -> 1 deleted, 1 skipped
     stats4 = syncer.sync_articles([updated_articles[0]], client=client, data_dir=tmp_path)
@@ -156,7 +156,7 @@ def test_sync_articles_lifecycle_add_skip_update_delete(tmp_path, monkeypatch):
     assert stats4["skipped"] == 1
     assert stats4["deleted"] == 1
     assert ("vs_fake_1", "file_fake_2") in client.vector_stores.files.deleted
-    assert "file_fake_2" in client.files.deleted
+    assert "file_fake_2" not in client.files.deleted
     assert not (tmp_path / "articles" / "how-caching-works-2.md").exists()
 
 
@@ -330,3 +330,192 @@ def test_sync_articles_custom_data_dir_does_not_modify_dotenv(tmp_path, monkeypa
 
     assert os.getenv("OPENAI_VECTOR_STORE_ID") is None
     assert os.getenv("GEMINI_FILE_SEARCH_STORE_NAME") is None
+
+
+def test_manifest_records_required_metadata_and_failed_count(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.delenv("VECTOR_STORE_ID", raising=False)
+    client = FakeOpenAI()
+    articles = _sample_articles()
+
+    stats = syncer.sync_articles(articles, client=client, data_dir=tmp_path)
+    assert stats["failed"] == 0
+
+    manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
+    for article in articles:
+        record = manifest["articles"][article["url"]]
+        assert record["url"] == article["url"]
+        assert record["title"] == article["title"]
+        assert record["slug"] == article["slug"]
+        assert record["sha256"]
+        assert record["status"] == "synced"
+        assert record["last_synced_at"].endswith("Z")
+        assert len(record["file_ids"]) == record["chunk_count"]
+
+
+def test_sync_articles_update_uploads_new_before_deleting_old(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.delenv("VECTOR_STORE_ID", raising=False)
+    events = []
+
+    class OrderedVectorStoreFiles(FakeVectorStoreFiles):
+        def create_and_poll(self, vector_store_id, file_id):
+            events.append(("attach", file_id))
+            return super().create_and_poll(vector_store_id, file_id)
+
+        def delete(self, vector_store_id, file_id):
+            events.append(("delete_vs", file_id))
+            return super().delete(vector_store_id, file_id)
+
+    client = FakeOpenAI()
+    client.vector_stores.files = OrderedVectorStoreFiles()
+    articles = [_sample_articles()[0]]
+
+    syncer.sync_articles(articles, client=client, data_dir=tmp_path)
+    events.clear()
+
+    updated = [dict(articles[0])]
+    updated[0]["markdown"] += "\n\nStep 3: Publish to display."
+    stats = syncer.sync_articles(updated, client=client, data_dir=tmp_path)
+
+    assert stats["updated"] == 1
+    assert stats["failed"] == 0
+    assert events.index(("attach", "file_fake_2")) < events.index(("delete_vs", "file_fake_1"))
+    assert "file_fake_1" not in client.files.deleted
+
+
+def test_sync_articles_mid_update_failure_preserves_old_file_and_manifest(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.delenv("VECTOR_STORE_ID", raising=False)
+    client = FakeOpenAI()
+    articles = [_sample_articles()[0]]
+
+    syncer.sync_articles(articles, client=client, data_dir=tmp_path)
+    manifest_before = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
+    old_record = manifest_before["articles"][articles[0]["url"]]
+
+    # Force a failure during the replacement upload
+    client.vector_stores.files._calls = 0
+    client.vector_stores.files._fail_on_call = 1
+    updated = [dict(articles[0])]
+    updated[0]["markdown"] += "\n\nStep 3: Broken update."
+
+    with pytest.raises(RuntimeError, match="Simulated mid-run upload failure"):
+        syncer.sync_articles(updated, client=client, data_dir=tmp_path)
+
+    # Old file must remain untouched and manifest must still reference old valid state
+    assert ("vs_fake_1", "file_fake_1") not in client.vector_stores.files.deleted
+    assert "file_fake_1" not in client.files.deleted
+    # The partially uploaded new file must have been cleaned up
+    assert ("vs_fake_1", "file_fake_2") in client.vector_stores.files.deleted
+    assert "file_fake_2" in client.files.deleted
+
+    manifest_after = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
+    assert manifest_after["articles"][articles[0]["url"]] == old_record
+
+
+def test_sync_articles_accepts_vector_store_id_alias(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.setenv("VECTOR_STORE_ID", "vs_alias_123")
+    client = FakeOpenAI()
+
+    stats = syncer.sync_articles([_sample_articles()[0]], client=client, data_dir=tmp_path)
+    assert stats["vector_store_id"] == "vs_alias_123"
+    assert client.vector_stores.created == []
+
+
+def test_manifest_path_env_override_and_recovery_lifecycle(tmp_path, monkeypatch):
+    volume_dir = tmp_path / "fly_volume"
+    manifest_file = volume_dir / "manifest.json"
+    work_dir = tmp_path / "ephemeral_app_data"
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.setenv("VECTOR_STORE_ID", "vs_fly_123")
+    monkeypatch.setenv("DATA_DIR", str(work_dir))
+    monkeypatch.setenv("MANIFEST_PATH", str(manifest_file))
+    monkeypatch.delenv("REQUIRE_VOLUME_MOUNT", raising=False)
+
+    articles = _sample_articles()
+
+    # Test 1: First Run -> Added
+    client = FakeOpenAI()
+    stats1 = syncer.sync_articles(articles, client=client)
+    assert stats1["added"] == 2
+    assert stats1["updated"] == 0
+    assert stats1["skipped"] == 0
+    assert stats1["failed"] == 0
+    assert manifest_file.exists()
+
+    # Test 2: Second Run with unchanged content -> Skipped (0 uploads)
+    stats2 = syncer.sync_articles(articles, client=client)
+    assert stats2["added"] == 0
+    assert stats2["updated"] == 0
+    assert stats2["skipped"] == 2
+    assert stats2["failed"] == 0
+    assert len(client.files.uploaded) == 2
+
+    # Test 3: Updated Article -> upload new before detaching old; preserve underlying Files API object
+    updated = [dict(articles[0]), dict(articles[1])]
+    updated[0]["markdown"] += "\n\nUpdated on day 3."
+    stats3 = syncer.sync_articles(updated, client=client)
+    assert stats3["added"] == 0
+    assert stats3["updated"] == 1
+    assert stats3["skipped"] == 1
+    assert stats3["failed"] == 0
+    assert ("vs_fly_123", "file_fake_1") in client.vector_stores.files.deleted
+    assert "file_fake_1" not in client.files.deleted
+    assert len(client.files.uploaded) == 3
+
+    # Test 4: Failure Recovery -> failed new article does not corrupt manifest; rerun resumes cleanly
+    new_article = {
+        "id": "3",
+        "title": "New troubleshooting guide",
+        "url": "https://support.optisigns.com/hc/en-us/articles/3",
+        "updated_at": "2026-01-03T00:00:00Z",
+        "slug": "new-troubleshooting-guide-3",
+        "markdown": "Check HDMI cable and power adapter.",
+    }
+    client.vector_stores.files._calls = 0
+    client.vector_stores.files._fail_on_call = 1
+    with pytest.raises(RuntimeError, match="Simulated mid-run upload failure"):
+        syncer.sync_articles(updated + [new_article], client=client)
+
+    manifest_after_fail = json.loads(manifest_file.read_text(encoding="utf-8"))
+    assert new_article["url"] not in manifest_after_fail["articles"]
+
+    # Retry succeeds and adds only article 3 (no duplicates for 1 & 2)
+    client.vector_stores.files._fail_on_call = None
+    stats4 = syncer.sync_articles(updated + [new_article], client=client)
+    assert stats4["added"] == 1
+    assert stats4["updated"] == 0
+    assert stats4["skipped"] == 2
+    assert stats4["failed"] == 0
+
+
+def test_verify_persistent_storage_rejects_unmounted_path(tmp_path, monkeypatch):
+    fake_mount = tmp_path / "not_a_mount"
+    fake_mount.mkdir()
+    monkeypatch.setenv("REQUIRE_VOLUME_MOUNT", "true")
+    monkeypatch.setenv("VOLUME_MOUNT_PATH", str(fake_mount))
+    monkeypatch.setattr(syncer.os.path, "ismount", lambda _: False)
+
+    paths = syncer._paths()
+    with pytest.raises(RuntimeError, match="not mounted"):
+        syncer.verify_persistent_storage(paths)
+
+
+def test_sync_lock_blocks_concurrent_execution(tmp_path):
+    lock_file = tmp_path / ".sync.lock"
+    with syncer.sync_lock(lock_file):
+        with pytest.raises(RuntimeError, match="already running"):
+            with syncer.sync_lock(lock_file):
+                pass
+
+
+def test_save_last_run_writes_summary_json(tmp_path, monkeypatch):
+    monkeypatch.setenv("MANIFEST_PATH", str(tmp_path / "manifest.json"))
+    payload = {"status": "success", "added": 1, "updated": 0, "skipped": 2, "failed": 0}
+    syncer.save_last_run(payload)
+
+    last_run_file = tmp_path / "last_run.json"
+    assert last_run_file.exists()
+    assert json.loads(last_run_file.read_text(encoding="utf-8")) == payload

@@ -1,3 +1,5 @@
+from contextlib import contextmanager
+from datetime import datetime, timezone
 import hashlib
 import json
 import logging
@@ -8,18 +10,82 @@ from pathlib import Path
 
 from openai import OpenAI
 
+try:
+    import fcntl
+except ImportError:  # pragma: no cover - Windows fallback
+    fcntl = None
+
+try:
+    import msvcrt
+except ImportError:  # pragma: no cover - POSIX fallback
+    msvcrt = None
+
 SUPPORTED_PROVIDERS = ("openai", "gemini")
 GEMINI_EMBEDDING_MODEL = "models/gemini-embedding-2"
 
 
 def _paths(data_dir=None):
     base = Path(data_dir or os.getenv("DATA_DIR", "data"))
+    if data_dir is None and os.getenv("MANIFEST_PATH", "").strip():
+        manifest_path = Path(os.getenv("MANIFEST_PATH").strip())
+    else:
+        manifest_path = base / "manifest.json"
     return {
         "data_dir": base,
         "articles_dir": base / "articles",
         "chunks_dir": base / "chunks",
-        "manifest_path": base / "manifest.json",
+        "manifest_path": manifest_path,
+        "last_run_path": manifest_path.parent / "last_run.json",
+        "lock_path": manifest_path.parent / ".sync.lock",
     }
+
+
+def verify_persistent_storage(paths, data_dir=None):
+    require_mount = os.getenv("REQUIRE_VOLUME_MOUNT", "").strip().lower() in ("1", "true", "yes")
+    if require_mount and data_dir is None:
+        mount_path = Path(os.getenv("VOLUME_MOUNT_PATH", "").strip() or paths["manifest_path"].parent)
+        if not mount_path.exists() or not os.path.ismount(str(mount_path)):
+            raise RuntimeError(
+                f"Persistent volume is not mounted at {mount_path}. Refusing to run with ephemeral storage."
+            )
+    paths["manifest_path"].parent.mkdir(parents=True, exist_ok=True)
+
+
+@contextmanager
+def sync_lock(lock_path):
+    lock_path = Path(lock_path)
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(lock_path, "a+", encoding="utf-8") as fh:
+        if fcntl is not None:
+            try:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except (BlockingIOError, OSError) as exc:
+                raise RuntimeError(
+                    f"Another sync job is already running (lock held: {lock_path})."
+                ) from exc
+            try:
+                yield
+            finally:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+        elif msvcrt is not None:
+            fh.seek(0, os.SEEK_END)
+            if fh.tell() == 0:
+                fh.write("1")
+                fh.flush()
+            fh.seek(0)
+            try:
+                msvcrt.locking(fh.fileno(), msvcrt.LK_NBLCK, 1)
+            except OSError as exc:
+                raise RuntimeError(
+                    f"Another sync job is already running (lock held: {lock_path})."
+                ) from exc
+            try:
+                yield
+            finally:
+                fh.seek(0)
+                msvcrt.locking(fh.fileno(), msvcrt.LK_UNLCK, 1)
+        else:  # pragma: no cover - platform without flock/msvcrt
+            yield
 
 
 def sha256(text):
@@ -64,7 +130,13 @@ def _get_api_key(provider):
 
 
 def _get_env_store_id(provider):
-    return os.getenv(_store_env_var_name(provider), "").strip()
+    if provider == "gemini":
+        return os.getenv("GEMINI_FILE_SEARCH_STORE_NAME", "").strip()
+    return (
+        os.getenv("OPENAI_VECTOR_STORE_ID")
+        or os.getenv("VECTOR_STORE_ID")
+        or ""
+    ).strip()
 
 
 def _create_gemini_client(api_key):
@@ -158,17 +230,21 @@ def _empty_provider_state():
     return {"vector_store_id": "", "articles": {}}
 
 
+def _empty_manifest():
+    return {
+        "provider": "",
+        "vector_store_id": "",
+        "articles": {},
+        "providers": {name: _empty_provider_state() for name in SUPPORTED_PROVIDERS},
+    }
+
+
 def load_manifest(data_dir=None):
     manifest_path = _paths(data_dir)["manifest_path"]
     if not manifest_path.exists():
-        return {
-            "provider": "",
-            "vector_store_id": "",
-            "articles": {},
-            "providers": {name: _empty_provider_state() for name in SUPPORTED_PROVIDERS},
-        }
-
+        return _empty_manifest()
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+
     providers = manifest.setdefault("providers", {})
     for name in SUPPORTED_PROVIDERS:
         state = providers.setdefault(name, _empty_provider_state())
@@ -200,11 +276,20 @@ def get_stored_vector_store_id(provider, data_dir=None):
 
 def save_manifest(manifest, data_dir=None):
     paths = _paths(data_dir)
-    paths["data_dir"].mkdir(parents=True, exist_ok=True)
     manifest_path = paths["manifest_path"]
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
     temp = manifest_path.with_suffix(".tmp")
     temp.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     temp.replace(manifest_path)
+
+
+def save_last_run(summary, data_dir=None):
+    paths = _paths(data_dir)
+    last_run_path = paths["last_run_path"]
+    last_run_path.parent.mkdir(parents=True, exist_ok=True)
+    temp = last_run_path.with_suffix(".tmp")
+    temp.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    temp.replace(last_run_path)
 
 
 class _OpenAIStoreAdapter:
@@ -218,24 +303,35 @@ class _OpenAIStoreAdapter:
     def upload_chunk(self, store_id, chunk_path, chunk_name, article):
         with open(chunk_path, "rb") as fh:
             uploaded = self.client.files.create(file=fh, purpose="assistants")
-        attached = self.client.vector_stores.files.create_and_poll(
-            vector_store_id=store_id, file_id=uploaded.id
-        )
-        if attached.status != "completed":
-            raise RuntimeError(f"Indexing failed for {chunk_name}: {attached.status}")
+        try:
+            attached = self.client.vector_stores.files.create_and_poll(
+                vector_store_id=store_id, file_id=uploaded.id
+            )
+            if attached.status != "completed":
+                raise RuntimeError(f"Indexing failed for {chunk_name}: {attached.status}")
+        except Exception:
+            self.delete_file(store_id, uploaded.id, delete_underlying=True)
+            raise
         return uploaded.id
 
-    def delete_file(self, store_id, file_id):
+    def delete_file(self, store_id, file_id, delete_underlying=None):
         try:
             self.client.vector_stores.files.delete(
                 vector_store_id=store_id, file_id=file_id
             )
         except Exception as exc:
             logging.warning("Could not detach old vector file %s: %s", file_id, exc)
-        try:
-            self.client.files.delete(file_id)
-        except Exception as exc:
-            logging.warning("Could not delete old file %s: %s", file_id, exc)
+        if delete_underlying is None:
+            delete_underlying = os.getenv("DELETE_OPENAI_FILES", "").strip().lower() in (
+                "1",
+                "true",
+                "yes",
+            )
+        if delete_underlying:
+            try:
+                self.client.files.delete(file_id)
+            except Exception as exc:
+                logging.warning("Could not delete old file %s: %s", file_id, exc)
 
 
 def _is_retryable_gemini_error(exc):
@@ -461,109 +557,168 @@ def _mirror_active_state(manifest, provider, state):
     manifest["articles"] = state["articles"]
 
 
+def _utc_now_iso():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def sync_articles(articles, client=None, data_dir=None, provider=None):
     active_provider = resolve_provider(provider)
-    if client is None:
-        client = _create_client(active_provider)
-    adapter = _make_adapter(active_provider, client)
-
     paths = _paths(data_dir)
-    manifest = load_manifest(data_dir)
-    provider_state = manifest["providers"].setdefault(active_provider, _empty_provider_state())
-    old_articles = provider_state.setdefault("articles", {})
+    verify_persistent_storage(paths, data_dir=data_dir)
 
-    store_id = (
-        _get_env_store_id(active_provider)
-        or (provider_state.get("vector_store_id") or "").strip()
-    )
-    if not store_id:
-        store_id = adapter.create_store("OptiBot Support Knowledge Base")
-        logging.info("Created %s store: %s", active_provider, store_id)
-        if data_dir is None:
-            os.environ[_store_env_var_name(active_provider)] = store_id
-            _persist_env_store_id(active_provider, store_id)
+    with sync_lock(paths["lock_path"]):
+        if client is None:
+            client = _create_client(active_provider)
+        adapter = _make_adapter(active_provider, client)
 
-    provider_state["vector_store_id"] = store_id
-    _mirror_active_state(manifest, active_provider, provider_state)
-    save_manifest(manifest, data_dir)
+        manifest = load_manifest(data_dir)
+        provider_state = manifest["providers"].setdefault(active_provider, _empty_provider_state())
+        old_articles = provider_state.setdefault("articles", {})
 
-    stats = {
-        "provider": active_provider,
-        "added": 0,
-        "updated": 0,
-        "skipped": 0,
-        "deleted": 0,
-        "files_embedded": 0,
-        "chunks_embedded": 0,
-        "vector_store_id": store_id,
-    }
+        store_id = (
+            _get_env_store_id(active_provider)
+            or (provider_state.get("vector_store_id") or "").strip()
+        )
+        created_store = False
+        if not store_id:
+            store_id = adapter.create_store("OptiBot Support Knowledge Base")
+            created_store = True
+            logging.info("Created %s store: %s", active_provider, store_id)
+            if data_dir is None:
+                os.environ[_store_env_var_name(active_provider)] = store_id
+                _persist_env_store_id(active_provider, store_id)
 
-    current_urls = {article["url"] for article in articles}
-    for article in articles:
-        url = article["url"]
-        article_content = write_article(article, paths["articles_dir"])
-        digest = sha256(article_content)
-        old = old_articles.get(url)
-
-        if old and old.get("sha256") == digest:
-            stats["skipped"] += 1
-            continue
-
-        status = "updated" if old else "added"
-        if old:
-            for old_file_id in old.get("file_ids", []):
-                adapter.delete_file(store_id, old_file_id)
-            if paths["chunks_dir"].exists():
-                for stale_chunk in paths["chunks_dir"].glob(f"{old.get('slug', '')}__chunk_*.md"):
-                    stale_chunk.unlink()
-
-        # Chunk only the cleaned body so Chunk 1 does not duplicate title/URL headers.
-        chunks = split_into_chunks(article["markdown"].strip())
-        if not chunks:
-            stats["skipped"] += 1
-            continue
-
-        new_file_ids = []
-        paths["chunks_dir"].mkdir(parents=True, exist_ok=True)
-        for index, chunk in enumerate(chunks, start=1):
-            chunk_name = f"{article['slug']}__chunk_{index:03d}.md"
-            chunk_path = paths["chunks_dir"] / chunk_name
-            chunk_path.write_text(
-                f"# {article['title']}\n\n"
-                f"Article URL: {url}\n\n"
-                f"Chunk: {index}/{len(chunks)}\n\n"
-                f"{chunk}\n",
-                encoding="utf-8",
-            )
-            file_id = adapter.upload_chunk(store_id, chunk_path, chunk_name, article)
-            new_file_ids.append(file_id)
-            stats["chunks_embedded"] += 1
-
-        old_articles[url] = {
-            "sha256": digest,
-            "title": article["title"],
-            "slug": article["slug"],
-            "file_ids": new_file_ids,
-            "chunk_count": len(chunks),
-        }
-        stats[status] += 1
-        stats["files_embedded"] += 1
+        needs_initial_save = (
+            created_store
+            or provider_state.get("vector_store_id") != store_id
+            or manifest.get("provider") != active_provider
+        )
+        provider_state["vector_store_id"] = store_id
         _mirror_active_state(manifest, active_provider, provider_state)
-        save_manifest(manifest, data_dir)
-        logging.info("%s | %s | chunks=%d", status.upper(), article["title"], len(chunks))
+        if needs_initial_save:
+            save_manifest(manifest, data_dir)
 
-    max_articles = int(os.getenv("MAX_ARTICLES", "1000"))
-    if len(articles) < max_articles:
-        stale_urls = [u for u in list(old_articles.keys()) if u not in current_urls]
-        for stale_url in stale_urls:
-            stale_record = old_articles.pop(stale_url)
-            for old_file_id in stale_record.get("file_ids", []):
-                adapter.delete_file(store_id, old_file_id)
-            _remove_local_files(stale_record.get("slug", ""), paths)
-            stats["deleted"] += 1
+        stats = {
+            "provider": active_provider,
+            "added": 0,
+            "updated": 0,
+            "skipped": 0,
+            "deleted": 0,
+            "failed": 0,
+            "files_embedded": 0,
+            "chunks_embedded": 0,
+            "vector_store_id": store_id,
+        }
+
+        current_urls = {article["url"] for article in articles}
+        new_items = []
+        updated_items = []
+        unchanged_items = []
+
+        for article in articles:
+            url = article["url"]
+            article_content = write_article(article, paths["articles_dir"])
+            digest = sha256(article_content)
+            old = old_articles.get(url)
+            if old and old.get("sha256") == digest:
+                unchanged_items.append(article)
+            elif old:
+                updated_items.append((article, digest, old))
+            else:
+                new_items.append((article, digest, None))
+
+        stats["skipped"] = len(unchanged_items)
+        logging.info("Added articles: %d", len(new_items))
+        logging.info("Updated articles: %d", len(updated_items))
+        logging.info("Skipped articles: %d", len(unchanged_items))
+
+        def _process_item(article, digest, old, status):
+            url = article["url"]
+            # Chunk only the cleaned body so Chunk 1 does not duplicate title/URL headers.
+            chunks = split_into_chunks(article["markdown"].strip())
+            if not chunks:
+                stats["skipped"] += 1
+                return
+
+            new_file_ids = []
+            new_chunk_names = set()
+            paths["chunks_dir"].mkdir(parents=True, exist_ok=True)
+            try:
+                logging.info("Waiting for indexing...")
+                for index, chunk in enumerate(chunks, start=1):
+                    chunk_name = f"{article['slug']}__chunk_{index:03d}.md"
+                    chunk_path = paths["chunks_dir"] / chunk_name
+                    chunk_path.write_text(
+                        f"# {article['title']}\n\n"
+                        f"Article URL: {url}\n\n"
+                        f"Chunk: {index}/{len(chunks)}\n\n"
+                        f"{chunk}\n",
+                        encoding="utf-8",
+                    )
+                    file_id = adapter.upload_chunk(store_id, chunk_path, chunk_name, article)
+                    new_file_ids.append(file_id)
+                    new_chunk_names.add(chunk_name)
+            except Exception:
+                for uploaded_id in new_file_ids:
+                    if isinstance(adapter, _OpenAIStoreAdapter):
+                        adapter.delete_file(store_id, uploaded_id, delete_underlying=True)
+                    else:
+                        adapter.delete_file(store_id, uploaded_id)
+                stats["failed"] += 1
+                logging.exception("Failed syncing article %s (%s)", article["title"], url)
+                raise
+
+            old_file_ids = list(old.get("file_ids", [])) if old else []
+            old_slug = old.get("slug", "") if old else ""
+
+            old_articles[url] = {
+                "url": url,
+                "sha256": digest,
+                "title": article["title"],
+                "slug": article["slug"],
+                "status": "synced",
+                "last_synced_at": _utc_now_iso(),
+                "file_ids": new_file_ids,
+                "chunk_count": len(chunks),
+            }
+            stats[status] += 1
+            stats["files_embedded"] += 1
+            stats["chunks_embedded"] += len(new_file_ids)
             _mirror_active_state(manifest, active_provider, provider_state)
             save_manifest(manifest, data_dir)
-            logging.info("DELETED | %s", stale_record.get("title", stale_url))
 
-    logging.info("Provider=%s | Store ID: %s", active_provider, store_id)
-    return stats
+            # Detach previous Vector Store links only after replacement chunks are indexed and checkpointed.
+            for old_file_id in old_file_ids:
+                adapter.delete_file(store_id, old_file_id)
+            if old_slug and paths["chunks_dir"].exists():
+                for stale_chunk in paths["chunks_dir"].glob(f"{old_slug}__chunk_*.md"):
+                    if stale_chunk.name not in new_chunk_names:
+                        stale_chunk.unlink()
+
+            logging.info("%s | %s | chunks=%d", status.upper(), article["title"], len(chunks))
+
+        if new_items:
+            logging.info("Uploading new articles...")
+            for article, digest, old in new_items:
+                _process_item(article, digest, old, "added")
+
+        if updated_items:
+            logging.info("Updating changed articles...")
+            for article, digest, old in updated_items:
+                _process_item(article, digest, old, "updated")
+
+        max_articles = int(os.getenv("MAX_ARTICLES", "1000"))
+        if len(articles) < max_articles:
+            stale_urls = [u for u in list(old_articles.keys()) if u not in current_urls]
+            for stale_url in stale_urls:
+                stale_record = old_articles.pop(stale_url)
+                for old_file_id in stale_record.get("file_ids", []):
+                    adapter.delete_file(store_id, old_file_id)
+                _remove_local_files(stale_record.get("slug", ""), paths)
+                stats["deleted"] += 1
+                _mirror_active_state(manifest, active_provider, provider_state)
+                save_manifest(manifest, data_dir)
+                logging.info("DELETED | %s", stale_record.get("title", stale_url))
+
+        logging.info("Provider=%s | Store ID: %s", active_provider, store_id)
+        return stats

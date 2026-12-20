@@ -51,7 +51,7 @@ def test_ask_assistant_reads_vector_store_id_from_manifest_and_api_key_fallback(
     assert captured["kwargs"]["tools"][0]["vector_store_ids"] == ["vs_from_manifest"]
 
 
-def test_main_defaults_to_sync(monkeypatch):
+def test_main_defaults_to_sync(tmp_path, monkeypatch):
     articles = [{"id": str(i), "title": f"A{i}", "url": f"https://ex/{i}", "slug": f"a-{i}", "markdown": "body"} for i in range(30)]
     mock_sync = MagicMock(return_value={
         "added": 30,
@@ -62,6 +62,7 @@ def test_main_defaults_to_sync(monkeypatch):
         "chunks_embedded": 30,
         "vector_store_id": "vs_123",
     })
+    monkeypatch.setenv("MANIFEST_PATH", str(tmp_path / "manifest.json"))
     monkeypatch.setenv("MIN_ARTICLES", "30")
     monkeypatch.setattr(main, "scrape_articles", lambda: articles)
     monkeypatch.setattr(main, "sync_articles", mock_sync)
@@ -84,7 +85,8 @@ def test_main_scrape_command_writes_without_sync(monkeypatch):
     mock_sync.assert_not_called()
 
 
-def test_main_fails_when_below_min_articles(monkeypatch):
+def test_main_fails_when_below_min_articles(tmp_path, monkeypatch):
+    monkeypatch.setenv("MANIFEST_PATH", str(tmp_path / "manifest.json"))
     monkeypatch.setenv("MIN_ARTICLES", "30")
     monkeypatch.setattr(main, "scrape_articles", lambda: [])
 
@@ -138,3 +140,80 @@ def test_ask_assistant_gemini_uses_interactions_api_and_file_search(tmp_path, mo
         "type": "file_search",
         "file_search_store_names": ["fileSearchStores/demo-store"],
     }]
+
+
+def test_main_logs_required_summary_format(tmp_path, monkeypatch, caplog):
+    articles = [
+        {"id": str(i), "title": f"A{i}", "url": f"https://ex/{i}", "slug": f"a-{i}", "markdown": "body"}
+        for i in range(30)
+    ]
+    manifest_file = tmp_path / "manifest.json"
+    monkeypatch.setenv("MANIFEST_PATH", str(manifest_file))
+    monkeypatch.setenv("MIN_ARTICLES", "30")
+    monkeypatch.setattr(main, "scrape_articles", lambda: articles)
+    monkeypatch.setattr(
+        main,
+        "sync_articles",
+        lambda _: {
+            "provider": "openai",
+            "added": 1,
+            "updated": 2,
+            "skipped": 27,
+            "deleted": 0,
+            "failed": 0,
+            "files_embedded": 3,
+            "chunks_embedded": 3,
+            "vector_store_id": "vs_test",
+        },
+    )
+
+    with caplog.at_level("INFO"):
+        main.main([])
+
+    text = caplog.text
+    assert "========== OPTIBOT DAILY SYNC ==========" in text
+    assert "Scraped articles: 30" in text
+    assert "========== SYNC SUMMARY ==========" in text
+    assert "Added: 1" in text
+    assert "Updated: 2" in text
+    assert "Skipped: 27" in text
+    assert "Failed: 0" in text
+    assert "Job completed successfully." in text
+
+    last_run_path = tmp_path / "last_run.json"
+    assert last_run_path.exists()
+    last_run = json.loads(last_run_path.read_text(encoding="utf-8"))
+    assert last_run["status"] == "success"
+    assert last_run["scraped"] == 30
+    assert last_run["added"] == 1
+    assert last_run["updated"] == 2
+    assert last_run["skipped"] == 27
+    assert last_run["failed"] == 0
+
+
+def test_main_raises_when_sync_reports_failures(tmp_path, monkeypatch):
+    articles = [
+        {"id": str(i), "title": f"A{i}", "url": f"https://ex/{i}", "slug": f"a-{i}", "markdown": "body"}
+        for i in range(30)
+    ]
+    monkeypatch.setenv("MANIFEST_PATH", str(tmp_path / "manifest.json"))
+    monkeypatch.setenv("MIN_ARTICLES", "30")
+    monkeypatch.setattr(main, "scrape_articles", lambda: articles)
+    monkeypatch.setattr(
+        main,
+        "sync_articles",
+        lambda _: {
+            "provider": "openai",
+            "added": 29,
+            "updated": 0,
+            "skipped": 0,
+            "deleted": 0,
+            "failed": 1,
+            "files_embedded": 29,
+            "chunks_embedded": 29,
+            "vector_store_id": "vs_test",
+        },
+    )
+
+    with pytest.raises(RuntimeError, match="1 failed article"):
+        main.main([])

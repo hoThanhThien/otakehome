@@ -1,5 +1,4 @@
-# OptiBot Mini-Clone
-
+# otakehome
 Python pipeline that scrapes OptiSigns Help Center articles, converts them to clean Markdown, chunks and uploads deltas via API to **Google Gemini File Search Store** (free tier) or **OpenAI Vector Store**, and answers questions with the verbatim OptiBot system prompt.
 
 ## Setup

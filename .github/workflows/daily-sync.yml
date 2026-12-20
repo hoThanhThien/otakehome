@@ -1,0 +1,55 @@
+name: OptiBot Daily Sync (Fly.io)
+
+on:
+  schedule:
+    # 02:00 UTC = 09:00 Asia/Ho_Chi_Minh (UTC+7)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: optibot-daily-sync
+  cancel-in-progress: false
+
+jobs:
+  run-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      FLY_APP_NAME: ${{ vars.FLY_APP_NAME }}
+      FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+
+    steps:
+      - name: Setup flyctl
+        uses: superfly/flyctl-actions/setup-flyctl@master
+
+      - name: Validate configuration
+        run: |
+          if [ -z "$FLY_APP_NAME" ]; then
+            echo "Missing repository variable FLY_APP_NAME"
+            exit 1
+          fi
+          if [ -z "$FLY_API_TOKEN" ]; then
+            echo "Missing repository secret FLY_API_TOKEN"
+            exit 1
+          fi
+
+      - name: Start Fly Machine and wait for completion
+        run: |
+          set -euo pipefail
+          MACHINE_ID=$(flyctl machines list -a "$FLY_APP_NAME" --json | jq -r '.[0].id // empty')
+          if [ -z "$MACHINE_ID" ]; then
+            echo "No Fly Machine found in app $FLY_APP_NAME"
+            exit 1
+          fi
+          echo "Starting Fly Machine: $MACHINE_ID"
+          flyctl machine start "$MACHINE_ID" -a "$FLY_APP_NAME"
+          echo "Waiting for Machine $MACHINE_ID to stop..."
+          flyctl machine wait "$MACHINE_ID" --state stopped --timeout 1800 -a "$FLY_APP_NAME"
+          echo "Checking exit code from Machine events..."
+          LAST_EVENT=$(flyctl machines list -a "$FLY_APP_NAME" --json | jq -r '.[0].events // [] | map(select(.type == "exit")) | last | .request.exit_event.exit_code // "unknown"')
+          echo "Last exit code: $LAST_EVENT"
+          flyctl logs -a "$FLY_APP_NAME" --no-tail || true
+          if [ "$LAST_EVENT" != "0" ]; then
+            echo "Sync job failed or exit code was not 0 (got: $LAST_EVENT)"
+            exit 1
+          fi
