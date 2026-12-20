@@ -1,16 +1,19 @@
-# Fly.io configuration for OptiBot Daily Scraper Worker (non-web, exit-after-run)
-# NOTE: Replace `app` with your unique Fly.io app name before deploying.
+# Fly.io configuration for OptiBot Daily Sync (status dashboard + daily sync volume)
 app = "optibot-daily-sync-thien"
 primary_region = "sin"
 
 [build]
   dockerfile = "Dockerfile"
 
+[processes]
+  app = "status_server.py"
+
 [env]
   AI_PROVIDER = "openai"
   OPENAI_MODEL = "gpt-4.1-mini"
   DATA_DIR = "/data"
   MANIFEST_PATH = "/data/manifest.json"
+  LOG_FILE = "/data/run.log"
   REQUIRE_VOLUME_MOUNT = "true"
   DELETE_OPENAI_FILES = "false"
   MIN_ARTICLES = "30"
@@ -22,8 +25,20 @@ primary_region = "sin"
   destination = "/data"
   initial_size = "1gb"
 
-[[restart]]
-  policy = "never"
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "10s"
+    method = "GET"
+    path = "/health"
 
 [[vm]]
   cpu_kind = "shared"

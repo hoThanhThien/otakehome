@@ -21,14 +21,15 @@ from syncer import (  # noqa: E402
 
 
 def configure_logging():
-    Path("logs").mkdir(exist_ok=True)
+    log_path = Path(os.getenv("LOG_FILE", "logs/run.log"))
+    log_path.parent.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(
         level=os.getenv("LOG_LEVEL", "INFO"),
         format="%(asctime)s [%(levelname)s] %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
         handlers=[
             logging.StreamHandler(sys.stdout),
-            logging.FileHandler("logs/run.log", encoding="utf-8"),
+            logging.FileHandler(str(log_path), encoding="utf-8"),
         ],
     )
     logging.getLogger("httpx").setLevel(logging.WARNING)

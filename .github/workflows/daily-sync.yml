@@ -33,7 +33,7 @@ jobs:
             exit 1
           fi
 
-      - name: Start Fly Machine and wait for completion
+      - name: Run daily sync on Fly Machine
         run: |
           set -euo pipefail
           MACHINE_ID=$(flyctl machines list -a "$FLY_APP_NAME" --json | jq -r '.[0].id // empty')
@@ -43,14 +43,16 @@ jobs:
           fi
           echo "Starting Fly Machine: $MACHINE_ID"
           flyctl machine start "$MACHINE_ID" -a "$FLY_APP_NAME"
-          echo "Waiting for Machine $MACHINE_ID to stop..."
-          flyctl machine wait "$MACHINE_ID" --state stopped --timeout 1800 -a "$FLY_APP_NAME"
-          echo "Checking exit code from Machine events..."
-          # Fly.io omits exit_code (Go omitempty) when the process exits normally with code 0.
-          LAST_EVENT=$(flyctl machines list -a "$FLY_APP_NAME" --json | jq -r '.[0].events // [] | map(select(.type == "exit")) | last | if . == null then "unknown" else (.request.exit_event.exit_code // 0) end')
-          echo "Last exit code: $LAST_EVENT"
-          flyctl logs -a "$FLY_APP_NAME" --no-tail || true
-          if [ "$LAST_EVENT" != "0" ]; then
-            echo "Sync job failed or exit code was not 0 (got: $LAST_EVENT)"
-            exit 1
+          flyctl machine wait "$MACHINE_ID" --state started --wait-timeout 120s -a "$FLY_APP_NAME"
+
+          SYNC_STATUS=0
+          flyctl ssh console -a "$FLY_APP_NAME" --machine "$MACHINE_ID" -C "python main.py" || SYNC_STATUS=$?
+
+          echo "Stopping Fly Machine to keep costs minimal..."
+          flyctl machine stop "$MACHINE_ID" -a "$FLY_APP_NAME" || true
+
+          if [ "$SYNC_STATUS" -ne 0 ]; then
+            echo "Sync job failed with exit code $SYNC_STATUS"
+            exit "$SYNC_STATUS"
           fi
+          echo "Daily sync completed successfully."
