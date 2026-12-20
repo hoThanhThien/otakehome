@@ -217,3 +217,236 @@ def test_main_raises_when_sync_reports_failures(tmp_path, monkeypatch):
 
     with pytest.raises(RuntimeError, match="1 failed article"):
         main.main([])
+
+
+def test_parse_prompt_constraints_reads_prompt_and_env_overrides(monkeypatch):
+    monkeypatch.delenv("OPTIBOT_MAX_BULLETS", raising=False)
+    monkeypatch.delenv("OPTIBOT_MAX_CITATIONS", raising=False)
+
+    assert assistant.parse_prompt_constraints(assistant.SYSTEM_PROMPT) == (5, 3, "Article URL:")
+
+    custom_prompt = (
+        "You are a docs bot.\n"
+        "• Max 4 bullet points; else link to the doc.\n"
+        '• Cite up to 2 "Source Link:" lines per reply.'
+    )
+    assert assistant.parse_prompt_constraints(custom_prompt) == (4, 2, "Source Link:")
+
+    monkeypatch.setenv("OPTIBOT_MAX_BULLETS", "2")
+    monkeypatch.setenv("OPTIBOT_MAX_CITATIONS", "1")
+    assert assistant.parse_prompt_constraints(assistant.SYSTEM_PROMPT) == (2, 1, "Article URL:")
+
+
+def test_extract_file_search_urls_sorts_by_score_and_handles_objects_and_dicts():
+    response = SimpleNamespace(
+        output=[
+            SimpleNamespace(type="message", content=[]),
+            SimpleNamespace(
+                type="file_search_call",
+                results=[
+                    SimpleNamespace(
+                        score=0.45,
+                        text="# Low\n\nArticle URL: https://support.optisigns.com/hc/en-us/articles/111-low",
+                        attributes=None,
+                    ),
+                    {
+                        "score": 0.92,
+                        "text": "# High\n\nArticle URL: https://support.optisigns.com/hc/en-us/articles/222-high).",
+                        "attributes": {"article_url": "https://support.optisigns.com/hc/en-us/articles/333-attr"},
+                    },
+                    SimpleNamespace(
+                        score=0.92,
+                        text="# Tie\n\nArticle URL: https://support.optisigns.com/hc/en-us/articles/222-high",
+                        attributes={},
+                    ),
+                    {
+                        "score": None,
+                        "text": "# No score\n\nArticle URL: https://support.optisigns.com/hc/en-us/articles/444-none",
+                        "attributes": {"title": "Ignored"},
+                    },
+                ],
+            ),
+        ]
+    )
+
+    urls = assistant.extract_file_search_urls(response)
+    assert urls == [
+        "https://support.optisigns.com/hc/en-us/articles/222-high",
+        "https://support.optisigns.com/hc/en-us/articles/333-attr",
+        "https://support.optisigns.com/hc/en-us/articles/111-low",
+        "https://support.optisigns.com/hc/en-us/articles/444-none",
+    ]
+
+
+def test_enforce_response_format_condenses_youtube_playlist_and_picks_doc_url():
+    raw = (
+        "To add a YouTube video as a playlist in OptiSigns, follow these steps:\n\n"
+        "1. Ensure your screens are set up and paired with OptiSigns.\n\n"
+        "2. Log in to the OptiSigns portal at https://app.optisigns.com/.\n\n"
+        "3. Navigate to **Files/Assets**, then click on **Apps**.\n\n"
+        "4. Select the **YouTube Playlist** app.\n\n"
+        "5. Enter the required details:\n"
+        "- **Name**: A name for your playlist asset.\n"
+        "- **URL**: Paste the YouTube Playlist link here.\n"
+        "- Optionally, toggle Caption and Shuffle if desired.\n\n"
+        "6. Click **Save** to create the YouTube playlist asset.\n\n"
+        "7. Assign this new YouTube playlist asset to your screens.\n\n"
+        "For additional details, see the related OptiSigns documentation here: "
+        "https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns"
+    )
+    retrieved = [
+        "https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns"
+    ]
+
+    formatted = assistant.enforce_response_format(raw, retrieved_urls=retrieved)
+
+    list_lines = [line for line in formatted.splitlines() if line.startswith(("- ", "* ", "• ")) or (len(line) > 2 and line[0].isdigit() and line[1] in ".)")]
+    assert len(list_lines) == 5
+    assert all(line.startswith("- ") for line in list_lines)
+    assert "Enter the required details: **Name**: A name for your playlist asset.; **URL**: Paste the YouTube Playlist link here.; Optionally, toggle Caption and Shuffle if desired." in formatted
+    assert ": ;" not in formatted
+    assert "For additional details, see" not in formatted
+    assert "Article URL: https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns" in formatted
+    assert "Article URL: https://app.optisigns.com/" not in formatted
+
+
+def test_enforce_response_format_trims_excess_citations_and_never_fabricates_url():
+    excess = (
+        "Summary of docs:\n"
+        "- Point one\n"
+        "- Point two\n\n"
+        "Article URL: https://docs.example.com/1\n"
+        "Article URL: https://docs.example.com/2\n"
+        "Article URL: https://docs.example.com/3\n"
+        "Article URL: https://docs.example.com/4"
+    )
+    trimmed = assistant.enforce_response_format(excess)
+    article_url_lines = [line for line in trimmed.splitlines() if line.startswith("Article URL:")]
+    assert article_url_lines == [
+        "Article URL: https://docs.example.com/1",
+        "Article URL: https://docs.example.com/2",
+        "Article URL: https://docs.example.com/3",
+    ]
+
+    no_url_text = "I could not find that in the uploaded documents."
+    assert assistant.enforce_response_format(no_url_text) == no_url_text
+    assert "Article URL:" not in assistant.enforce_response_format(no_url_text)
+
+
+def test_ask_assistant_rewrites_when_over_bullet_limit(tmp_path, monkeypatch):
+    monkeypatch.setenv("OPENAI_VECTOR_STORE_ID", "vs_rewrite")
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-test")
+    monkeypatch.delenv("OPENAI_MODEL", raising=False)
+    monkeypatch.delenv("AI_PROVIDER", raising=False)
+
+    doc_url = "https://support.optisigns.com/hc/en-us/articles/360059386254-yt"
+    first_output = "\n".join([
+        "1. Step one",
+        "2. Step two",
+        "3. Step three",
+        "4. Step four",
+        "5. Step five",
+        "6. Step six",
+    ])
+    rewritten_output = (
+        "- Set up and pair your screen, then open Files/Assets -> Apps.\n"
+        "- Choose YouTube Playlist, enter Name and URL, and save.\n"
+        "- Assign the playlist asset to your screen.\n\n"
+        f"Article URL: {doc_url}"
+    )
+
+    calls = []
+
+    class DummyResponses:
+        def create(self, **kwargs):
+            calls.append(kwargs)
+            if len(calls) == 1:
+                return SimpleNamespace(
+                    output_text=first_output,
+                    output=[
+                        SimpleNamespace(
+                            type="file_search_call",
+                            results=[SimpleNamespace(score=0.9, text=f"Article URL: {doc_url}", attributes={})],
+                        )
+                    ],
+                )
+            return SimpleNamespace(output_text=rewritten_output, output=[])
+
+    client = SimpleNamespace(responses=DummyResponses())
+    result = assistant.ask_assistant("How do I add a YouTube video?", client=client, data_dir=tmp_path)
+
+    assert len(calls) == 2
+    assert calls[0]["model"] == "gpt-4.1-mini"
+    assert "tools" in calls[0]
+    assert calls[1]["model"] == "gpt-4.1-mini"
+    assert "tools" not in calls[1]
+    assert assistant._count_list_items(result) == 3
+    assert f"Article URL: {doc_url}" in result
+
+
+def test_ask_assistant_falls_back_to_deterministic_guardrail_on_rewrite_failure(tmp_path, monkeypatch):
+    monkeypatch.setenv("OPENAI_VECTOR_STORE_ID", "vs_fallback")
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-test")
+    monkeypatch.delenv("AI_PROVIDER", raising=False)
+
+    doc_url = "https://support.optisigns.com/hc/en-us/articles/999-fallback"
+    long_output = "\n".join(f"{i}. Step {i}" for i in range(1, 8))
+
+    calls = []
+
+    class DummyResponses:
+        def create(self, **kwargs):
+            calls.append(kwargs)
+            if len(calls) == 1:
+                return SimpleNamespace(
+                    output_text=long_output,
+                    output=[
+                        SimpleNamespace(
+                            type="file_search_call",
+                            results=[SimpleNamespace(score=0.8, text=f"Article URL: {doc_url}", attributes={})],
+                        )
+                    ],
+                )
+            raise RuntimeError("transient rewrite error")
+
+    client = SimpleNamespace(responses=DummyResponses())
+    result = assistant.ask_assistant("How do I configure it?", client=client, data_dir=tmp_path)
+
+    assert len(calls) == 2
+    assert assistant._count_list_items(result) == 5
+    assert f"Article URL: {doc_url}" in result
+
+
+def test_ask_assistant_appends_missing_article_url_without_second_call(tmp_path, monkeypatch):
+    monkeypatch.setenv("OPENAI_VECTOR_STORE_ID", "vs_cite_only")
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-test")
+    monkeypatch.delenv("AI_PROVIDER", raising=False)
+
+    doc_url = "https://support.optisigns.com/hc/en-us/articles/555-cite"
+    short_output = (
+        "- Open Files/Assets -> Apps.\n"
+        "- Select YouTube Playlist and enter your URL.\n"
+        "- Save and assign to a screen."
+    )
+
+    calls = []
+
+    class DummyResponses:
+        def create(self, **kwargs):
+            calls.append(kwargs)
+            return SimpleNamespace(
+                output_text=short_output,
+                output=[
+                    SimpleNamespace(
+                        type="file_search_call",
+                        results=[SimpleNamespace(score=0.95, text=f"Article URL: {doc_url}", attributes={})],
+                    )
+                ],
+            )
+
+    client = SimpleNamespace(responses=DummyResponses())
+    result = assistant.ask_assistant("How do I add a playlist?", client=client, data_dir=tmp_path)
+
+    assert len(calls) == 1
+    assert assistant._count_list_items(result) == 3
+    assert result.endswith(f"Article URL: {doc_url}")
