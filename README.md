@@ -1,4 +1,4 @@
-# OptiBot Mini-Clone
+# Mini-Clone
 
 Python pipeline that scrapes OptiSigns Help Center articles (`scraper.py`) into clean Markdown, chunks and syncs SHA-256 deltas to **OpenAI Vector Store** (or Gemini File Search Store), and answers questions with the verbatim OptiBot prompt (`assistant.py`).
 
