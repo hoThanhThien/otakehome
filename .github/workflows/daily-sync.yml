@@ -5,6 +5,12 @@ on:
     # 02:00 UTC = 09:00 Asia/Ho_Chi_Minh (UTC+7)
     - cron: "0 2 * * *"
   workflow_dispatch:
+    inputs:
+      max_articles:
+        description: "Optional MAX_ARTICLES override for smoke tests (leave empty for full sync)"
+        required: false
+        default: ""
+        type: string
 
 concurrency:
   group: optibot-daily-sync
@@ -13,10 +19,11 @@ concurrency:
 jobs:
   run-sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 90
     env:
       FLY_APP_NAME: ${{ vars.FLY_APP_NAME }}
       FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+      MAX_ARTICLES_OVERRIDE: ${{ inputs.max_articles || '' }}
 
     steps:
       - name: Setup flyctl
@@ -32,6 +39,10 @@ jobs:
             echo "Missing repository secret FLY_API_TOKEN"
             exit 1
           fi
+          if [ -n "$MAX_ARTICLES_OVERRIDE" ] && ! [[ "$MAX_ARTICLES_OVERRIDE" =~ ^[0-9]+$ ]]; then
+            echo "Invalid max_articles input: must be a positive integer"
+            exit 1
+          fi
 
       - name: Run daily sync on Fly Machine
         run: |
@@ -41,13 +52,40 @@ jobs:
             echo "No Fly Machine found in app $FLY_APP_NAME"
             exit 1
           fi
+
           echo "Starting Fly Machine: $MACHINE_ID"
           flyctl machine start "$MACHINE_ID" -a "$FLY_APP_NAME"
           flyctl machine wait "$MACHINE_ID" --state started --wait-timeout 120s -a "$FLY_APP_NAME"
 
-          SYNC_STATUS=0
-          flyctl ssh console -a "$FLY_APP_NAME" --machine "$MACHINE_ID" -C "python main.py" || SYNC_STATUS=$?
+          # Keep Fly Proxy from auto-stopping the Machine during long SSH sync jobs.
+          KEEPALIVE_PID=""
+          cleanup_keepalive() {
+            if [ -n "$KEEPALIVE_PID" ]; then
+              kill "$KEEPALIVE_PID" 2>/dev/null || true
+              wait "$KEEPALIVE_PID" 2>/dev/null || true
+              KEEPALIVE_PID=""
+            fi
+          }
+          trap cleanup_keepalive EXIT
 
+          (
+            while true; do
+              curl -fsS --max-time 10 "https://${FLY_APP_NAME}.fly.dev/health" >/dev/null || true
+              sleep 45
+            done
+          ) &
+          KEEPALIVE_PID=$!
+
+          REMOTE_CMD="python main.py"
+          if [ -n "$MAX_ARTICLES_OVERRIDE" ]; then
+            REMOTE_CMD="env MAX_ARTICLES=${MAX_ARTICLES_OVERRIDE} python main.py"
+          fi
+          echo "Executing: $REMOTE_CMD"
+
+          SYNC_STATUS=0
+          flyctl ssh console -a "$FLY_APP_NAME" --machine "$MACHINE_ID" -C "$REMOTE_CMD" || SYNC_STATUS=$?
+
+          cleanup_keepalive
           echo "Stopping Fly Machine to keep costs minimal..."
           flyctl machine stop "$MACHINE_ID" -a "$FLY_APP_NAME" || true
 

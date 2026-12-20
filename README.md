@@ -20,7 +20,7 @@ Key variables in `.env` (never committed; see [.env.sample](.env.sample)):
 python main.py scrape                                          # Scrape >=30 articles (no LLM key needed)
 python main.py                                                 # Scrape + delta sync, exit 0 on success
 python main.py ask --question "How do I add a YouTube video?"  # Query assistant with citations
-pytest -v                                                      # Run unit tests (40 tests)
+pytest -v                                                      # Run unit tests (42 tests)
 ```
 
 ## Run with Docker
