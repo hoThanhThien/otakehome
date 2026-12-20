@@ -78,10 +78,111 @@ def test_status_server_http_endpoints(tmp_path):
             assert "OptiBot Daily Sync" in body
             assert "SUCCESS" in body
             assert "Job completed successfully." in body
+            assert 'id="chat-form"' in body
+            assert "/ask" in body
 
         with pytest.raises(urllib.error.HTTPError) as exc_info:
             urllib.request.urlopen(f"{base}/missing")
         assert exc_info.value.code == 404
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def _post_json(url, payload, headers=None):
+    data = json.dumps(payload).encode("utf-8")
+    req_headers = {"Content-Type": "application/json"}
+    if headers:
+        req_headers.update(headers)
+    req = urllib.request.Request(url, data=data, headers=req_headers, method="POST")
+    return urllib.request.urlopen(req)
+
+
+def test_ask_endpoint_validation_and_rate_limiting(tmp_path):
+    limiter = status_server.RateLimiter(max_requests=2, window_seconds=3600, global_daily_limit=10)
+    calls = []
+
+    def fake_ask(q):
+        calls.append(q)
+        return f"Answer for: {q}\nArticle URL: https://support.optisigns.com/hc/en-us/articles/1"
+
+    server = status_server.create_server(
+        host="127.0.0.1",
+        port=0,
+        data_dir=tmp_path,
+        log_file=tmp_path / "run.log",
+        ask_fn=fake_ask,
+        rate_limiter=limiter,
+        max_chars=50,
+    )
+    port = server.server_address[1]
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        url = f"http://127.0.0.1:{port}/ask"
+
+        # Empty question -> 400
+        with pytest.raises(urllib.error.HTTPError) as exc:
+            _post_json(url, {"question": "   "}, {"Fly-Client-IP": "1.1.1.1"})
+        assert exc.value.code == 400
+
+        # Over max_chars -> 400
+        with pytest.raises(urllib.error.HTTPError) as exc:
+            _post_json(url, {"question": "a" * 51}, {"Fly-Client-IP": "1.1.1.1"})
+        assert exc.value.code == 400
+
+        # Valid calls up to IP limit (2)
+        with _post_json(url, {"question": "How do I add YouTube?"}, {"Fly-Client-IP": "1.1.1.1"}) as resp:
+            assert resp.status == 200
+            body = json.loads(resp.read().decode("utf-8"))
+            assert "Article URL:" in body["answer"]
+            assert body["remaining"] == 1
+
+        with _post_json(url, {"question": "Second question"}, {"Fly-Client-IP": "1.1.1.1"}) as resp:
+            assert resp.status == 200
+            body = json.loads(resp.read().decode("utf-8"))
+            assert body["remaining"] == 0
+
+        # Third call from same IP -> 429 with Retry-After
+        with pytest.raises(urllib.error.HTTPError) as exc:
+            _post_json(url, {"question": "Third question"}, {"Fly-Client-IP": "1.1.1.1"})
+        assert exc.value.code == 429
+        assert exc.value.headers.get("Retry-After")
+
+        # Different IP is still allowed
+        with _post_json(url, {"question": "From IP 2"}, {"Fly-Client-IP": "2.2.2.2"}) as resp:
+            assert resp.status == 200
+            assert len(calls) == 3
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def test_ask_endpoint_passcode_protection(tmp_path):
+    server = status_server.create_server(
+        host="127.0.0.1",
+        port=0,
+        data_dir=tmp_path,
+        log_file=tmp_path / "run.log",
+        ask_fn=lambda q: f"OK: {q}",
+        passcode="secret123",
+    )
+    port = server.server_address[1]
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        url = f"http://127.0.0.1:{port}/ask"
+        with pytest.raises(urllib.error.HTTPError) as exc:
+            _post_json(url, {"question": "Hi"})
+        assert exc.value.code == 401
+
+        with pytest.raises(urllib.error.HTTPError) as exc:
+            _post_json(url, {"question": "Hi", "passcode": "wrong"})
+        assert exc.value.code == 401
+
+        with _post_json(url, {"question": "Hi", "passcode": "secret123"}) as resp:
+            assert resp.status == 200
+            assert json.loads(resp.read().decode("utf-8"))["answer"] == "OK: Hi"
     finally:
         server.shutdown()
         server.server_close()
