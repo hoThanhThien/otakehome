@@ -53,28 +53,25 @@ jobs:
             exit 1
           fi
 
-          echo "Starting Fly Machine: $MACHINE_ID"
-          flyctl machine start "$MACHINE_ID" -a "$FLY_APP_NAME"
-          flyctl machine wait "$MACHINE_ID" --state started --wait-timeout 120s -a "$FLY_APP_NAME"
-
-          # Keep Fly Proxy from auto-stopping the Machine during long SSH sync jobs.
-          KEEPALIVE_PID=""
-          cleanup_keepalive() {
-            if [ -n "$KEEPALIVE_PID" ]; then
-              kill "$KEEPALIVE_PID" 2>/dev/null || true
-              wait "$KEEPALIVE_PID" 2>/dev/null || true
-              KEEPALIVE_PID=""
+          AUTOSTOP_DISABLED=0
+          cleanup() {
+            if [ "$AUTOSTOP_DISABLED" -eq 1 ]; then
+              echo "Restoring autostop=stop and stopping Fly Machine..."
+              flyctl machine stop "$MACHINE_ID" -a "$FLY_APP_NAME" || true
+              flyctl machine update "$MACHINE_ID" --autostop=stop --skip-start --skip-health-checks --yes -a "$FLY_APP_NAME" || true
+              flyctl machine stop "$MACHINE_ID" -a "$FLY_APP_NAME" || true
+            else
+              echo "Stopping Fly Machine to keep costs minimal..."
+              flyctl machine stop "$MACHINE_ID" -a "$FLY_APP_NAME" || true
             fi
           }
-          trap cleanup_keepalive EXIT
+          trap cleanup EXIT
 
-          (
-            while true; do
-              curl -fsS --max-time 10 "https://${FLY_APP_NAME}.fly.dev/health" >/dev/null || true
-              sleep 45
-            done
-          ) &
-          KEEPALIVE_PID=$!
+          echo "Disabling autostop during sync for Fly Machine: $MACHINE_ID"
+          flyctl machine update "$MACHINE_ID" --autostop=off --yes -a "$FLY_APP_NAME"
+          AUTOSTOP_DISABLED=1
+          flyctl machine start "$MACHINE_ID" -a "$FLY_APP_NAME" || true
+          flyctl machine wait "$MACHINE_ID" --state started --wait-timeout 120s -a "$FLY_APP_NAME"
 
           REMOTE_CMD="python main.py"
           if [ -n "$MAX_ARTICLES_OVERRIDE" ]; then
@@ -84,10 +81,6 @@ jobs:
 
           SYNC_STATUS=0
           flyctl ssh console -a "$FLY_APP_NAME" --machine "$MACHINE_ID" -C "$REMOTE_CMD" || SYNC_STATUS=$?
-
-          cleanup_keepalive
-          echo "Stopping Fly Machine to keep costs minimal..."
-          flyctl machine stop "$MACHINE_ID" -a "$FLY_APP_NAME" || true
 
           if [ "$SYNC_STATUS" -ne 0 ]; then
             echo "Sync job failed with exit code $SYNC_STATUS"
