@@ -597,3 +597,57 @@ def test_sync_articles_openai_batch_failure_cleans_up_all_uploaded_files(tmp_pat
 
     manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
     assert article["url"] not in manifest["articles"]
+
+
+def test_sync_articles_openai_batch_polls_until_completed_after_premature_in_progress(
+    tmp_path, monkeypatch
+):
+    monkeypatch.delenv("OPENAI_VECTOR_STORE_ID", raising=False)
+    monkeypatch.setenv("VECTOR_STORE_ID", "vs_race")
+    monkeypatch.setattr(syncer.time, "sleep", lambda _: None)
+
+    client = FakeOpenAI()
+    client.vector_stores.file_batches.override_response = SimpleNamespace(
+        id="vsfb_race_1",
+        status="in_progress",
+        file_counts=SimpleNamespace(in_progress=0, completed=0, failed=0, cancelled=0),
+    )
+
+    retrieve_calls = []
+
+    def fake_retrieve(batch_id, vector_store_id):
+        retrieve_calls.append((batch_id, vector_store_id))
+        if len(retrieve_calls) == 1:
+            return SimpleNamespace(
+                id=batch_id,
+                status="in_progress",
+                file_counts=SimpleNamespace(in_progress=0, completed=1, failed=0, cancelled=0),
+            )
+        return SimpleNamespace(
+            id=batch_id,
+            status="completed",
+            file_counts=SimpleNamespace(in_progress=0, completed=2, failed=0, cancelled=0),
+        )
+
+    client.vector_stores.file_batches.retrieve = fake_retrieve
+    article = {
+        "id": "12",
+        "title": "POS integration guide",
+        "url": "https://support.optisigns.com/hc/en-us/articles/12",
+        "updated_at": "2026-01-12T00:00:00Z",
+        "slug": "pos-integration-guide-12",
+        "markdown": "Step 1: Connect POS.\n\nStep 2: Map menu items.",
+    }
+
+    stats = syncer.sync_articles([article], client=client, data_dir=tmp_path)
+    assert stats["added"] == 1
+    assert stats["failed"] == 0
+    assert retrieve_calls == [
+        ("vsfb_race_1", "vs_race"),
+        ("vsfb_race_1", "vs_race"),
+    ]
+    assert client.files.deleted == []
+    assert client.vector_stores.files.deleted == []
+
+    manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
+    assert article["url"] in manifest["articles"]

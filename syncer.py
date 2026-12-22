@@ -23,6 +23,8 @@ except ImportError:  # pragma: no cover - POSIX fallback
 SUPPORTED_PROVIDERS = ("openai", "gemini")
 GEMINI_EMBEDDING_MODEL = "models/gemini-embedding-2"
 OPENAI_FILE_BATCH_LIMIT = 500
+OPENAI_BATCH_POLL_INTERVAL = 1.0
+OPENAI_BATCH_POLL_TIMEOUT = 300.0
 
 
 def _paths(data_dir=None):
@@ -350,6 +352,25 @@ class _OpenAIStoreAdapter:
                 file_counts = getattr(batch, "file_counts", None)
                 failed_count = getattr(file_counts, "failed", 0) or 0
                 cancelled_count = getattr(file_counts, "cancelled", 0) or 0
+
+                if status == "in_progress" and failed_count == 0 and cancelled_count == 0:
+                    batch_id = getattr(batch, "id", None)
+                    retrieve_fn = getattr(file_batches, "retrieve", None)
+                    if batch_id and retrieve_fn is not None:
+                        deadline = time.monotonic() + OPENAI_BATCH_POLL_TIMEOUT
+                        while (
+                            status == "in_progress"
+                            and failed_count == 0
+                            and cancelled_count == 0
+                            and time.monotonic() < deadline
+                        ):
+                            time.sleep(OPENAI_BATCH_POLL_INTERVAL)
+                            batch = retrieve_fn(batch_id, vector_store_id=store_id)
+                            status = getattr(batch, "status", None)
+                            file_counts = getattr(batch, "file_counts", None)
+                            failed_count = getattr(file_counts, "failed", 0) or 0
+                            cancelled_count = getattr(file_counts, "cancelled", 0) or 0
+
                 if status != "completed" or failed_count > 0 or cancelled_count > 0:
                     raise RuntimeError(
                         f"Batch indexing failed for {article.get('title', 'article')}: "
